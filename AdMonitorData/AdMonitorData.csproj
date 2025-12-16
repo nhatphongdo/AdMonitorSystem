@@ -1,0 +1,895 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>
+    </ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{510767E4-5969-47E4-869A-48092EACFD7C}</ProjectGuid>
+    <ProjectTypeGuids>{349c5851-65df-11da-9384-00065b846f21};{fae04ec0-301f-11d3-bf4b-00c04f79efbc}</ProjectTypeGuids>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>AdMonitorData</RootNamespace>
+    <AssemblyName>AdMonitorData</AssemblyName>
+    <TargetFrameworkVersion>v4.0</TargetFrameworkVersion>
+    <UseIISExpress>false</UseIISExpress>
+    <FileUpgradeFlags>
+    </FileUpgradeFlags>
+    <UpgradeBackupLocation>
+    </UpgradeBackupLocation>
+    <OldToolsVersion>4.0</OldToolsVersion>
+    <IISExpressSSLPort />
+    <IISExpressAnonymousAuthentication />
+    <IISExpressWindowsAuthentication />
+    <IISExpressUseClassicPipelineMode />
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="AjaxControlToolkit">
+      <HintPath>..\Library\AjaxControlToolkit.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DevExpress.BonusSkins.v12.1, Version=12.1.5.0, Culture=neutral, PublicKeyToken=95fc6c5621878f0a, processorArchitecture=MSIL">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DevExpress.Data.v12.1, Version=12.1.5.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DevExpress.Utils.v12.1, Version=12.1.5.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL">
+      <EmbedInteropTypes>False</EmbedInteropTypes>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DevExpress.Utils.v12.1.UI, Version=12.1.5.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL">
+      <EmbedInteropTypes>False</EmbedInteropTypes>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DevExpress.Web.ASPxEditors.v12.1, Version=12.1.5.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <Private>True</Private>
+      <EmbedInteropTypes>False</EmbedInteropTypes>
+    </Reference>
+    <Reference Include="DevExpress.Web.ASPxGauges.v12.1, Version=12.1.5.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL">
+      <EmbedInteropTypes>False</EmbedInteropTypes>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DevExpress.Web.ASPxGridView.v12.1, Version=12.1.5.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL">
+      <EmbedInteropTypes>False</EmbedInteropTypes>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DevExpress.Web.ASPxGridView.v12.1.Export, Version=12.1.5.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL">
+      <EmbedInteropTypes>False</EmbedInteropTypes>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DevExpress.Web.ASPxHtmlEditor.v12.1, Version=12.1.5.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL">
+      <EmbedInteropTypes>False</EmbedInteropTypes>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DevExpress.Web.ASPxSpellChecker.v12.1, Version=12.1.5.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL">
+      <EmbedInteropTypes>False</EmbedInteropTypes>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DevExpress.Web.ASPxThemes.v12.1, Version=12.1.5.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL">
+      <EmbedInteropTypes>False</EmbedInteropTypes>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DevExpress.Web.ASPxTreeList.v12.1, Version=12.1.5.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL">
+      <EmbedInteropTypes>False</EmbedInteropTypes>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DevExpress.Web.ASPxTreeList.v12.1.Export, Version=12.1.5.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL">
+      <EmbedInteropTypes>False</EmbedInteropTypes>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DevExpress.Web.v12.1, Version=12.1.5.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL">
+      <Private>True</Private>
+      <EmbedInteropTypes>False</EmbedInteropTypes>
+    </Reference>
+    <Reference Include="GemBox.Spreadsheet">
+      <HintPath>..\Library\GemBox.Spreadsheet.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="HtmlAgilityPack">
+      <HintPath>..\Library\HtmlAgilityPack.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="Microsoft.CSharp">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Microsoft.QualityTools.Testing.Fakes, Version=11.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL" />
+    <Reference Include="System">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Data">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Core">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Data.DataSetExtensions">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Data.Linq">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Web.DataVisualization">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Web.Extensions">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Xml.Linq">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Drawing">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Web">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Xml">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Configuration">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Web.Services">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.EnterpriseServices">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Web.DynamicData">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Web.Entity">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="System.Web.ApplicationServices">
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="System.Data.Linq" />
+    <Reference Include="System.Web.DataVisualization" />
+    <Reference Include="System.Web.Extensions" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Web.Services" />
+    <Reference Include="System.EnterpriseServices" />
+    <Reference Include="System.Web.DynamicData" />
+    <Reference Include="System.Web.Entity" />
+    <Reference Include="System.Web.ApplicationServices" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="Account\ChangePassword.aspx" />
+    <Content Include="Data\BannerStatus.xml" />
+    <Content Include="ManageBanner\BannerAddedInfoPage.aspx" />
+    <Content Include="ManageCampaign\AddCampaignPage.aspx" />
+    <Content Include="ManageCampaign\AddPositionPage.aspx" />
+    <Content Include="App_Themes\Youthful\Chart\Loading.gif" />
+    <Content Include="App_Themes\Youthful\Chart\styles.css" />
+    <Content Include="App_Themes\Youthful\Editors\edtCalendarBack.gif" />
+    <Content Include="App_Themes\Youthful\Editors\edtCalendarButtonBack.gif" />
+    <Content Include="App_Themes\Youthful\Editors\edtDropDownBack.gif" />
+    <Content Include="App_Themes\Youthful\Editors\edtDropDownBackDis.gif" />
+    <Content Include="App_Themes\Youthful\Editors\edtDropDownButtonHoverBack.gif" />
+    <Content Include="App_Themes\Youthful\Editors\edtTrackBarBarHighlightH.gif" />
+    <Content Include="App_Themes\Youthful\Editors\edtTrackBarBarHighlightV.gif" />
+    <Content Include="App_Themes\Youthful\Editors\edtTrackBarDoubleLargeTickH.gif" />
+    <Content Include="App_Themes\Youthful\Editors\edtTrackBarDoubleLargeTickV.gif" />
+    <Content Include="App_Themes\Youthful\Editors\edtTrackBarDoubleSmallTickH.gif" />
+    <Content Include="App_Themes\Youthful\Editors\edtTrackBarDoubleSmallTickV.gif" />
+    <Content Include="App_Themes\Youthful\Editors\edtTrackBarLargeTickH.gif" />
+    <Content Include="App_Themes\Youthful\Editors\edtTrackBarLargeTickV.gif" />
+    <Content Include="App_Themes\Youthful\Editors\edtTrackBarSmallTickH.gif" />
+    <Content Include="App_Themes\Youthful\Editors\edtTrackBarSmallTickV.gif" />
+    <Content Include="App_Themes\Youthful\Editors\edtTrackBarTrackH.gif" />
+    <Content Include="App_Themes\Youthful\Editors\edtTrackBarTrackV.gif" />
+    <Content Include="App_Themes\Youthful\Editors\Loading.gif" />
+    <Content Include="App_Themes\Youthful\Editors\sprite.css" />
+    <Content Include="App_Themes\Youthful\Editors\sprite.gif" />
+    <Content Include="App_Themes\Youthful\Editors\sprite.png" />
+    <Content Include="App_Themes\Youthful\Editors\styles.css" />
+    <Content Include="App_Themes\Youthful\GridView\gvLoadingOnStatusBar.gif" />
+    <Content Include="App_Themes\Youthful\GridView\Loading.gif" />
+    <Content Include="App_Themes\Youthful\GridView\sprite.css" />
+    <Content Include="App_Themes\Youthful\GridView\sprite.gif" />
+    <Content Include="App_Themes\Youthful\GridView\sprite.png" />
+    <Content Include="App_Themes\Youthful\GridView\styles.css" />
+    <Content Include="App_Themes\Youthful\HtmlEditor\Loading.gif" />
+    <Content Include="App_Themes\Youthful\HtmlEditor\sprite.css" />
+    <Content Include="App_Themes\Youthful\HtmlEditor\sprite.gif" />
+    <Content Include="App_Themes\Youthful\HtmlEditor\sprite.png" />
+    <Content Include="App_Themes\Youthful\HtmlEditor\styles.css" />
+    <Content Include="App_Themes\Youthful\PivotGrid\CustomizationTreeNodeImages.gif" />
+    <Content Include="App_Themes\Youthful\PivotGrid\CustomizationTreeNodeImages.png" />
+    <Content Include="App_Themes\Youthful\PivotGrid\FLsprite.gif" />
+    <Content Include="App_Themes\Youthful\PivotGrid\FLsprite.png" />
+    <Content Include="App_Themes\Youthful\PivotGrid\Loading.gif" />
+    <Content Include="App_Themes\Youthful\PivotGrid\pcHeaderBack.gif" />
+    <Content Include="App_Themes\Youthful\PivotGrid\sprite.css" />
+    <Content Include="App_Themes\Youthful\PivotGrid\sprite.gif" />
+    <Content Include="App_Themes\Youthful\PivotGrid\sprite.png" />
+    <Content Include="App_Themes\Youthful\PivotGrid\styles.css" />
+    <Content Include="App_Themes\Youthful\PivotGrid\tvNodeLoading.gif" />
+    <Content Include="App_Themes\Youthful\Scheduler\CssImages\ButtonBack.gif" />
+    <Content Include="App_Themes\Youthful\Scheduler\CssImages\ButtonBackHover.gif" />
+    <Content Include="App_Themes\Youthful\Scheduler\CssImages\ViewSelectorButtonBack.gif" />
+    <Content Include="App_Themes\Youthful\Scheduler\CssImages\ViewSelectorButtonCheckedBack.gif" />
+    <Content Include="App_Themes\Youthful\Scheduler\CssImages\ViewSelectorButtonHoverBack.gif" />
+    <Content Include="App_Themes\Youthful\Scheduler\Loading.gif" />
+    <Content Include="App_Themes\Youthful\Scheduler\sprite.css" />
+    <Content Include="App_Themes\Youthful\Scheduler\sprite.gif" />
+    <Content Include="App_Themes\Youthful\Scheduler\sprite.png" />
+    <Content Include="App_Themes\Youthful\Scheduler\styles.css" />
+    <Content Include="App_Themes\Youthful\SpellChecker\Loading.gif" />
+    <Content Include="App_Themes\Youthful\SpellChecker\scErrorUnderline.gif" />
+    <Content Include="App_Themes\Youthful\SpellChecker\styles.css" />
+    <Content Include="App_Themes\Youthful\TreeList\CssImages\TreeLineFirst.gif" />
+    <Content Include="App_Themes\Youthful\TreeList\CssImages\TreeLineFirstRtl.gif" />
+    <Content Include="App_Themes\Youthful\TreeList\CssImages\TreeLineLast.gif" />
+    <Content Include="App_Themes\Youthful\TreeList\CssImages\TreeLineLastRtl.gif" />
+    <Content Include="App_Themes\Youthful\TreeList\CssImages\TreeLineMiddle.gif" />
+    <Content Include="App_Themes\Youthful\TreeList\CssImages\TreeLineMiddleRtl.gif" />
+    <Content Include="App_Themes\Youthful\TreeList\CssImages\TreeLineRoot.gif" />
+    <Content Include="App_Themes\Youthful\TreeList\Loading.gif" />
+    <Content Include="App_Themes\Youthful\TreeList\sprite.css" />
+    <Content Include="App_Themes\Youthful\TreeList\sprite.gif" />
+    <Content Include="App_Themes\Youthful\TreeList\sprite.png" />
+    <Content Include="App_Themes\Youthful\TreeList\styles.css" />
+    <Content Include="App_Themes\Youthful\Web\fmSplitterSeparator.gif" />
+    <Content Include="App_Themes\Youthful\Web\Loading.gif" />
+    <Content Include="App_Themes\Youthful\Web\mItemBack.gif" />
+    <Content Include="App_Themes\Youthful\Web\mItemHBack.gif" />
+    <Content Include="App_Themes\Youthful\Web\mItemSBack.gif" />
+    <Content Include="App_Themes\Youthful\Web\mSeparator.gif" />
+    <Content Include="App_Themes\Youthful\Web\nbGroupBack.gif" />
+    <Content Include="App_Themes\Youthful\Web\nbGroupHeaderBack.gif" />
+    <Content Include="App_Themes\Youthful\Web\nbGroupHeaderCBack.gif" />
+    <Content Include="App_Themes\Youthful\Web\nbGroupHeaderHBack.gif" />
+    <Content Include="App_Themes\Youthful\Web\nbLoading.gif" />
+    <Content Include="App_Themes\Youthful\Web\pcHeaderBack.gif" />
+    <Content Include="App_Themes\Youthful\Web\pcModalBack.gif" />
+    <Content Include="App_Themes\Youthful\Web\pDropDownButtonBack.gif" />
+    <Content Include="App_Themes\Youthful\Web\pDropDownButtonDisabledBack.gif" />
+    <Content Include="App_Themes\Youthful\Web\rcMapImage.png" />
+    <Content Include="App_Themes\Youthful\Web\rpHeaderLeftEdge.gif" />
+    <Content Include="App_Themes\Youthful\Web\rpHeaderSeparator.gif" />
+    <Content Include="App_Themes\Youthful\Web\splResizingPointer.gif" />
+    <Content Include="App_Themes\Youthful\Web\sprite.css" />
+    <Content Include="App_Themes\Youthful\Web\sprite.gif" />
+    <Content Include="App_Themes\Youthful\Web\sprite.png" />
+    <Content Include="App_Themes\Youthful\Web\styles.css" />
+    <Content Include="App_Themes\Youthful\Web\tcLoading.gif" />
+    <Content Include="App_Themes\Youthful\Web\tcTabABack.gif" />
+    <Content Include="App_Themes\Youthful\Web\tcTabBack.gif" />
+    <Content Include="App_Themes\Youthful\Web\tcTabBottomABack.gif" />
+    <Content Include="App_Themes\Youthful\Web\tcTabBottomBack.gif" />
+    <Content Include="App_Themes\Youthful\Web\tcTabBottomHBack.gif" />
+    <Content Include="App_Themes\Youthful\Web\tcTabHBack.gif" />
+    <Content Include="App_Themes\Youthful\Web\tcTabLeftABack.gif" />
+    <Content Include="App_Themes\Youthful\Web\tcTabLeftBack.gif" />
+    <Content Include="App_Themes\Youthful\Web\tcTabLeftHBack.gif" />
+    <Content Include="App_Themes\Youthful\Web\tcTabRightABack.gif" />
+    <Content Include="App_Themes\Youthful\Web\tcTabRightBack.gif" />
+    <Content Include="App_Themes\Youthful\Web\tcTabRightHBack.gif" />
+    <Content Include="App_Themes\Youthful\Web\tiBottomBorder.gif" />
+    <Content Include="App_Themes\Youthful\Web\tvElbow.gif" />
+    <Content Include="App_Themes\Youthful\Web\tvElbowRtl.gif" />
+    <Content Include="App_Themes\Youthful\Web\tvLine.gif" />
+    <Content Include="App_Themes\Youthful\Web\tvNodeLoading.gif" />
+    <Content Include="App_Themes\Youthful\Xaf\Logo.png" />
+    <Content Include="App_Themes\Youthful\Xaf\opacity50.png" />
+    <Content Include="App_Themes\Youthful\Xaf\styles.css" />
+    <Content Include="App_Themes\Youthful\Xaf\styles_xaf.css" />
+    <Content Include="App_Themes\Youthful\Xaf\template.css" />
+    <Content Include="App_Themes\Youthful\Xaf\template_xaf.css" />
+    <Content Include="App_Themes\Youthful\XtraReports\sprite.css" />
+    <Content Include="App_Themes\Youthful\XtraReports\sprite.gif" />
+    <Content Include="App_Themes\Youthful\XtraReports\sprite.png" />
+    <Content Include="ManageBanner\BannerByHands.aspx" />
+    <Content Include="bin\AdMonitorData.pdb" />
+    <Content Include="bin\DevExpress.BonusSkins.v12.1.dll" />
+    <Content Include="bin\DevExpress.Data.v12.1.dll" />
+    <Content Include="bin\DevExpress.Utils.v12.1.dll" />
+    <Content Include="bin\DevExpress.Utils.v12.1.UI.dll" />
+    <Content Include="bin\DevExpress.Web.ASPxEditors.v12.1.dll" />
+    <Content Include="bin\DevExpress.Web.ASPxGauges.v12.1.dll" />
+    <Content Include="bin\DevExpress.Web.ASPxGridView.v12.1.dll" />
+    <Content Include="bin\DevExpress.Web.ASPxGridView.v12.1.Export.dll" />
+    <Content Include="bin\DevExpress.Web.ASPxHtmlEditor.v12.1.dll" />
+    <Content Include="bin\DevExpress.Web.ASPxSpellChecker.v12.1.dll" />
+    <Content Include="bin\DevExpress.Web.ASPxThemes.v12.1.dll" />
+    <Content Include="bin\DevExpress.Web.ASPxTreeList.v12.1.dll" />
+    <Content Include="bin\DevExpress.Web.ASPxTreeList.v12.1.Export.dll" />
+    <Content Include="bin\DevExpress.Web.v12.1.dll" />
+    <Content Include="bin\HtmlAgilityPack.dll" />
+    <Content Include="ManageBanner\CheckBannerRunPage.aspx" />
+    <Content Include="ManageData\FixDataErrorPage.aspx" />
+    <Content Include="images\ajaxload.gif" />
+    <Content Include="ManageCampaign\AjaxUpdatePosition.aspx" />
+    <Content Include="images\fancybox\blank.gif" />
+    <Content Include="images\fancybox\fancybox-x.png" />
+    <Content Include="images\fancybox\fancybox-y.png" />
+    <Content Include="images\fancybox\fancybox.png" />
+    <Content Include="images\fancybox\fancy_close.png" />
+    <Content Include="ManageData\ImportDataPage.aspx" />
+    <Content Include="Account\Register.aspx" />
+    <Content Include="ManageModel\AdvertiserPage.aspx" />
+    <Content Include="ManageBanner\Banner.aspx" />
+    <Content Include="ManageBanner\BannerPage.aspx" />
+    <Content Include="ManageModel\BrandPage.aspx" />
+    <Content Include="ManageCampaign\CampaignDetailPage.aspx" />
+    <Content Include="ManageCampaign\CampaignPage.aspx" />
+    <Content Include="ManageModel\EditAdvertiserProduct.aspx" />
+    <Content Include="ManageModel\GroupPage.aspx" />
+    <Content Include="images\arrow_up.png" />
+    <Content Include="images\loading1.gif" />
+    <Content Include="images\WebResource.gif" />
+    <Content Include="Account\Login.aspx" />
+    <Content Include="ManageModel\ModelPage.aspx" />
+    <Content Include="ManageSite\Page.aspx" />
+    <Content Include="Popup\Pop-upAddCampaignBanner.aspx" />
+    <Content Include="Popup\Pop-upAdvertiser.aspx" />
+    <Content Include="Popup\Pop-upBrand.aspx" />
+    <Content Include="Popup\Pop-upCampaign.aspx" />
+    <Content Include="Popup\Pop-upCreative.aspx" />
+    <Content Include="Popup\Pop-upGroup.aspx" />
+    <Content Include="Popup\Pop-upModel.aspx" />
+    <Content Include="Popup\Pop-upProduct.aspx" />
+    <Content Include="ManageSite\PositionPage.aspx" />
+    <Content Include="ManagePrice\PositionPricePage.aspx" />
+    <Content Include="ManageModel\ProductPage.aspx" />
+    <Content Include="ManageSite\PublisherPage.aspx" />
+    <Content Include="ManagePrice\RatePage.aspx" />
+    <Content Include="ManageData\ReportPage.aspx" />
+    <Content Include="Scripts\ajaxtooltip.js" />
+    <Content Include="Scripts\conversion.js" />
+    <Content Include="Scripts\jquery-1.5.1.min.js" />
+    <Content Include="Scripts\jquery.easing-1.3.pack.js" />
+    <Content Include="Scripts\jquery.js" />
+    <Content Include="Scripts\qsf.js" />
+    <Content Include="ManageBanner\ShowImage.aspx" />
+    <Content Include="Styles\jquery.fancybox-1.3.4.css" />
+    <Content Include="Scripts\jquery.fancybox-1.3.4.pack.js" />
+    <Content Include="Scripts\jquery.min.js" />
+    <Content Include="Scripts\jquery.mousewheel-3.0.4.pack.js" />
+    <Content Include="Scripts\site.js" />
+    <Content Include="ManageModel\SectorPage.aspx" />
+    <Content Include="ManageSite\SitePage.aspx" />
+    <Content Include="Styles\qsf.css" />
+    <Content Include="Styles\Site.css" />
+    <Content Include="Default.aspx" />
+    <Content Include="Global.asax" />
+    <Content Include="Scripts\jquery-1.4.1-vsdoc.js" />
+    <Content Include="Scripts\jquery-1.4.1.js" />
+    <Content Include="Styles\token-input.css" />
+    <Content Include="images\top.png" />
+    <Content Include="ManageSite\TypePage.aspx" />
+    <Content Include="ManageData\update.aspx" />
+    <Content Include="Web.config">
+      <SubType>Designer</SubType>
+    </Content>
+    <Content Include="Web.Debug.config">
+      <DependentUpon>Web.config</DependentUpon>
+    </Content>
+    <Content Include="Web.Release.config">
+      <DependentUpon>Web.config</DependentUpon>
+    </Content>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Account\ChangePassword.aspx.cs">
+      <DependentUpon>ChangePassword.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Account\ChangePassword.aspx.designer.cs">
+      <DependentUpon>ChangePassword.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ManageBanner\BannerAddedInfoPage.aspx.cs">
+      <DependentUpon>BannerAddedInfoPage.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ManageBanner\BannerAddedInfoPage.aspx.designer.cs">
+      <DependentUpon>BannerAddedInfoPage.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ManageCampaign\AddCampaignPage.aspx.cs">
+      <DependentUpon>AddCampaignPage.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ManageCampaign\AddCampaignPage.aspx.designer.cs">
+      <DependentUpon>AddCampaignPage.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ManageCampaign\AddPositionPage.aspx.cs">
+      <DependentUpon>AddPositionPage.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ManageCampaign\AddPositionPage.aspx.designer.cs">
+      <DependentUpon>AddPositionPage.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ManageCampaign\AjaxUpdatePosition.aspx.cs">
+      <DependentUpon>AjaxUpdatePosition.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ManageCampaign\AjaxUpdatePosition.aspx.designer.cs">
+      <DependentUpon>AjaxUpdatePosition.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ManageBanner\BannerByHands.aspx.cs">
+      <DependentUpon>BannerByHands.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ManageBanner\BannerByHands.aspx.designer.cs">
+      <DependentUpon>BannerByHands.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ManageBanner\CheckBannerRunPage.aspx.cs">
+      <DependentUpon>CheckBannerRunPage.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ManageBanner\CheckBannerRunPage.aspx.designer.cs">
+      <DependentUpon>CheckBannerRunPage.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Data\AdMonitor.designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>AdMonitor.dbml</DependentUpon>
+    </Compile>
+    <Compile Include="Data\Core\Advertiser.cs" />
+    <Compile Include="Data\Core\AdvertiserProduct.cs" />
+    <Compile Include="Data\Core\Banner.cs" />
+    <Compile Include="Data\Core\Brand.cs" />
+    <Compile Include="Data\Core\Campaign.cs" />
+    <Compile Include="Data\Core\DateBannerRun.cs" />
+    <Compile Include="Data\Core\Group.cs" />
+    <Compile Include="Data\Core\Model.cs" />
+    <Compile Include="Data\Core\Page.cs" />
+    <Compile Include="Data\Core\Position.cs" />
+    <Compile Include="Data\Core\PositionPrice.cs" />
+    <Compile Include="Data\Core\Product.cs" />
+    <Compile Include="Data\Core\Publisher.cs" />
+    <Compile Include="Data\Core\Rate.cs" />
+    <Compile Include="Data\Core\Report.cs" />
+    <Compile Include="Data\Core\Sector.cs" />
+    <Compile Include="Data\Core\Site.cs" />
+    <Compile Include="Data\Core\TypePage.cs" />
+    <Compile Include="Data\Core\User.cs" />
+    <Compile Include="Data\SWFFileHeader.cs" />
+    <Compile Include="ManageData\FixDataErrorPage.aspx.cs">
+      <DependentUpon>FixDataErrorPage.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ManageData\FixDataErrorPage.aspx.designer.cs">
+      <DependentUpon>FixDataErrorPage.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ManageData\ImportDataPage.aspx.cs">
+      <DependentUpon>ImportDataPage.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ManageData\ImportDataPage.aspx.designer.cs">
+      <DependentUpon>ImportDataPage.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Account\Register.aspx.cs">
+      <DependentUpon>Register.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Account\Register.aspx.designer.cs">
+      <DependentUpon>Register.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ManageModel\AdvertiserPage.aspx.cs">
+      <DependentUpon>AdvertiserPage.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ManageModel\AdvertiserPage.aspx.designer.cs">
+      <DependentUpon>AdvertiserPage.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ManageBanner\Banner.aspx.cs">
+      <DependentUpon>Banner.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ManageBanner\Banner.aspx.designer.cs">
+      <DependentUpon>Banner.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ManageBanner\BannerPage.aspx.cs">
+      <DependentUpon>BannerPage.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ManageBanner\BannerPage.aspx.designer.cs">
+      <DependentUpon>BannerPage.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ManageModel\BrandPage.aspx.cs">
+      <DependentUpon>BrandPage.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ManageModel\BrandPage.aspx.designer.cs">
+      <DependentUpon>BrandPage.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ManageCampaign\CampaignDetailPage.aspx.cs">
+      <DependentUpon>CampaignDetailPage.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ManageCampaign\CampaignDetailPage.aspx.designer.cs">
+      <DependentUpon>CampaignDetailPage.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ManageCampaign\CampaignPage.aspx.cs">
+      <DependentUpon>CampaignPage.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ManageCampaign\CampaignPage.aspx.designer.cs">
+      <DependentUpon>CampaignPage.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Default.aspx.cs">
+      <DependentUpon>Default.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Default.aspx.designer.cs">
+      <DependentUpon>Default.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ManageModel\EditAdvertiserProduct.aspx.cs">
+      <DependentUpon>EditAdvertiserProduct.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ManageModel\EditAdvertiserProduct.aspx.designer.cs">
+      <DependentUpon>EditAdvertiserProduct.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="GemBox.cs" />
+    <Compile Include="Global.asax.cs">
+      <DependentUpon>Global.asax</DependentUpon>
+    </Compile>
+    <Compile Include="ManageModel\GroupPage.aspx.cs">
+      <DependentUpon>GroupPage.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ManageModel\GroupPage.aspx.designer.cs">
+      <DependentUpon>GroupPage.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Account\Login.aspx.cs">
+      <DependentUpon>Login.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Account\Login.aspx.designer.cs">
+      <DependentUpon>Login.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ManageModel\ModelPage.aspx.cs">
+      <DependentUpon>ModelPage.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ManageModel\ModelPage.aspx.designer.cs">
+      <DependentUpon>ModelPage.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ManageSite\Page.aspx.cs">
+      <DependentUpon>Page.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ManageSite\Page.aspx.designer.cs">
+      <DependentUpon>Page.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Popup\Pop-upAddCampaignBanner.aspx.cs">
+      <DependentUpon>Pop-upAddCampaignBanner.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Popup\Pop-upAddCampaignBanner.aspx.designer.cs">
+      <DependentUpon>Pop-upAddCampaignBanner.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Popup\Pop-upAdvertiser.aspx.cs">
+      <DependentUpon>Pop-upAdvertiser.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Popup\Pop-upAdvertiser.aspx.designer.cs">
+      <DependentUpon>Pop-upAdvertiser.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Popup\Pop-upBrand.aspx.cs">
+      <DependentUpon>Pop-upBrand.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Popup\Pop-upBrand.aspx.designer.cs">
+      <DependentUpon>Pop-upBrand.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Popup\Pop-upCampaign.aspx.cs">
+      <DependentUpon>Pop-upCampaign.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Popup\Pop-upCampaign.aspx.designer.cs">
+      <DependentUpon>Pop-upCampaign.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Popup\Pop-upCreative.aspx.cs">
+      <DependentUpon>Pop-upCreative.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Popup\Pop-upCreative.aspx.designer.cs">
+      <DependentUpon>Pop-upCreative.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Popup\Pop-upGroup.aspx.cs">
+      <DependentUpon>Pop-upGroup.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Popup\Pop-upGroup.aspx.designer.cs">
+      <DependentUpon>Pop-upGroup.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Popup\Pop-upModel.aspx.cs">
+      <DependentUpon>Pop-upModel.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Popup\Pop-upModel.aspx.designer.cs">
+      <DependentUpon>Pop-upModel.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Popup\Pop-upProduct.aspx.cs">
+      <DependentUpon>Pop-upProduct.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Popup\Pop-upProduct.aspx.designer.cs">
+      <DependentUpon>Pop-upProduct.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ManageSite\PositionPage.aspx.cs">
+      <DependentUpon>PositionPage.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ManageSite\PositionPage.aspx.designer.cs">
+      <DependentUpon>PositionPage.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ManagePrice\PositionPricePage.aspx.cs">
+      <DependentUpon>PositionPricePage.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ManagePrice\PositionPricePage.aspx.designer.cs">
+      <DependentUpon>PositionPricePage.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ManageModel\ProductPage.aspx.cs">
+      <DependentUpon>ProductPage.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ManageModel\ProductPage.aspx.designer.cs">
+      <DependentUpon>ProductPage.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ManageSite\PublisherPage.aspx.cs">
+      <DependentUpon>PublisherPage.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ManageSite\PublisherPage.aspx.designer.cs">
+      <DependentUpon>PublisherPage.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ManagePrice\RatePage.aspx.cs">
+      <DependentUpon>RatePage.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ManagePrice\RatePage.aspx.designer.cs">
+      <DependentUpon>RatePage.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ManageData\ReportPage.aspx.cs">
+      <DependentUpon>ReportPage.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ManageData\ReportPage.aspx.designer.cs">
+      <DependentUpon>ReportPage.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ManageModel\SectorPage.aspx.cs">
+      <DependentUpon>SectorPage.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ManageModel\SectorPage.aspx.designer.cs">
+      <DependentUpon>SectorPage.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ManageBanner\ShowImage.aspx.cs">
+      <DependentUpon>ShowImage.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ManageBanner\ShowImage.aspx.designer.cs">
+      <DependentUpon>ShowImage.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Site.Master.cs">
+      <DependentUpon>Site.Master</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Site.Master.designer.cs">
+      <DependentUpon>Site.Master</DependentUpon>
+    </Compile>
+    <Compile Include="ManageSite\SitePage.aspx.cs">
+      <DependentUpon>SitePage.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ManageSite\SitePage.aspx.designer.cs">
+      <DependentUpon>SitePage.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ManageSite\TypePage.aspx.cs">
+      <DependentUpon>TypePage.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ManageSite\TypePage.aspx.designer.cs">
+      <DependentUpon>TypePage.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="ManageData\update.aspx.cs">
+      <DependentUpon>update.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="ManageData\update.aspx.designer.cs">
+      <DependentUpon>update.aspx</DependentUpon>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="App_Data\" />
+    <Folder Include="bin\de\" />
+    <Folder Include="bin\es\" />
+    <Folder Include="bin\ja\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="Account\Web.config" />
+    <Content Include="Site.Master" />
+  </ItemGroup>
+  <ItemGroup>
+    <Service Include="{3259AA49-8AA1-44D3-9025-A0B520596A8C}" />
+  </ItemGroup>
+  <ItemGroup>
+    <Service Include="{3259AA49-8AA1-44D3-9025-A0B520596A8C}" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="App_Themes\Youthful\ASPxButton.skin" />
+    <Content Include="App_Themes\Youthful\ASPxButtonEdit.skin" />
+    <Content Include="App_Themes\Youthful\ASPxCalendar.skin" />
+    <Content Include="App_Themes\Youthful\ASPxCallbackPanel.skin" />
+    <Content Include="App_Themes\Youthful\ASPxCaptcha.skin" />
+    <Content Include="App_Themes\Youthful\ASPxCheckBox.skin" />
+    <Content Include="App_Themes\Youthful\ASPxCheckBoxList.skin" />
+    <Content Include="App_Themes\Youthful\ASPxCloudControl.skin" />
+    <Content Include="App_Themes\Youthful\ASPxColorEdit.skin" />
+    <Content Include="App_Themes\Youthful\ASPxComboBox.skin" />
+    <Content Include="App_Themes\Youthful\ASPxDataView.skin" />
+    <Content Include="App_Themes\Youthful\ASPxDateEdit.skin" />
+    <Content Include="App_Themes\Youthful\ASPxDateNavigator.skin" />
+    <Content Include="App_Themes\Youthful\ASPxDockPanel.skin" />
+    <Content Include="App_Themes\Youthful\ASPxDropDownEdit.skin" />
+    <Content Include="App_Themes\Youthful\ASPxFileManager.skin" />
+    <Content Include="App_Themes\Youthful\ASPxFilterControl.skin" />
+    <Content Include="App_Themes\Youthful\ASPxGridLookup.skin" />
+    <Content Include="App_Themes\Youthful\ASPxGridView.skin" />
+    <Content Include="App_Themes\Youthful\ASPxHeadline.skin" />
+    <Content Include="App_Themes\Youthful\ASPxHtmlEditor.skin" />
+    <Content Include="App_Themes\Youthful\ASPxHyperLink.skin" />
+    <Content Include="App_Themes\Youthful\ASPxLabel.skin" />
+    <Content Include="App_Themes\Youthful\ASPxListBox.skin" />
+    <Content Include="App_Themes\Youthful\ASPxLoadingPanel.skin" />
+    <Content Include="App_Themes\Youthful\ASPxMemo.skin" />
+    <Content Include="App_Themes\Youthful\ASPxMenu.skin" />
+    <Content Include="App_Themes\Youthful\ASPxNavBar.skin" />
+    <Content Include="App_Themes\Youthful\ASPxNewsControl.skin" />
+    <Content Include="App_Themes\Youthful\ASPxPageControl.skin" />
+    <Content Include="App_Themes\Youthful\ASPxPager.skin" />
+    <Content Include="App_Themes\Youthful\ASPxPivotGrid.skin" />
+    <Content Include="App_Themes\Youthful\ASPxPopupControl.skin" />
+    <Content Include="App_Themes\Youthful\ASPxPopupMenu.skin" />
+    <Content Include="App_Themes\Youthful\ASPxProgressBar.skin" />
+    <Content Include="App_Themes\Youthful\ASPxRadioButton.skin" />
+    <Content Include="App_Themes\Youthful\ASPxRadioButtonList.skin" />
+    <Content Include="App_Themes\Youthful\ASPxRatingControl.skin" />
+    <Content Include="App_Themes\Youthful\ASPxRoundPanel.skin" />
+    <Content Include="App_Themes\Youthful\ASPxScheduler.skin" />
+    <Content Include="App_Themes\Youthful\ASPxSiteMapControl.skin" />
+    <Content Include="App_Themes\Youthful\ASPxSpellChecker.skin" />
+    <Content Include="App_Themes\Youthful\ASPxSpinEdit.skin" />
+    <Content Include="App_Themes\Youthful\ASPxSplitter.skin" />
+    <Content Include="App_Themes\Youthful\ASPxTabControl.skin" />
+    <Content Include="App_Themes\Youthful\ASPxTextBox.skin" />
+    <Content Include="App_Themes\Youthful\ASPxTimeEdit.skin" />
+    <Content Include="App_Themes\Youthful\ASPxTitleIndex.skin" />
+    <Content Include="App_Themes\Youthful\ASPxTrackBar.skin" />
+    <Content Include="App_Themes\Youthful\ASPxTreeList.skin" />
+    <Content Include="App_Themes\Youthful\ASPxTreeView.skin" />
+    <Content Include="App_Themes\Youthful\ASPxUploadControl.skin" />
+    <Content Include="App_Themes\Youthful\MonthEdit.skin" />
+    <Content Include="App_Themes\Youthful\MVCxButton.skin" />
+    <Content Include="App_Themes\Youthful\MVCxButtonEdit.skin" />
+    <Content Include="App_Themes\Youthful\MVCxCalendar.skin" />
+    <Content Include="App_Themes\Youthful\MVCxCallbackPanel.skin" />
+    <Content Include="App_Themes\Youthful\MVCxChartControl.skin" />
+    <Content Include="App_Themes\Youthful\MVCxCheckBox.skin" />
+    <Content Include="App_Themes\Youthful\MVCxCheckBoxList.skin" />
+    <Content Include="App_Themes\Youthful\MVCxColorEdit.skin" />
+    <Content Include="App_Themes\Youthful\MVCxComboBox.skin" />
+    <Content Include="App_Themes\Youthful\MVCxDateEdit.skin" />
+    <Content Include="App_Themes\Youthful\MVCxDockPanel.skin" />
+    <Content Include="App_Themes\Youthful\MVCxDropDownEdit.skin" />
+    <Content Include="App_Themes\Youthful\MVCxGridView.skin" />
+    <Content Include="App_Themes\Youthful\MVCxHtmlEditor.skin" />
+    <Content Include="App_Themes\Youthful\MVCxHyperLink.skin" />
+    <Content Include="App_Themes\Youthful\MVCxLabel.skin" />
+    <Content Include="App_Themes\Youthful\MVCxListBox.skin" />
+    <Content Include="App_Themes\Youthful\MVCxLoadingPanel.skin" />
+    <Content Include="App_Themes\Youthful\MVCxMemo.skin" />
+    <Content Include="App_Themes\Youthful\MVCxMenu.skin" />
+    <Content Include="App_Themes\Youthful\MVCxNavBar.skin" />
+    <Content Include="App_Themes\Youthful\MVCxPageControl.skin" />
+    <Content Include="App_Themes\Youthful\MVCxPivotGrid.skin" />
+    <Content Include="App_Themes\Youthful\MVCxPopupControl.skin" />
+    <Content Include="App_Themes\Youthful\MVCxPopupMenu.skin" />
+    <Content Include="App_Themes\Youthful\MVCxProgressBar.skin" />
+    <Content Include="App_Themes\Youthful\MVCxRadioButton.skin" />
+    <Content Include="App_Themes\Youthful\MVCxRadioButtonList.skin" />
+    <Content Include="App_Themes\Youthful\MVCxReportToolbar.skin" />
+    <Content Include="App_Themes\Youthful\MVCxReportViewer.skin" />
+    <Content Include="App_Themes\Youthful\MVCxRoundPanel.skin" />
+    <Content Include="App_Themes\Youthful\MVCxScheduler.skin" />
+    <Content Include="App_Themes\Youthful\MVCxSpinEdit.skin" />
+    <Content Include="App_Themes\Youthful\MVCxSplitter.skin" />
+    <Content Include="App_Themes\Youthful\MVCxTabControl.skin" />
+    <Content Include="App_Themes\Youthful\MVCxTextBox.skin" />
+    <Content Include="App_Themes\Youthful\MVCxTimeEdit.skin" />
+    <Content Include="App_Themes\Youthful\MVCxTrackBar.skin" />
+    <Content Include="App_Themes\Youthful\MVCxTreeView.skin" />
+    <Content Include="App_Themes\Youthful\MVCxUploadControl.skin" />
+    <Content Include="App_Themes\Youthful\RecurrenceTypeEdit.skin" />
+    <Content Include="App_Themes\Youthful\ReportDocumentMap.skin" />
+    <Content Include="App_Themes\Youthful\ReportParametersPanel.skin" />
+    <Content Include="App_Themes\Youthful\ReportToolbar.skin" />
+    <Content Include="App_Themes\Youthful\ReportViewer.skin" />
+    <Content Include="App_Themes\Youthful\WebChartControl.skin" />
+    <Content Include="App_Themes\Youthful\WeekDaysEdit.skin" />
+    <Content Include="App_Themes\Youthful\WeekOfMonthEdit.skin" />
+    <None Include="Data\AdMonitor.dbml">
+      <Generator>MSLinqToSQLGenerator</Generator>
+      <LastGenOutput>AdMonitor.designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Properties\PublishProfiles\AdmonitorData.pubxml" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Data\AdMonitor.dbml.layout">
+      <DependentUpon>AdMonitor.dbml</DependentUpon>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Properties\licenses.licx" />
+  </ItemGroup>
+  <PropertyGroup>
+    <VisualStudioVersion Condition="'$(VisualStudioVersion)' == ''">10.0</VisualStudioVersion>
+    <VSToolsPath Condition="'$(VSToolsPath)' == ''">$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v$(VisualStudioVersion)</VSToolsPath>
+  </PropertyGroup>
+  <Import Project="$(MSBuildBinPath)\Microsoft.CSharp.targets" />
+  <Import Project="$(VSToolsPath)\WebApplications\Microsoft.WebApplication.targets" Condition="'$(VSToolsPath)' != ''" />
+  <Import Project="$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v10.0\WebApplications\Microsoft.WebApplication.targets" Condition="false" />
+  <ProjectExtensions>
+    <VisualStudio>
+      <FlavorProperties GUID="{349c5851-65df-11da-9384-00065b846f21}">
+        <WebProjectProperties>
+          <UseIIS>False</UseIIS>
+          <AutoAssignPort>True</AutoAssignPort>
+          <DevelopmentServerPort>46571</DevelopmentServerPort>
+          <DevelopmentServerVPath>/</DevelopmentServerVPath>
+          <IISUrl>
+          </IISUrl>
+          <NTLMAuthentication>False</NTLMAuthentication>
+          <UseCustomServer>False</UseCustomServer>
+          <CustomServerUrl>
+          </CustomServerUrl>
+          <SaveServerSettingsInUserFile>False</SaveServerSettingsInUserFile>
+        </WebProjectProperties>
+      </FlavorProperties>
+    </VisualStudio>
+  </ProjectExtensions>
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

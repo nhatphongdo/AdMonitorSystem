@@ -1,0 +1,67 @@
+.dxTreeList_CollapsedButton_Adex,
+.dxTreeList_CollapsedButtonRtl_Adex,
+.dxTreeList_ExpandedButton_Adex,
+.dxTreeList_ExpandedButtonRtl_Adex,
+.dxTreeList_SortAsc_Adex,
+.dxTreeList_SortDesc_Adex,
+.dxTreeList_DragAndDropArrowDown_Adex,
+.dxTreeList_DragAndDropArrowUp_Adex,
+.dxTreeList_DragAndDropHide_Adex,
+.dxTreeList_DragAndDropNode_Adex {
+    background-image: url('sprite.png');
+    -background-image: url('sprite.gif'); /* for IE6 */
+    background-repeat: no-repeat;
+    background-color: transparent;
+}
+
+.dxTreeList_CollapsedButton_Adex,
+.dxTreeList_CollapsedButtonRtl_Adex {
+    background-position: -66px 0px;
+    width: 9px;
+    height: 9px;
+}
+
+.dxTreeList_ExpandedButton_Adex,
+.dxTreeList_ExpandedButtonRtl_Adex {
+    background-position: -66px -18px;
+    width: 9px;
+    height: 9px;
+}
+
+.dxTreeList_SortAsc_Adex {
+    background-position: -49px 0px;
+    width: 9px;
+    height: 9px;
+}
+
+.dxTreeList_SortDesc_Adex {
+    background-position: -49px -19px;
+    width: 9px;
+    height: 9px;
+}
+
+.dxTreeList_DragAndDropArrowDown_Adex {
+    background-position: -30px 0px;
+    width: 11px;
+    height: 9px;
+}
+
+.dxTreeList_DragAndDropArrowUp_Adex {
+    background-position: -30px -17px;
+    width: 11px;
+    height: 9px;
+}
+
+.dxTreeList_DragAndDropHide_Adex {
+    background-position: 0px 0px;
+    width: 22px;
+    height: 22px;
+}
+
+.dxTreeList_DragAndDropNode_Adex {
+    background-position: -83px 0px;
+    width: 13px;
+    height: 13px;
+}
+
+

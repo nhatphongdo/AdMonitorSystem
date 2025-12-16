@@ -1,0 +1,853 @@
+.dxHtmlEditor_Icons_heCut_Adex,
+.dxHtmlEditor_Icons_heCutDisabled_Adex,
+.dxHtmlEditor_Icons_heCopy_Adex,
+.dxHtmlEditor_Icons_heCopyDisabled_Adex,
+.dxHtmlEditor_Icons_hePaste_Adex,
+.dxHtmlEditor_Icons_hePasteDisabled_Adex,
+.dxHtmlEditor_Icons_hePasteFromWord_Adex,
+.dxHtmlEditor_Icons_hePasteFromWordDisabled_Adex,
+.dxHtmlEditor_Icons_heUndo_Adex,
+.dxHtmlEditor_Icons_heUndoDisabled_Adex,
+.dxHtmlEditor_Icons_heRedo_Adex,
+.dxHtmlEditor_Icons_heRedoDisabled_Adex,
+.dxHtmlEditor_Icons_heBold_Adex,
+.dxHtmlEditor_Icons_heBoldDisabled_Adex,
+.dxHtmlEditor_Icons_heItalic_Adex,
+.dxHtmlEditor_Icons_heItalicDisabled_Adex,
+.dxHtmlEditor_Icons_heUnderline_Adex,
+.dxHtmlEditor_Icons_heUnderlineDisabled_Adex,
+.dxHtmlEditor_Icons_heStrikethrough_Adex,
+.dxHtmlEditor_Icons_heStrikethroughDisabled_Adex,
+.dxHtmlEditor_Icons_heCenter_Adex,
+.dxHtmlEditor_Icons_heCenterDisabled_Adex,
+.dxHtmlEditor_Icons_heLeft_Adex,
+.dxHtmlEditor_Icons_heLeftDisabled_Adex,
+.dxHtmlEditor_Icons_heRight_Adex,
+.dxHtmlEditor_Icons_heRightDisabled_Adex,
+.dxHtmlEditor_Icons_heJustifyFull_Adex,
+.dxHtmlEditor_Icons_heJustifyFullDisabled_Adex,
+.dxHtmlEditor_Icons_heSuperscript_Adex,
+.dxHtmlEditor_Icons_heSuperscriptDisabled_Adex,
+.dxHtmlEditor_Icons_heSubscript_Adex,
+.dxHtmlEditor_Icons_heSubscriptDisabled_Adex,
+.dxHtmlEditor_Icons_heIndent_Adex,
+.dxHtmlEditor_Icons_heIndentDisabled_Adex,
+.dxHtmlEditor_Icons_heOutdent_Adex,
+.dxHtmlEditor_Icons_heOutdentDisabled_Adex,
+.dxHtmlEditor_Icons_heInsertOrderedList_Adex,
+.dxHtmlEditor_Icons_heInsertOrderedListDisabled_Adex,
+.dxHtmlEditor_Icons_heInsertUnorderedList_Adex,
+.dxHtmlEditor_Icons_heInsertUnorderedListDisabled_Adex,
+.dxHtmlEditor_Icons_heInsertImageDialog_Adex,
+.dxHtmlEditor_Icons_heInsertImageDialogDisabled_Adex,
+.dxHtmlEditor_Icons_heInsertLinkDialog_Adex,
+.dxHtmlEditor_Icons_heInsertLinkDialogDisabled_Adex,
+.dxHtmlEditor_Icons_heInsertTableDialog_Adex,
+.dxHtmlEditor_Icons_heInsertTableDialogDisabled_Adex,
+.dxHtmlEditor_Icons_heChangeTableDialog_Adex,
+.dxHtmlEditor_Icons_heChangeTableDialogDisabled_Adex,
+.dxHtmlEditor_Icons_heChangeTableCellDialog_Adex,
+.dxHtmlEditor_Icons_heChangeTableCellDialogDisabled_Adex,
+.dxHtmlEditor_Icons_heChangeTableColumnDialog_Adex,
+.dxHtmlEditor_Icons_heChangeTableColumnDialogDisabled_Adex,
+.dxHtmlEditor_Icons_heChangeTableRowDialog_Adex,
+.dxHtmlEditor_Icons_heChangeTableRowDialogDisabled_Adex,
+.dxHtmlEditor_Icons_heInsertTableRowAbove_Adex,
+.dxHtmlEditor_Icons_heInsertTableRowAboveDisabled_Adex,
+.dxHtmlEditor_Icons_heInsertTableRowBelow_Adex,
+.dxHtmlEditor_Icons_heInsertTableRowBelowDisabled_Adex,
+.dxHtmlEditor_Icons_heInsertTableColumnOnLeft_Adex,
+.dxHtmlEditor_Icons_heInsertTableColumnOnLeftDisabled_Adex,
+.dxHtmlEditor_Icons_heInsertTableColumnOnRight_Adex,
+.dxHtmlEditor_Icons_heInsertTableColumnOnRightDisabled_Adex,
+.dxHtmlEditor_Icons_heSplitTableCellHorizontal_Adex,
+.dxHtmlEditor_Icons_heSplitTableCellHorizontalDisabled_Adex,
+.dxHtmlEditor_Icons_heSplitTableCellVertical_Adex,
+.dxHtmlEditor_Icons_heSplitTableCellVerticalDisabled_Adex,
+.dxHtmlEditor_Icons_heMergeTableCellHorizontal_Adex,
+.dxHtmlEditor_Icons_heMergeTableCellHorizontalDisabled_Adex,
+.dxHtmlEditor_Icons_heMergeTableCellVertical_Adex,
+.dxHtmlEditor_Icons_heMergeTableCellVerticalDisabled_Adex,
+.dxHtmlEditor_Icons_heDeleteTable_Adex,
+.dxHtmlEditor_Icons_heDeleteTableDisabled_Adex,
+.dxHtmlEditor_Icons_heDeleteTableColumn_Adex,
+.dxHtmlEditor_Icons_heDeleteTableColumnDisabled_Adex,
+.dxHtmlEditor_Icons_heDeleteTableRow_Adex,
+.dxHtmlEditor_Icons_heDeleteTableRowDisabled_Adex,
+.dxHtmlEditor_Icons_heUnlink_Adex,
+.dxHtmlEditor_Icons_heUnlinkDisabled_Adex,
+.dxHtmlEditor_Icons_heBackColor_Adex,
+.dxHtmlEditor_Icons_heBackColorDisabled_Adex,
+.dxHtmlEditor_Icons_heForeColor_Adex,
+.dxHtmlEditor_Icons_heForeColorDisabled_Adex,
+.dxHtmlEditor_Icons_heRemoveFormat_Adex,
+.dxHtmlEditor_Icons_heRemoveFormatDisabled_Adex,
+.dxHtmlEditor_Icons_hePrint_Adex,
+.dxHtmlEditor_Icons_hePrintDisabled_Adex,
+.dxHtmlEditor_Icons_heCheckSpelling_Adex,
+.dxHtmlEditor_Icons_heCheckSpellingDisabled_Adex,
+.dxHtmlEditor_Icons_heFullscreen_Adex,
+.dxHtmlEditor_Icons_heFullscreenDisabled_Adex,
+.dxHtmlEditor_Icons_heSaveAsDocx_Adex,
+.dxHtmlEditor_Icons_heSaveAsMht_Adex,
+.dxHtmlEditor_Icons_heSaveAsOdt_Adex,
+.dxHtmlEditor_Icons_heSaveAsPdf_Adex,
+.dxHtmlEditor_Icons_heSaveAsRtf_Adex,
+.dxHtmlEditor_Icons_heSaveAsTxt_Adex,
+.dxHtmlEditor_heToolbarPopOut_Adex,
+.dxHtmlEditor_heConstrainProportionsMiddleOn_Adex,
+.dxHtmlEditor_heConstrainProportionsMiddleOff_Adex,
+.dxHtmlEditor_heConstrainProportionsBottom_Adex,
+.dxHtmlEditor_heConstrainProportionsTop_Adex,
+.dxHtmlEditor_heConstrainProportionsMiddleOnRtl_Adex,
+.dxHtmlEditor_heConstrainProportionsMiddleOffRtl_Adex,
+.dxHtmlEditor_heConstrainProportionsBottomRtl_Adex,
+.dxHtmlEditor_heConstrainProportionsTopRtl_Adex,
+.dxHtmlEditor_RoundPanel_herpHeaderTopLeftCorner_Adex,
+.dxHtmlEditor_RoundPanel_herpHeaderTopRightCorner_Adex,
+.dxHtmlEditor_RoundPanel_herpBottomLeftCorner_Adex,
+.dxHtmlEditor_RoundPanel_herpBottomRightCorner_Adex,
+.dxHtmlEditor_RoundPanel_herpTopLeftCorner_Adex,
+.dxHtmlEditor_RoundPanel_herpTopRightCorner_Adex,
+.dxHtmlEditor_RoundPanel_herpGroupBoxBottomLeftCorner_Adex,
+.dxHtmlEditor_RoundPanel_herpGroupBoxBottomRightCorner_Adex,
+.dxHtmlEditor_RoundPanel_herpGroupBoxTopLeftCorner_Adex,
+.dxHtmlEditor_RoundPanel_herpGroupBoxTopRightCorner_Adex,
+.dxHtmlEditor_heSizeGrip_Adex,
+.dxHtmlEditor_heSizeGripRtl_Adex,
+.dxHtmlEditor_heErrorFrameCloseButton_Adex {
+    background-image: url('sprite.png');
+    -background-image: url('sprite.gif'); /* for IE6 */
+    background-repeat: no-repeat;
+    background-color: transparent;
+}
+
+.dxHtmlEditor_heConstrainProportionsMiddleOn_Adex,
+.dxHtmlEditor_heConstrainProportionsMiddleOff_Adex,
+.dxHtmlEditor_heConstrainProportionsBottom_Adex,
+.dxHtmlEditor_heConstrainProportionsTop_Adex,
+.dxHtmlEditor_RoundPanel_herpHeaderTopLeftCorner_Adex,
+.dxHtmlEditor_RoundPanel_herpHeaderTopRightCorner_Adex,
+.dxHtmlEditor_RoundPanel_herpBottomLeftCorner_Adex,
+.dxHtmlEditor_RoundPanel_herpBottomRightCorner_Adex,
+.dxHtmlEditor_RoundPanel_herpTopLeftCorner_Adex,
+.dxHtmlEditor_RoundPanel_herpTopRightCorner_Adex,
+.dxHtmlEditor_RoundPanel_herpGroupBoxBottomLeftCorner_Adex,
+.dxHtmlEditor_RoundPanel_herpGroupBoxBottomRightCorner_Adex,
+.dxHtmlEditor_RoundPanel_herpGroupBoxTopLeftCorner_Adex,
+.dxHtmlEditor_RoundPanel_herpGroupBoxTopRightCorner_Adex
+{
+	display:block;
+}
+
+.dxHtmlEditor_Icons_heCut_Adex {
+    background-position: -48px -74px;
+    width: 16px;
+    height: 16px;
+}
+
+.dxHtmlEditor_Icons_heCutDisabled_Adex {
+    background-position: -72px -74px;
+    width: 16px;
+    height: 16px;
+}
+
+.dxHtmlEditor_Icons_heCopy_Adex {
+    background-position: 0px -74px;
+    width: 16px;
+    height: 16px;
+}
+
+.dxHtmlEditor_Icons_heCopyDisabled_Adex {
+    background-position: -24px -74px;
+    width: 16px;
+    height: 16px;
+}
+
+.dxHtmlEditor_Icons_hePaste_Adex {
+    background-position: -96px -194px;
+    width: 16px;
+    height: 16px;
+}
+
+.dxHtmlEditor_Icons_hePasteDisabled_Adex {
+    background-position: -120px -194px;
+    width: 16px;
+    height: 16px;
+}
+
+.dxHtmlEditor_Icons_hePasteFromWord_Adex {
+    background-position: -144px -194px;
+    width: 16px;
+    height: 16px;
+}
+
+.dxHtmlEditor_Icons_hePasteFromWordDisabled_Adex {
+    background-position: -168px -194px;
+    width: 16px;
+    height: 16px;
+}
+
+.dxHtmlEditor_Icons_heUndo_Adex {
+    background-position: -96px -266px;
+    width: 16px;
+    height: 16px;
+}
+
+.dxHtmlEditor_Icons_heUndoDisabled_Adex {
+    background-position: -120px -266px;
+    width: 16px;
+    height: 16px;
+}
+
+.dxHtmlEditor_Icons_heRedo_Adex {
+    background-position: -48px -218px;
+    width: 16px;
+    height: 16px;
+}
+
+.dxHtmlEditor_Icons_heRedoDisabled_Adex {
+    background-position: -72px -218px;
+    width: 16px;
+    height: 16px;
+}
+
+.dxHtmlEditor_Icons_heBold_Adex {
+    background-position: -48px -26px;
+    width: 16px;
+    height: 16px;
+}
+
+.dxHtmlEditor_Icons_heBoldDisabled_Adex {
+    background-position: -72px -26px;
+    width: 16px;
+    height: 16px;
+}
+
+.dxHtmlEditor_Icons_heItalic_Adex {
+    background-position: 0px -170px;
+    width: 16px;
+    height: 16px;
+}
+
+.dxHtmlEditor_Icons_heItalicDisabled_Adex {
+    background-position: -24px -170px;
+    width: 16px;
+    height: 16px;
+}
+
+.dxHtmlEditor_Icons_heUnderline_Adex {
+    background-position: -48px -266px;
+    width: 16px;
+    height: 16px;
+}
+
+.dxHtmlEditor_Icons_heUnderlineDisabled_Adex {
+    background-position: -72px -266px;
+    width: 16px;
+    height: 16px;
+}
+
+.dxHtmlEditor_Icons_heStrikethrough_Adex {
+    background-position: -96px -242px;
+    width: 16px;
+    height: 16px;
+}
+
+.dxHtmlEditor_Icons_heStrikethroughDisabled_Adex {
+    background-position: -120px -242px;
+    width: 16px;
+    height: 16px;
+}
+
+.dxHtmlEditor_Icons_heCenter_Adex {
+    background-position: -96px -26px;
+    width: 16px;
+    height: 16px;
+}
+
+.dxHtmlEditor_Icons_heCenterDisabled_Adex {
+    background-position: -120px -26px;
+    width: 16px;
+    height: 16px;
+}
+
+.dxHtmlEditor_Icons_heLeft_Adex {
+    background-position: -96px -170px;
+    width: 16px;
+    height: 16px;
+}
+
+.dxHtmlEditor_Icons_heLeftDisabled_Adex {
+    background-position: -120px -170px;
+    width: 16px;
+    height: 16px;
+}
+
+.dxHtmlEditor_Icons_heRight_Adex {
+    background-position: -144px -218px;
+    width: 16px;
+    height: 16px;
+}
+
+.dxHtmlEditor_Icons_heRightDisabled_Adex {
+    background-position: -168px -218px;
+    width: 16px;
+    height: 16px;
+}
+
+.dxHtmlEditor_Icons_heJustifyFull_Adex {
+    background-position: -48px -170px;
+    width: 16px;
+    height: 16px;
+}
+
+.dxHtmlEditor_Icons_heJustifyFullDisabled_Adex {
+    background-position: -72px -170px;
+    width: 16px;
+    height: 16px;
+}
+
+.dxHtmlEditor_Icons_heSuperscript_Adex {
+    background-position: 0px -266px;
+    width: 16px;
+    height: 16px;
+}
+
+.dxHtmlEditor_Icons_heSuperscriptDisabled_Adex {
+    background-position: -24px -266px;
+    width: 16px;
+    height: 16px;
+}
+
+.dxHtmlEditor_Icons_heSubscript_Adex {
+    background-position: -144px -242px;
+    width: 16px;
+    height: 16px;
+}
+
+.dxHtmlEditor_Icons_heSubscriptDisabled_Adex {
+    background-position: -168px -242px;
+    width: 16px;
+    height: 16px;
+}
+
+.dxHtmlEditor_Icons_heIndent_Adex {
+    background-position: -96px -98px;
+    width: 16px;
+    height: 16px;
+}
+
+.dxHtmlEditor_Icons_heIndentDisabled_Adex {
+    background-position: -120px -98px;
+    width: 16px;
+    height: 16px;
+}
+
+.dxHtmlEditor_Icons_heOutdent_Adex {
+    background-position: -48px -194px;
+    width: 16px;
+    height: 16px;
+}
+
+.dxHtmlEditor_Icons_heOutdentDisabled_Adex {
+    background-position: -72px -194px;
+    width: 16px;
+    height: 16px;
+}
+
+.dxHtmlEditor_Icons_heInsertOrderedList_Adex {
+    background-position: -48px -122px;
+    width: 16px;
+    height: 16px;
+}
+
+.dxHtmlEditor_Icons_heInsertOrderedListDisabled_Adex {
+    background-position: -72px -122px;
+    width: 16px;
+    height: 16px;
+}
+
+.dxHtmlEditor_Icons_heInsertUnorderedList_Adex {
+    background-position: -144px -146px;
+    width: 16px;
+    height: 16px;
+}
+
+.dxHtmlEditor_Icons_heInsertUnorderedListDisabled_Adex {
+    background-position: -168px -146px;
+    width: 16px;
+    height: 16px;
+}
+
+.dxHtmlEditor_Icons_heInsertImageDialog_Adex {
+    background-position: -144px -98px;
+    width: 16px;
+    height: 16px;
+}
+
+.dxHtmlEditor_Icons_heInsertImageDialogDisabled_Adex {
+    background-position: -168px -98px;
+    width: 16px;
+    height: 16px;
+}
+
+.dxHtmlEditor_Icons_heInsertLinkDialog_Adex {
+    background-position: 0px -122px;
+    width: 16px;
+    height: 16px;
+}
+
+.dxHtmlEditor_Icons_heInsertLinkDialogDisabled_Adex {
+    background-position: -24px -122px;
+    width: 16px;
+    height: 16px;
+}
+
+.dxHtmlEditor_Icons_heInsertTableDialog_Adex {
+    background-position: 0px -146px;
+    width: 16px;
+    height: 16px;
+}
+
+.dxHtmlEditor_Icons_heInsertTableDialogDisabled_Adex {
+    background-position: -24px -146px;
+    width: 16px;
+    height: 16px;
+}
+
+.dxHtmlEditor_Icons_heChangeTableDialog_Adex {
+    background-position: -48px -50px;
+    width: 16px;
+    height: 16px;
+}
+
+.dxHtmlEditor_Icons_heChangeTableDialogDisabled_Adex {
+    background-position: -72px -50px;
+    width: 16px;
+    height: 16px;
+}
+
+.dxHtmlEditor_Icons_heChangeTableCellDialog_Adex {
+    background-position: -144px -26px;
+    width: 16px;
+    height: 16px;
+}
+
+.dxHtmlEditor_Icons_heChangeTableCellDialogDisabled_Adex {
+    background-position: -168px -26px;
+    width: 16px;
+    height: 16px;
+}
+
+.dxHtmlEditor_Icons_heChangeTableColumnDialog_Adex {
+    background-position: 0px -50px;
+    width: 16px;
+    height: 16px;
+}
+
+.dxHtmlEditor_Icons_heChangeTableColumnDialogDisabled_Adex {
+    background-position: -24px -50px;
+    width: 16px;
+    height: 16px;
+}
+
+.dxHtmlEditor_Icons_heChangeTableRowDialog_Adex {
+    background-position: -96px -50px;
+    width: 16px;
+    height: 16px;
+}
+
+.dxHtmlEditor_Icons_heChangeTableRowDialogDisabled_Adex {
+    background-position: -120px -50px;
+    width: 16px;
+    height: 16px;
+}
+
+.dxHtmlEditor_Icons_heInsertTableRowAbove_Adex {
+    background-position: -48px -146px;
+    width: 16px;
+    height: 16px;
+}
+
+.dxHtmlEditor_Icons_heInsertTableRowAboveDisabled_Adex {
+    background-position: -72px -146px;
+    width: 16px;
+    height: 16px;
+}
+
+.dxHtmlEditor_Icons_heInsertTableRowBelow_Adex {
+    background-position: -96px -146px;
+    width: 16px;
+    height: 16px;
+}
+
+.dxHtmlEditor_Icons_heInsertTableRowBelowDisabled_Adex {
+    background-position: -120px -146px;
+    width: 16px;
+    height: 16px;
+}
+
+.dxHtmlEditor_Icons_heInsertTableColumnOnLeft_Adex {
+    background-position: -96px -122px;
+    width: 16px;
+    height: 16px;
+}
+
+.dxHtmlEditor_Icons_heInsertTableColumnOnLeftDisabled_Adex {
+    background-position: -120px -122px;
+    width: 16px;
+    height: 16px;
+}
+
+.dxHtmlEditor_Icons_heInsertTableColumnOnRight_Adex {
+    background-position: -144px -122px;
+    width: 16px;
+    height: 16px;
+}
+
+.dxHtmlEditor_Icons_heInsertTableColumnOnRightDisabled_Adex {
+    background-position: -168px -122px;
+    width: 16px;
+    height: 16px;
+}
+
+.dxHtmlEditor_Icons_heSplitTableCellHorizontal_Adex {
+    background-position: 0px -242px;
+    width: 16px;
+    height: 16px;
+}
+
+.dxHtmlEditor_Icons_heSplitTableCellHorizontalDisabled_Adex {
+    background-position: -24px -242px;
+    width: 16px;
+    height: 16px;
+}
+
+.dxHtmlEditor_Icons_heSplitTableCellVertical_Adex {
+    background-position: -48px -242px;
+    width: 16px;
+    height: 16px;
+}
+
+.dxHtmlEditor_Icons_heSplitTableCellVerticalDisabled_Adex {
+    background-position: -72px -242px;
+    width: 16px;
+    height: 16px;
+}
+
+.dxHtmlEditor_Icons_heMergeTableCellHorizontal_Adex {
+    background-position: -144px -170px;
+    width: 16px;
+    height: 16px;
+}
+
+.dxHtmlEditor_Icons_heMergeTableCellHorizontalDisabled_Adex {
+    background-position: -168px -170px;
+    width: 16px;
+    height: 16px;
+}
+
+.dxHtmlEditor_Icons_heMergeTableCellVertical_Adex {
+    background-position: 0px -194px;
+    width: 16px;
+    height: 16px;
+}
+
+.dxHtmlEditor_Icons_heMergeTableCellVerticalDisabled_Adex {
+    background-position: -24px -194px;
+    width: 16px;
+    height: 16px;
+}
+
+.dxHtmlEditor_Icons_heDeleteTable_Adex {
+    background-position: -96px -74px;
+    width: 16px;
+    height: 16px;
+}
+
+.dxHtmlEditor_Icons_heDeleteTableDisabled_Adex {
+    background-position: -120px -74px;
+    width: 16px;
+    height: 16px;
+}
+
+.dxHtmlEditor_Icons_heDeleteTableColumn_Adex {
+    background-position: -144px -74px;
+    width: 16px;
+    height: 16px;
+}
+
+.dxHtmlEditor_Icons_heDeleteTableColumnDisabled_Adex {
+    background-position: -168px -74px;
+    width: 16px;
+    height: 16px;
+}
+
+.dxHtmlEditor_Icons_heDeleteTableRow_Adex {
+    background-position: 0px -98px;
+    width: 16px;
+    height: 16px;
+}
+
+.dxHtmlEditor_Icons_heDeleteTableRowDisabled_Adex {
+    background-position: -24px -98px;
+    width: 16px;
+    height: 16px;
+}
+
+.dxHtmlEditor_Icons_heUnlink_Adex {
+    background-position: -144px -266px;
+    width: 16px;
+    height: 16px;
+}
+
+.dxHtmlEditor_Icons_heUnlinkDisabled_Adex {
+    background-position: -168px -266px;
+    width: 16px;
+    height: 16px;
+}
+
+.dxHtmlEditor_Icons_heBackColor_Adex {
+    background-position: 0px -26px;
+    width: 16px;
+    height: 13px;
+}
+
+.dxHtmlEditor_Icons_heBackColorDisabled_Adex {
+    background-position: -24px -26px;
+    width: 16px;
+    height: 13px;
+}
+
+.dxHtmlEditor_Icons_heForeColor_Adex {
+    background-position: -48px -98px;
+    width: 16px;
+    height: 13px;
+}
+
+.dxHtmlEditor_Icons_heForeColorDisabled_Adex {
+    background-position: -72px -98px;
+    width: 16px;
+    height: 13px;
+}
+
+.dxHtmlEditor_Icons_heRemoveFormat_Adex {
+    background-position: -96px -218px;
+    width: 16px;
+    height: 16px;
+}
+
+.dxHtmlEditor_Icons_heRemoveFormatDisabled_Adex {
+    background-position: -120px -218px;
+    width: 16px;
+    height: 16px;
+}
+
+.dxHtmlEditor_Icons_hePrint_Adex {
+    background-position: 0px -218px;
+    width: 16px;
+    height: 16px;
+}
+
+.dxHtmlEditor_Icons_hePrintDisabled_Adex {
+    background-position: -24px -218px;
+    width: 16px;
+    height: 16px;
+}
+
+.dxHtmlEditor_Icons_heCheckSpelling_Adex {
+    background-position: -144px -50px;
+    width: 16px;
+    height: 16px;
+}
+
+.dxHtmlEditor_Icons_heCheckSpellingDisabled_Adex {
+    background-position: -168px -50px;
+    width: 16px;
+    height: 16px;
+}
+
+.dxHtmlEditor_Icons_heFullscreen_Adex {
+    background-position: -24px -290px;
+    width: 16px;
+    height: 16px;
+}
+.dxHtmlEditor_Icons_heFullscreenDisabled_Adex {
+	background-position: -24px -314px;
+    width: 16px;
+    height: 16px;
+}
+
+.dxHtmlEditor_Icons_heSaveAsDocx_Adex
+{
+    background-position: -48px -290px;
+    width: 16px;
+    height: 16px;
+}
+
+.dxHtmlEditor_Icons_heSaveAsMht_Adex
+{
+    background-position: -72px -290px;
+    width: 16px;
+    height: 16px;
+}
+
+.dxHtmlEditor_Icons_heSaveAsOdt_Adex
+{
+    background-position: -96px -290px;
+    width: 16px;
+    height: 16px;
+}
+
+.dxHtmlEditor_Icons_heSaveAsPdf_Adex
+{
+    background-position: -120px -290px;
+    width: 16px;
+    height: 16px;
+}
+
+.dxHtmlEditor_Icons_heSaveAsRtf_Adex
+{
+    background-position: -144px -290px;
+    width: 16px;
+    height: 16px;
+}
+
+.dxHtmlEditor_Icons_heSaveAsTxt_Adex
+{
+    background-position: -168px -290px;
+    width: 16px;
+    height: 16px;
+}
+
+.dxHtmlEditor_heToolbarPopOut_Adex {
+    background-position: -131px 0px;
+    width: 10px;
+    height: 7px;
+}
+
+.dxHtmlEditor_heConstrainProportionsMiddleOn_Adex {
+    background-position: -19px 0px;
+    width: 11px;
+    height: 18px;
+}
+
+.dxHtmlEditor_heConstrainProportionsMiddleOff_Adex {
+    background-position: 0px 0px;
+    width: 11px;
+    height: 18px;
+}
+
+.dxHtmlEditor_heConstrainProportionsBottom_Adex {
+    background-position: -38px 0px;
+    width: 11px;
+    height: 6px;
+}
+
+.dxHtmlEditor_heConstrainProportionsTop_Adex {
+    background-position: -38px -14px;
+    width: 11px;
+    height: 5px;
+}
+
+.dxHtmlEditor_heConstrainProportionsMiddleOnRtl_Adex {
+    background-position: -162px 0px;
+    width: 11px;
+    height: 18px;
+}
+
+.dxHtmlEditor_heConstrainProportionsMiddleOffRtl_Adex {
+    background-position: -181px 0px;
+    width: 11px;
+    height: 18px;
+}
+
+.dxHtmlEditor_heConstrainProportionsBottomRtl_Adex {
+    background-position: -143px 0px;
+    width: 11px;
+    height: 6px;
+}
+
+.dxHtmlEditor_heConstrainProportionsTopRtl_Adex {
+    background-position: -143px -14px;
+    width: 11px;
+    height: 5px;
+}
+
+.dxHtmlEditor_RoundPanel_herpHeaderTopLeftCorner_Adex {
+    background-position: -109px 0px;
+    width: 8px;
+    height: 8px;
+}
+
+.dxHtmlEditor_RoundPanel_herpHeaderTopRightCorner_Adex {
+    background-position: -122px 0px;
+    width: 8px;
+    height: 8px;
+}
+
+.dxHtmlEditor_RoundPanel_herpBottomLeftCorner_Adex {
+    background-position: -57px -13px;
+    width: 8px;
+    height: 8px;
+}
+
+.dxHtmlEditor_RoundPanel_herpBottomRightCorner_Adex {
+    background-position: -70px -13px;
+    width: 8px;
+    height: 8px;
+}
+
+.dxHtmlEditor_RoundPanel_herpTopLeftCorner_Adex {
+    background-position: -57px 0px;
+    width: 8px;
+    height: 8px;
+}
+
+.dxHtmlEditor_RoundPanel_herpTopRightCorner_Adex {
+    background-position: -70px 0px;
+    width: 8px;
+    height: 8px;
+}
+
+.dxHtmlEditor_RoundPanel_herpGroupBoxBottomLeftCorner_Adex {
+    background-position: -83px -13px;
+    width: 8px;
+    height: 8px;
+}
+
+.dxHtmlEditor_RoundPanel_herpGroupBoxBottomRightCorner_Adex {
+    background-position: -96px -13px;
+    width: 8px;
+    height: 8px;
+}
+
+.dxHtmlEditor_RoundPanel_herpGroupBoxTopLeftCorner_Adex {
+    background-position: -83px 0px;
+    width: 8px;
+    height: 8px;
+}
+
+.dxHtmlEditor_RoundPanel_herpGroupBoxTopRightCorner_Adex {
+    background-position: -96px 0px;
+    width: 8px;
+    height: 8px;
+}
+
+.dxHtmlEditor_heSizeGrip_Adex {
+    background-position: 0px -290px;
+    width: 16px;
+    height: 16px;
+}
+.dxHtmlEditor_heErrorFrameCloseButton_Adex {
+    background-position: -109px -12px;
+    width: 13px;
+    height: 9px;
+}
+
+.dxHtmlEditor_heSizeGripRtl_Adex {
+    background-position: 0px -314px;
+    width: 16px;
+    height: 16px;
+}

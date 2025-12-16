@@ -1,0 +1,190 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="Site.master.cs" Inherits="AdMonitorData.SiteMaster" %>
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en">
+<head runat="server">
+    <script type="text/javascript" src="/Scripts/jquery-1.4.1.js"></script>
+    <script type="text/javascript" src="/Scripts/site.js"></script>
+    <script type="text/javascript" src="/Scripts/jquery.min.js"></script>
+    <script type="text/javascript" src="/Scripts/jquery-1.5.1.min.js"></script>
+    <script type="text/javascript" src="/Scripts/jquery.easing-1.3.pack.js"></script>
+    <script type="text/javascript" src="/Scripts/jquery.fancybox-1.3.4.pack.js"></script>
+    <script type="text/javascript" src="/Scripts/jquery.mousewheel-3.0.4.pack.js"></script>
+    <link href="~/Styles/jquery.fancybox-1.3.4.css" media="screen" rel="stylesheet" type="text/css" />
+    <link href="~/Styles/Site.css" rel="stylesheet" type="text/css" />
+    <link href="~/Styles/qsf.css" rel="stylesheet" type="text/css" />
+    <style type="text/css">
+        .statusLogin {
+            font-size: 14px;
+            text-align: right;
+            color: white;
+            margin-top: -9px;
+        }
+    </style>
+    <asp:ContentPlaceHolder ID="HeadContent" runat="server">
+    </asp:ContentPlaceHolder>
+</head>
+<body>
+    <form runat="server">
+    <div class="page">
+        <div class="header">
+            Ad Monitor Admin
+        </div>
+        <%if (username == "admuser")
+          {%>
+        <div class="menu">
+            <ul>
+            </ul>
+
+            <%}
+          else
+          { %>
+            <div class="menu">
+                <ul>
+                    <li><a href="#">Manage Model</a>
+                        <ul>
+                            <li><a href="/ManageModel/SectorPage.aspx">Sector </a></li>
+                            <li><a href="/ManageModel/GroupPage.aspx">Group </a></li>
+                            <li><a href="/ManageModel/ProductPage.aspx">Product </a></li>
+                            <li><a href="/ManageModel/AdvertiserPage.aspx">Advertiser </a></li>
+                            <li><a href="/ManageModel/BrandPage.aspx">Brand </a></li>
+                            <li><a href="/ManageModel/ModelPage.aspx">Model </a></li>
+                        </ul>
+                    </li>
+                    <li><a href="#">Manage Banner</a>
+                        <ul>
+                            <li><a href="/ManageBanner/CheckBannerRunPage.aspx">Check Banner On Site</a></li>
+                            <li><a href="/ManageBanner/BannerAddedInfoPage.aspx">Check Banner Old</a></li>
+                            <li><a href="/ManageBanner/BannerPage.aspx">Banner </a></li>
+                        </ul>
+                    </li>
+                    <li><a href="#">Manage Campaign</a>
+                        <ul>
+                            <li><a href="/ManageCampaign/CampaignPage.aspx">Campaign</a></li>
+                            <li><a href="/ManageCampaign/AddPositionPage.aspx">Add Position </a></li>
+                            <li><a href="/ManageCampaign/AddCampaignPage.aspx">Add Campaign </a></li>
+                        </ul>
+                    </li>
+                    <li><a href="#">Manage Website</a>
+                        <ul>
+                            <li><a href="/ManageSite/PublisherPage.aspx">Publisher </a></li>
+                            <li><a href="/ManageSite/SitePage.aspx">Site </a></li>
+                            <li><a href="/ManageSite/Page.aspx">Page </a></li>
+                            <li><a href="/ManageSite/TypePage.aspx">Type Page </a></li>
+                            <li><a href="/ManageSite/PositionPage.aspx">Position </a></li>
+                        </ul>
+                    </li>
+                    <li><a href="#">Manage Price</a>
+                        <ul>
+                            <li><a href="/ManagePrice/PositionPricePage.aspx">Position Price </a></li>
+                            <li><a href="/ManagePrice/RatePage.aspx">Rate</a></li>
+                        </ul>
+                    </li>
+                    <%if (username == "adm")
+                      {%>
+                    <li><a href="#">Manage Data</a>
+                        <ul>
+                            <li><a href="/ManageData/ReportPage.aspx">Report</a></li>
+                            <li><a href="/ManageData/ImportDataPage.aspx">Import Data</a></li>
+                            <li><a href="/ManageData/FixDataErrorPage.aspx">Fix Data</a></li>
+                            <li><a href="/Account/Register.aspx">Create Account</a></li>
+                        </ul>
+                    </li>
+                    <%}%>
+                </ul>
+                <%} %>
+                <%if (Session["Userlogin"] != null)
+                  { %>
+                <p class="statusLogin">
+                    Hello: <a href="#" style="color: Silver">
+                        <%=username%></a> (
+                    <asp:LinkButton ID="linkbtnLogout" runat="server" OnClick="linkbtnLogout_Click"> <span style="font-size: 12px; color: Orange; text-decoration: none">Logout</span></asp:LinkButton>)
+                </p>
+                <%}
+                  else
+                  { %>
+                <p class="statusLogin">
+                    You are not login
+                </p>
+                <%} %>
+            </div>
+            <div class="main">
+                <div class="left">
+                    <div class="leftmenu" id="leftmenu1">
+                        <div class="menutitle">
+                            Manage model
+                        </div>
+                        <ul>
+                            <li><a href='/ManageModel/SectorPage.aspx'>Sector</a></li>
+                            <li><a href='/ManageModel/GroupPage.aspx'>Group</a></li>
+                            <li><a href='/ManageModel/ProductPage.aspx'>Product</a></li>
+                            <li><a href='/ManageModel/AdvertiserPage.aspx'>Advertiser</a></li>
+                            <li><a href='/ManageModel/BrandPage.aspx'>Brand</a></li>
+                            <li><a href="/ManageModel/ModelPage.aspx">Model</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="leftmenu" id="leftmenu2">
+                        <div class="menutitle">
+                            Manage Banner
+                        </div>
+                        <ul>
+                            <li><a href='/ManageBanner/CheckBannerRunPage.aspx'>Check Banner On Site</a></li>
+                            <li><a href="/ManageBanner/BannerAddedInfoPage.aspx">Check Banner Old</a></li>
+                            <li><a href='/ManageBanner/BannerPage.aspx'>Banner</a></li>
+                        </ul>
+                    </div>
+                    <div class="leftmenu" id="leftmenu3">
+                        <div class="menutitle">
+                            Manage Campaign
+                        </div>
+                        <ul>
+                            <li><a href='/ManageCampaign/CampaignPage.aspx'>Campaign</a></li>
+                            <li><a href="/ManageCampaign/AddPositionPage.aspx">Add Position </a></li>
+                            <li><a href="/ManageCampaign/AddCampaignPage.aspx">Add Campaign </a></li>
+                        </ul>
+                    </div>
+                    <div class="leftmenu" id="leftmenu4">
+                        <div class="menutitle">
+                            Manage Site
+                        </div>
+                        <ul>
+                            <li><a href='/ManageSite/PublisherPage.aspx'>Publisher</a></li>
+                            <li><a href='/ManageSite/SitePage.aspx'>Site</a></li>
+                            <li><a href='/ManageSite/Page.aspx'>Page </a></li>
+                            <li><a href='/ManageSite/TypePage.aspx'>Type Page </a></li>
+                            <li><a href='/ManageSite/PositionPage.aspx'>Position</a></li>
+                        </ul>
+                    </div>
+                    <div class="leftmenu" id="leftmenu5">
+                        <div class="menutitle">
+                            Manage Price
+                        </div>
+                        <ul>
+                            <li><a href='/ManagePrice/PositionPricePage.aspx'>Position Price </a></li>
+                            <li><a href='/ManagePrice/RatePage.aspx'>Rate</a></li>
+                        </ul>
+                    </div>
+                    <div class="leftmenu" id="leftmenu6">
+                        <div class="menutitle">
+                            Manage Data
+                        </div>
+                        <ul>
+                            <li><a href='/ManageData/ReportPage.aspx'>Report</a></li>
+                            <li><a href="/ManageData/ImportDataPage.aspx">Import Data</a></li>
+                            <li><a href="/ManageData/FixDataErrorPage.aspx">Fix Data</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="right">
+                    <asp:ContentPlaceHolder ID="MainContent" runat="server" />
+                </div>
+            </div>
+            <div class="clear">
+            </div>
+        </div>
+        <div class="footer">
+        </div>
+    </form>
+</body>
+</html>

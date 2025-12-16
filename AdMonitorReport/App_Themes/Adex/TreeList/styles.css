@@ -1,0 +1,264 @@
+.dxtlControl_Adex
+{
+	cursor: default;
+	font: 12px Tahoma;
+	color: black;
+	border: 1px none #b8d46d;
+}
+.dxtlControl_Adex caption
+{
+	background: #AFC185 none;
+	color: white;
+	border-left: 1px solid white;
+	font-size: 15px;
+	text-align: center;
+	padding: 3px;
+}
+
+/* Indent cells */
+.dxtlIndent_Adex,
+.dxtlIndentWithButton_Adex
+{
+	vertical-align: top;
+	background: white none no-repeat top center;
+}
+.dxtlIndent_Adex
+{
+	padding: 0 11px;
+}
+.dxtlIndentWithButton_Adex
+{
+	padding: 7px;
+}
+.dxtlSelectionCell_Adex
+{
+	border: 1px solid #d3e4a6;
+}
+
+/* Tree-lines cells */
+.dxtlLineRoot_Adex
+{
+	background: White url('CssImages/TreeLineRoot.gif') repeat-y top center;
+}
+.dxtlLineFirst_Adex
+{
+	background-image: url('CssImages/TreeLineFirst.gif');
+}
+.dxtlLineMiddle_Adex
+{
+	background-image: url('CssImages/TreeLineMiddle.gif');
+}
+.dxtlLineLast_Adex
+{
+	background-image: url('CssImages/TreeLineLast.gif');
+}
+
+.dxtlLineFirstRtl_Adex
+{
+	background-image: url('CssImages/TreeLineFirstRtl.gif');
+}
+.dxtlLineMiddleRtl_Adex
+{
+	background-image: url('CssImages/TreeLineMiddleRtl.gif');
+}
+.dxtlLineLastRtl_Adex
+{
+	background-image: url('CssImages/TreeLineLastRtl.gif');
+}
+
+
+/* Headers */
+.dxtlHeader_Adex
+{
+	background: #9cc525 none;
+	border-right: 1px none white;
+	border: 1px solid white;
+	padding: 4px 4px 5px;
+	font-weight: normal;
+}
+.dxtlHeader_Adex table.dxtl
+{
+	border-collapse: collapse;
+	width: 100%;
+}
+.dxtlHeader_Adex td.dxtl
+{
+	padding: 0;
+}
+.dxtlHeader_Adex,
+.dxtlHeader_Adex td.dxtl
+{
+	color: white;
+	white-space: nowrap;
+	text-align: left;
+}
+
+/* Nodes */
+.dxtlNode_Adex
+{
+	background: white none;
+}
+.dxtlAltNode_Adex
+{
+	background: #EEF4E0 none;
+}
+.dxtlSelectedNode_Adex
+{
+	background: #FFAF4D none;
+}
+.dxtlFocusedNode_Adex
+{
+	background: #F4921B none;
+	color: white;
+}
+.dxtlInlineEditNode_Adex
+{
+	background: #D3E4A6 none;
+}
+.dxtlEditFormDisplayNode_Adex
+{
+	background: #E5EECF none;
+}
+.dxtlNode_Adex td.dxtl, 
+.dxtlAltNode_Adex  td.dxtl, 
+.dxtlSelectedNode_Adex td.dxtl, 
+.dxtlFocusedNode_Adex td.dxtl,
+.dxtlEditFormDisplayNode_Adex td.dxtl,
+.dxtlCommandCell_Adex
+{
+	padding: 4px 4px 5px;
+	border: 1px solid #d3e4a6;
+	white-space: nowrap;
+}
+.dxtlInlineEditNode_Adex td.dxtl
+{
+	border: 1px solid #d3e4a6;
+	padding: 1px;
+}
+
+/* Preview */
+.dxtlPreview_Adex
+{
+	background: #E5EECF none;
+	color: #899766;
+	padding: 15px 15px 20px;
+	border: 1px solid #d3e4a6;
+}
+
+/* Footers */
+.dxtlGroupFooter_Adex
+{
+	background-color: #d6e4b1;
+}
+.dxtlFooter_Adex
+{
+	background-color: #C2D491;
+}
+.dxtlGroupFooter_Adex td.dxtl,
+.dxtlFooter_Adex td.dxtl
+{
+	padding: 5px 4px 6px;
+	white-space: nowrap;
+	border-right: 1px solid #d3e4a6;
+	border-left: 1px solid #d3e4a6;
+	border: 1px solid White;
+}
+
+/* Pagers */
+.dxtlPagerTopPanel_Adex
+{
+	border-bottom: 1px none #b8d46d;
+	background: #e5eecf none;
+}
+.dxtlPagerBottomPanel_Adex
+{
+	border-top: 1px none #b8d46d;
+	background: #e5eecf none;
+}
+
+/* Editing */
+.dxtlEditForm_Adex
+{
+	background: white none;
+	border: 1px solid #d3e4a6;
+	padding: 8px 10px 10px;
+}
+.dxtlEditFormCaption_Adex,
+.dxtlEditFormEditCell_Adex
+{
+	padding: 4px;
+}
+.dxtlEditFormCaption_Adex
+{
+	padding-left: 10px;
+	white-space: nowrap;
+}
+.dxtlError_Adex
+{
+	background: #FFC8C8 none;
+	color: #FF0000;
+	padding: 6px 10px;
+	border: 1px solid #cfcfcf;
+}
+.dxtlPopupEditForm_Adex
+{
+	padding: 12px;
+}
+
+/* Links */
+.dxtlControl_Adex a,
+.dxtlCommandCell_Adex a
+{
+	color: #7A9F0E;
+}
+.dxtlControl_Adex a:hover
+{
+	color: #F4921B;
+}
+.dxtlHeader_Adex a,
+.dxtlHeader_Adex a:hover,
+.dxtlFocusedNode_Adex a,
+.dxtlFocusedNode_Adex a:hover,
+.dxtlSelectedNode_Adex a, 
+.dxtlSelectedNode_Adex a:hover
+{
+	color: White;
+}
+.dxtlCommandCell_Adex a
+{
+	margin-right: 3px;
+}
+.dxtlPopupEditForm_Adex .dxtlCommandCell_Adex a
+{
+	color: #7A9F0E;
+}
+
+/* Loading panel */
+.dxtlLoadingPanel_Adex
+{
+	border: 1px Solid #9CC525;
+	background-color: White;
+	font: 12px Tahoma;
+	color: Black;
+}
+.dxtlLoadingPanel_Adex td.dx
+{
+	white-space: nowrap;
+	text-align: center;
+	padding: 12px;
+}
+.dxtlLoadingDiv_Adex
+{
+	background: white none;
+	opacity: 0.01;
+	filter: alpha(opacity=1);
+}
+
+/* Disabled */
+.dxtlDisabled_Adex,
+.dxtlDisabled_Adex .dxtl_Adex
+{
+	color: #808080;
+	cursor: default;
+}
+

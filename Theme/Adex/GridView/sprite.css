@@ -1,0 +1,120 @@
+.dxGridView_gvCollapsedButton_Adex,
+.dxGridView_gvCollapsedButtonRtl_Adex,
+.dxGridView_gvExpandedButton_Adex,
+.dxGridView_gvExpandedButtonRtl_Adex,
+.dxGridView_gvDetailCollapsedButton_Adex,
+.dxGridView_gvDetailCollapsedButtonRtl_Adex,
+.dxGridView_gvDetailExpandedButton_Adex,
+.dxGridView_gvDetailExpandedButtonRtl_Adex,
+.dxGridView_gvFilterRowButton_Adex,
+.dxGridView_gvHeaderFilter_Adex,
+.dxGridView_gvHeaderFilterActive_Adex,
+.dxGridView_gvHeaderSortDown_Adex,
+.dxGridView_gvHeaderSortUp_Adex,
+.dxGridView_gvDragAndDropArrowDown_Adex,
+.dxGridView_gvDragAndDropArrowUp_Adex,
+.dxGridView_gvDragAndDropHideColumn_Adex,
+.dxGridView_gvParentGroupRows_Adex,
+.dxGridView_WindowResizer_Adex,
+.dxGridView_WindowResizerRtl_Adex {
+    background-image: url('sprite.png');
+    -background-image: url('sprite.gif'); /* for IE6 */
+    background-repeat: no-repeat;
+    background-color: transparent;
+}
+
+.dxGridView_gvCollapsedButton_Adex,
+.dxGridView_gvCollapsedButtonRtl_Adex {
+    background-position: -36px 0px;
+    width: 15px;
+    height: 15px;
+}
+
+.dxGridView_gvExpandedButton_Adex,
+.dxGridView_gvExpandedButtonRtl_Adex {
+    background-position: -36px -18px;
+    width: 15px;
+    height: 15px;
+}
+
+.dxGridView_gvDetailCollapsedButton_Adex,
+.dxGridView_gvDetailCollapsedButtonRtl_Adex {
+    background-position: -53px 0px;
+    width: 9px;
+    height: 10px;
+}
+
+.dxGridView_gvDetailExpandedButton_Adex,
+.dxGridView_gvDetailExpandedButtonRtl_Adex {
+    background-position: -53px -18px;
+    width: 9px;
+    height: 10px;
+}
+
+.dxGridView_gvFilterRowButton_Adex {
+    background-position: -100px 0px;
+    width: 13px;
+    height: 13px;
+}
+
+.dxGridView_gvHeaderFilter_Adex {
+    background-position: 0px -36px;
+    width: 15px;
+    height: 17px;
+}
+
+.dxGridView_gvHeaderFilterActive_Adex {
+    background-position: -23px -36px;
+    width: 15px;
+    height: 17px;
+}
+
+.dxGridView_gvHeaderSortDown_Adex {
+    background-position: -19px 0px;
+    width: 9px;
+    height: 9px;
+}
+
+.dxGridView_gvHeaderSortUp_Adex {
+    background-position: -19px -18px;
+    width: 9px;
+    height: 9px;
+}
+
+.dxGridView_gvDragAndDropArrowDown_Adex {
+    background-position: 0px 0px;
+    width: 11px;
+    height: 9px;
+}
+
+.dxGridView_gvDragAndDropArrowUp_Adex {
+    background-position: 0px -17px;
+    width: 11px;
+    height: 9px;
+}
+
+.dxGridView_gvDragAndDropHideColumn_Adex {
+    background-position: -70px 0px;
+    width: 22px;
+    height: 22px;
+}
+
+.dxGridView_gvParentGroupRows_Adex {
+    background-position: -70px -36px;
+    width: 18px;
+    height: 13px;
+}
+
+.dxGridView_WindowResizer_Adex {
+    background-position: -46px -36px;
+    width: 16px;
+    height: 16px;
+}
+
+.dxGridView_WindowResizerRtl_Adex {
+    background-position: -91px -36px;
+    width: 16px;
+    height: 16px;
+}
+
+

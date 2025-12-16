@@ -1,0 +1,96 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ordesignerObjectsDiagram dslVersion="1.0.0.0" absoluteBounds="0, 0, 13.875, 11.75" name="AdMonitor">
+  <DataContextMoniker Name="/AdMonitorDataContext" />
+  <nestedChildShapes>
+    <classShape Id="4c94e2a1-e339-41af-bd26-8547d5353091" absoluteBounds="3.5, 9.125, 2, 2.3478011067708344">
+      <DataClassMoniker Name="/AdMonitorDataContext/Campaign" />
+      <nestedChildShapes>
+        <elementListCompartment Id="fdca8304-9fd4-4b15-91c6-473e26d1d274" absoluteBounds="3.5150000005960464, 9.58500000089407, 1.9700000000000002, 1.7878011067708335" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="8569ea23-6596-4cac-93c2-5c2d1cf5b51c" absoluteBounds="9, 3.625, 2, 1.3862939453125005">
+      <DataClassMoniker Name="/AdMonitorDataContext/DateBannerRun" />
+      <nestedChildShapes>
+        <elementListCompartment Id="d14816dc-0925-48f0-8b94-31f90fe613d5" absoluteBounds="9.0150000005960464, 4.08500000089407, 1.9700000000000002, 0.8262939453125" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="deb1cd79-ff19-44df-bbd8-0b691dfb1bdb" absoluteBounds="3.5, 4.375, 2, 2.5401025390625005">
+      <DataClassMoniker Name="/AdMonitorDataContext/Position" />
+      <nestedChildShapes>
+        <elementListCompartment Id="bab38c1e-4c46-419b-84a2-7e9896b6d0cb" absoluteBounds="3.5150000005960464, 4.83500000089407, 1.9700000000000002, 1.9801025390625" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="95957752-5594-43d3-943b-1b9b84a09f79" absoluteBounds="3.5, 1.75, 2, 1.9631982421875005">
+      <DataClassMoniker Name="/AdMonitorDataContext/Page" />
+      <nestedChildShapes>
+        <elementListCompartment Id="1536f555-0ef5-49ac-8786-b1a9518dc82d" absoluteBounds="3.5150000005960464, 2.2100000008940697, 1.9700000000000002, 1.4031982421875" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="5f6fa17a-4b7d-4c1d-862b-23d7563a1e49" absoluteBounds="0.75, 3.25, 2, 2.1554996744791666">
+      <DataClassMoniker Name="/AdMonitorDataContext/Site" />
+      <nestedChildShapes>
+        <elementListCompartment Id="0e1d8a8f-1b13-468a-a212-24d3695e635a" absoluteBounds="0.76500000000000012, 3.71, 1.9700000000000002, 1.5954996744791665" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <associationConnector edgePoints="[(2.75 : 4.89024983723958); (3.5 : 4.89024983723958)]" fixedFrom="NotFixed" fixedTo="NotFixed">
+      <AssociationMoniker Name="/AdMonitorDataContext/Site/Site_Position" />
+      <nodes>
+        <classShapeMoniker Id="5f6fa17a-4b7d-4c1d-862b-23d7563a1e49" />
+        <classShapeMoniker Id="deb1cd79-ff19-44df-bbd8-0b691dfb1bdb" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(2.75 : 3.48159912109375); (3.5 : 3.48159912109375)]" fixedFrom="NotFixed" fixedTo="NotFixed">
+      <AssociationMoniker Name="/AdMonitorDataContext/Site/Site_Page" />
+      <nodes>
+        <classShapeMoniker Id="5f6fa17a-4b7d-4c1d-862b-23d7563a1e49" />
+        <classShapeMoniker Id="95957752-5594-43d3-943b-1b9b84a09f79" />
+      </nodes>
+    </associationConnector>
+    <classShape Id="94ddba80-be15-4e02-b6b0-76ab486f1fed" absoluteBounds="11.625, 3.25, 2, 1.5785953776041666">
+      <DataClassMoniker Name="/AdMonitorDataContext/CodeReference" />
+      <nestedChildShapes>
+        <elementListCompartment Id="a32cab2f-1b93-475f-8767-7969e5f79dd8" absoluteBounds="11.64, 3.71, 1.9700000000000002, 1.0185953776041665" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="e96baa0b-ba3b-4eb5-ad38-64b3aa6d1e05" absoluteBounds="6.375, 2.125, 2, 6.1938297526041657">
+      <DataClassMoniker Name="/AdMonitorDataContext/Banner" />
+      <nestedChildShapes>
+        <elementListCompartment Id="32f4a3b3-219e-48e2-99de-28ada8b5c8c6" absoluteBounds="6.39, 2.585, 1.9700000000000002, 5.6338297526041661" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <associationConnector edgePoints="[(8.375 : 4.31814697265625); (9 : 4.31814697265625)]" fixedFrom="NotFixed" fixedTo="NotFixed">
+      <AssociationMoniker Name="/AdMonitorDataContext/Banner/Banner_DateBannerRun" />
+      <nodes>
+        <classShapeMoniker Id="e96baa0b-ba3b-4eb5-ad38-64b3aa6d1e05" />
+        <classShapeMoniker Id="8569ea23-6596-4cac-93c2-5c2d1cf5b51c" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(5.5 : 10.2989005533854); (7.375 : 10.2989005533854); (7.375 : 8.31882975260417)]" fixedFrom="NotFixed" fixedTo="NotFixed">
+      <AssociationMoniker Name="/AdMonitorDataContext/Campaign/Campaign_Banner" />
+      <nodes>
+        <classShapeMoniker Id="4c94e2a1-e339-41af-bd26-8547d5353091" />
+        <classShapeMoniker Id="e96baa0b-ba3b-4eb5-ad38-64b3aa6d1e05" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(5.5 : 2.91909912109375); (6.375 : 2.91909912109375)]" fixedFrom="NotFixed" fixedTo="NotFixed">
+      <AssociationMoniker Name="/AdMonitorDataContext/Page/Page_Banner" />
+      <nodes>
+        <classShapeMoniker Id="95957752-5594-43d3-943b-1b9b84a09f79" />
+        <classShapeMoniker Id="e96baa0b-ba3b-4eb5-ad38-64b3aa6d1e05" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(5.5 : 5.64505126953125); (6.375 : 5.64505126953125)]" fixedFrom="NotFixed" fixedTo="NotFixed">
+      <AssociationMoniker Name="/AdMonitorDataContext/Position/Position_Banner" />
+      <nodes>
+        <classShapeMoniker Id="deb1cd79-ff19-44df-bbd8-0b691dfb1bdb" />
+        <classShapeMoniker Id="e96baa0b-ba3b-4eb5-ad38-64b3aa6d1e05" />
+      </nodes>
+    </associationConnector>
+    <classShape Id="d9a728c2-e633-4c43-9ac5-970d359c2b53" absoluteBounds="9.125, 5.625, 2, 2.1554996744791666">
+      <DataClassMoniker Name="/AdMonitorDataContext/History" />
+      <nestedChildShapes>
+        <elementListCompartment Id="07a6b0eb-f97a-44d7-97f1-79d4eac1e3b1" absoluteBounds="9.14, 6.085, 1.9700000000000002, 1.5954996744791665" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+  </nestedChildShapes>
+</ordesignerObjectsDiagram>

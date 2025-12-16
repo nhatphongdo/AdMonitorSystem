@@ -1,0 +1,597 @@
+.dxEditors_edtError_Adex,
+.dxEditors_edtCalendarPrevYear_Adex,
+.dxEditors_edtCalendarPrevYearDisabled_Adex,
+.dxEditors_edtCalendarPrevMonth_Adex,
+.dxEditors_edtCalendarPrevMonthDisabled_Adex,
+.dxEditors_edtCalendarNextMonth_Adex,
+.dxEditors_edtCalendarNextMonthDisabled_Adex,
+.dxEditors_edtCalendarNextYear_Adex,
+.dxEditors_edtCalendarNextYearDisabled_Adex,
+.dxEditors_edtCalendarFNPrevYear_Adex,
+.dxEditors_edtCalendarFNNextYear_Adex,
+.dxEditors_edtEllipsis_Adex,
+.dxEditors_edtEllipsisDisabled_Adex,
+.dxEditors_edtDropDown_Adex,
+.dxEditors_edtDropDownDisabled_Adex,
+.dxEditors_edtSpinEditIncrementImage_Adex,
+.dxEditors_edtSpinEditIncrementImageDisabled_Adex,
+.dxEditors_edtSpinEditDecrementImage_Adex,
+.dxEditors_edtSpinEditDecrementImageDisabled_Adex,
+.dxEditors_edtSpinEditLargeIncImage_Adex,
+.dxEditors_edtSpinEditLargeIncImageDisabled_Adex,
+.dxEditors_edtSpinEditLargeDecImage_Adex,
+.dxEditors_edtSpinEditLargeDecImageDisabled_Adex,
+.dxEditors_fcadd_Adex,
+.dxEditors_fcaddhot_Adex,
+.dxEditors_fcremove_Adex,
+.dxEditors_fcremovehot_Adex,
+.dxEditors_fcgroupaddcondition_Adex,
+.dxEditors_fcgroupaddgroup_Adex,
+.dxEditors_fcgroupremove_Adex,
+.dxEditors_fcopany_Adex,
+.dxEditors_fcopbegin_Adex,
+.dxEditors_fcopbetween_Adex,
+.dxEditors_fcopcontain_Adex,
+.dxEditors_fcopnotcontain_Adex,
+.dxEditors_fcopnotequal_Adex,
+.dxEditors_fcopend_Adex,
+.dxEditors_fcopequal_Adex,
+.dxEditors_fcopgreater_Adex,
+.dxEditors_fcopgreaterorequal_Adex,
+.dxEditors_fcopnotblank_Adex,
+.dxEditors_fcopblank_Adex,
+.dxEditors_fcopless_Adex,
+.dxEditors_fcoplessorequal_Adex,
+.dxEditors_fcoplike_Adex,
+.dxEditors_fcopnotany_Adex,
+.dxEditors_fcopnotbetween_Adex,
+.dxEditors_fcopnotlike_Adex,
+.dxEditors_fcgroupand_Adex,
+.dxEditors_fcgroupor_Adex,
+.dxEditors_fcgroupnotand_Adex,
+.dxEditors_fcgroupnotor_Adex,
+.dxEditors_caRefresh_Adex,
+.dxEditors_edtRadioButtonChecked_Adex,
+.dxEditors_edtRadioButtonUnchecked_Adex,
+.dxEditors_edtRadioButtonCheckedDisabled_Adex,
+.dxEditors_edtRadioButtonUncheckedDisabled_Adex,
+.dxEditors_edtRadioButtonGrayedDisabled_Adex,
+.dxEditors_edtTBDecBtn_Adex,
+.dxEditors_edtTBIncBtn_Adex,
+.dxEditors_edtTBMainDH_Adex,
+.dxEditors_edtTBSecondaryDH_Adex,
+.dxEditors_edtTBIncBtnDisabled_Adex,
+.dxEditors_edtTBDecBtnDisabled_Adex,
+.dxEditors_edtTBMainDHDisabled_Adex,
+.dxEditors_edtTBSecondaryDHDisabled_Adex
+{
+    background-image: url('sprite.png');
+    -background-image: url('sprite.gif'); /* for IE6 */
+    background-repeat: no-repeat;
+    background-color: transparent;
+}
+
+/* TrackBar */
+.dxEditors_edtTBDecBtn_Adex, .dxEditors_edtTBIncBtn_Adex,
+.dxEditors_edtTBDecBtnHover_Adex, .dxEditors_edtTBIncBtnHover_Adex,
+.dxEditors_edtTBDecBtnPressed_Adex, .dxEditors_edtTBIncBtnPressed_Adex,
+.dxEditors_edtTBDecBtnDisabled_Adex, .dxEditors_edtTBIncBtnDisabled_Adex
+{
+	width: 15px;
+	height: 11px;
+}
+
+.dxeTBHSys .dxEditors_edtTBMainDH_Adex, .dxeTBHSys .dxEditors_edtTBSecondaryDH_Adex,
+.dxeTBHSys .dxEditors_edtTBMainDHHover_Adex, .dxeTBHSys .dxEditors_edtTBSecondaryDHHover_Adex,
+.dxeTBHSys .dxEditors_edtTBMainDHPressed_Adex, .dxeTBHSys .dxEditors_edtTBSecondaryDHPressed_Adex,
+.dxeTBHSys .dxEditors_edtTBMainDHDisabled_Adex, .dxeTBHSys .dxEditors_edtTBSecondaryDHDisabled_Adex
+{
+	width: 11px;
+	height: 15px;
+}
+.dxeTBVSys .dxEditors_edtTBMainDH_Adex, .dxeTBVSys .dxEditors_edtTBSecondaryDH_Adex,
+.dxeTBVSys .dxEditors_edtTBMainDHHover_Adex, .dxeTBVSys .dxEditors_edtTBSecondaryDHHover_Adex,
+.dxeTBVSys .dxEditors_edtTBMainDHPressed_Adex, .dxeTBVSys .dxEditors_edtTBSecondaryDHPressed_Adex,
+.dxeTBVSys .dxEditors_edtTBMainDHDisabled_Adex, .dxeTBVSys .dxEditors_edtTBSecondaryDHDisabled_Adex
+{
+	width: 15px;
+	height: 11px;
+}
+
+.dxEditors_edtTBDecBtn_Adex
+{
+	background-position: 0px -190px;
+}
+.dxEditors_edtTBDecBtnHover_Adex
+{
+	background-position: -57px -190px;
+}
+.dxEditors_edtTBDecBtnPressed_Adex
+{
+	background-position: 0px -211px;
+}
+.dxEditors_edtTBDecBtnDisabled_Adex
+{
+	background-position: -57px -211px;
+}
+
+.dxEditors_edtTBIncBtn_Adex
+{
+	background-position: -29px -190px;
+}
+.dxEditors_edtTBIncBtnHover_Adex
+{
+	background-position: -85px -190px;
+}
+.dxEditors_edtTBIncBtnPressed_Adex
+{ 
+	background-position: -29px -211px;
+}
+.dxEditors_edtTBIncBtnDisabled_Adex
+{ 
+	background-position: -85px -211px;
+}
+
+.dxeTBVSys .dxEditors_edtTBMainDH_Adex,
+.dxeTBVSys .dxEditors_edtTBSecondaryDH_Adex
+{
+	background-position: 0px -156px;
+}
+.dxeTBVSys .dxEditors_edtTBMainDHHover_Adex,
+.dxeTBVSys .dxEditors_edtTBSecondaryDHHover_Adex
+{
+	background-position: -17px -156px;
+}
+
+.dxeTBVSys .dxEditors_edtTBMainDHPressed_Adex,
+.dxeTBVSys .dxEditors_edtTBSecondaryDHPressed_Adex
+{
+	background-position: -34px -156px;
+	z-index: 7;
+}
+
+.dxeTBVSys .dxEditors_edtTBMainDHDisabled_Adex,
+.dxeTBVSys .dxEditors_edtTBSecondaryDHDisabled_Adex
+{
+	background-position: -52px -156px;
+}
+
+.dxeFocused_Adex .dxeTBVSys .dxeFocusedMDHSys .dxEditors_edtTBMainDH_Adex,
+.dxeFocused_Adex .dxeTBVSys .dxeFocusedSDHSys .dxEditors_edtTBSecondaryDH_Adex
+{
+	background-position: -70px -156px;
+}
+.dxeFocused_Adex .dxeTBVSys .dxeFocusedMDHSys .dxEditors_edtTBMainDHHover_Adex,
+.dxeFocused_Adex .dxeTBVSys .dxeFocusedSDHSys .dxEditors_edtTBSecondaryDHHover_Adex
+{
+	background-position: -87px -156px;
+}
+.dxeFocused_Adex .dxeTBVSys .dxeFocusedMDHSys .dxEditors_edtTBMainDHPressed_Adex,
+.dxeFocused_Adex .dxeTBVSys .dxeFocusedSDHSys .dxEditors_edtTBSecondaryDHPressed_Adex
+{
+	background-position: -104px -156px;
+}
+
+.dxeTBHSys .dxEditors_edtTBMainDH_Adex,
+.dxeTBHSys .dxEditors_edtTBSecondaryDH_Adex
+{
+	background-position: -133px -128px;
+}
+
+.dxeTBHSys .dxEditors_edtTBMainDHHover_Adex,
+.dxeTBHSys .dxEditors_edtTBSecondaryDHHover_Adex
+{
+	background-position: -133px -144px;
+}
+
+.dxeTBHSys .dxEditors_edtTBMainDHPressed_Adex,
+.dxeTBHSys .dxEditors_edtTBSecondaryDHPressed_Adex
+{
+	background-position: -133px -160px;
+	z-index: 7;
+}
+
+.dxeTBHSys .dxEditors_edtTBMainDHDisabled_Adex,
+.dxeTBHSys .dxEditors_edtTBSecondaryDHDisabled_Adex
+{
+	background-position: -133px -176px;
+}
+
+.dxeFocused_Adex .dxeTBHSys .dxeFocusedMDHSys .dxEditors_edtTBMainDH_Adex,
+.dxeFocused_Adex .dxeTBHSys .dxeFocusedSDHSys .dxEditors_edtTBSecondaryDH_Adex
+{
+	background-position: -164px -128px;
+}
+.dxeFocused_Adex .dxeTBHSys .dxeFocusedMDHSys .dxEditors_edtTBMainDHHover_Adex,
+.dxeFocused_Adex .dxeTBHSys .dxeFocusedSDHSys .dxEditors_edtTBSecondaryDHHover_Adex
+{
+	background-position: -164px -144px;
+}
+.dxeFocused_Adex .dxeTBHSys .dxeFocusedMDHSys .dxEditors_edtTBMainDHPressed_Adex,
+.dxeFocused_Adex .dxeTBHSys .dxeFocusedSDHSys .dxEditors_edtTBSecondaryDHPressed_Adex
+{
+	background-position: -164px -160px;
+}
+
+/* RadioButton */
+.dxEditors_edtRadioButtonChecked_Adex,
+.dxEditors_edtRadioButtonUnchecked_Adex,
+.dxEditors_edtRadioButtonCheckedDisabled_Adex,
+.dxEditors_edtRadioButtonUncheckedDisabled_Adex,
+.dxEditors_edtRadioButtonGrayedDisabled_Adex {
+    width: 15px;
+    height: 15px;
+}
+
+.dxEditors_edtError_Adex,
+.dxEditors_edtCalendarPrevYear_Adex,
+.dxEditors_edtCalendarPrevYearDisabled_Adex,
+.dxEditors_edtCalendarPrevMonth_Adex,
+.dxEditors_edtCalendarPrevMonthDisabled_Adex,
+.dxEditors_edtCalendarNextMonth_Adex,
+.dxEditors_edtCalendarNextMonthDisabled_Adex,
+.dxEditors_edtCalendarNextYear_Adex,
+.dxEditors_edtCalendarNextYearDisabled_Adex,
+.dxEditors_edtCalendarFNPrevYear_Adex,
+.dxEditors_edtCalendarFNNextYear_Adex,
+.dxEditors_edtCheckBoxOn_Adex,
+.dxEditors_edtCheckBoxOff_Adex,
+.dxEditors_edtCheckBoxUndefined_Adex,
+.dxEditors_edtRadioButtonOn_Adex,
+.dxEditors_edtRadioButtonOff_Adex,
+.dxEditors_edtRadioButtonUndefined_Adex,
+.dxEditors_edtEllipsis_Adex,
+.dxEditors_edtEllipsisDisabled_Adex,
+.dxEditors_edtDropDown_Adex,
+.dxEditors_edtDropDownDisabled_Adex,
+.dxEditors_edtSpinEditIncrementImage_Adex,
+.dxEditors_edtSpinEditIncrementImageDisabled_Adex,
+.dxEditors_edtSpinEditDecrementImage_Adex,
+.dxEditors_edtSpinEditDecrementImageDisabled_Adex,
+.dxEditors_edtSpinEditLargeIncImage_Adex,
+.dxEditors_edtSpinEditLargeIncImageDisabled_Adex,
+.dxEditors_edtSpinEditLargeDecImage_Adex,
+.dxEditors_edtSpinEditLargeDecImageDisabled_Adex
+{
+	display:block;
+	margin:auto;
+}
+
+.dxEditors_edtRadioButtonUnchecked_Adex {
+	background-position: 0px -40px; 
+}
+.dxEditors_edtRadioButtonChecked_Adex {
+	background-position: -15px -40px; 
+}
+.dxEditors_edtRadioButtonUncheckedDisabled_Adex {
+	background-position: -30px -40px; 
+}
+.dxEditors_edtRadioButtonCheckedDisabled_Adex {
+	background-position: -45px -40px; 
+}
+
+.dxEditors_edtSpinEditLargeIncImage_Adex, .dxEditors_edtSpinEditLargeIncImageDisabled_Adex,
+.dxEditors_edtSpinEditLargeDecImage_Adex, .dxEditors_edtSpinEditLargeDecImageDisabled_Adex,
+.dxEditors_edtSpinEditIncrementImage_Adex, .dxEditors_edtSpinEditIncrementImageDisabled_Adex,
+.dxEditors_edtSpinEditDecrementImage_Adex, .dxEditors_edtSpinEditDecrementImageDisabled_Adex
+{
+	margin:auto;
+}
+
+.dxEditors_edtError_Adex {
+    background-position: -170px 0px;
+    width: 14px;
+    height: 14px;
+}
+
+.dxEditors_edtCalendarPrevYear_Adex {
+    background-position: -76px 0px;
+    width: 11px;
+    height: 12px;
+}
+
+.dxEditors_edtCalendarPrevYearDisabled_Adex {
+    background-position: -76px -20px;
+    width: 11px;
+    height: 12px;
+}
+
+.dxEditors_edtCalendarPrevMonth_Adex {
+    background-position: -57px 0px;
+    width: 11px;
+    height: 12px;
+}
+
+.dxEditors_edtCalendarPrevMonthDisabled_Adex {
+    background-position: -57px -20px;
+    width: 11px;
+    height: 12px;
+}
+
+.dxEditors_edtCalendarNextMonth_Adex {
+    background-position: -19px 0px;
+    width: 11px;
+    height: 12px;
+}
+
+.dxEditors_edtCalendarNextMonthDisabled_Adex {
+    background-position: -19px -20px;
+    width: 11px;
+    height: 12px;
+}
+
+.dxEditors_edtCalendarNextYear_Adex {
+    background-position: -38px 0px;
+    width: 11px;
+    height: 12px;
+}
+
+.dxEditors_edtCalendarNextYearDisabled_Adex {
+    background-position: -38px -20px;
+    width: 11px;
+    height: 12px;
+}
+
+.dxEditors_edtCalendarFNPrevYear_Adex {
+    background-position: 0px 0px;
+    width: 6px;
+    height: 9px;
+}
+
+.dxEditors_edtCalendarFNNextYear_Adex {
+    background-position: 0px -20px;
+    width: 6px;
+    height: 9px;
+}
+
+.dxEditors_edtEllipsis_Adex {
+    background-position: -113px 0px;
+    width: 10px;
+    height: 2px;
+}
+
+.dxEditors_edtEllipsisDisabled_Adex {
+    background-position: -113px -22px;
+    width: 10px;
+    height: 2px;
+}
+
+.dxEditors_edtDropDown_Adex {
+    background-position: -95px 0px;
+    width: 9px;
+    height: 7px;
+}
+
+.dxEditors_edtDropDownDisabled_Adex {
+    background-position: -95px -22px;
+    width: 9px;
+    height: 7px;
+}
+
+.dxEditors_edtSpinEditIncrementImage_Adex {
+    background-position: -150px 0px;
+    width: 7px;
+    height: 5px;
+}
+
+.dxEditors_edtSpinEditIncrementImageDisabled_Adex {
+    background-position: -150px -13px;
+    width: 7px;
+    height: 5px;
+}
+
+.dxEditors_edtSpinEditDecrementImage_Adex {
+    background-position: -132px 0px;
+    width: 7px;
+    height: 5px;
+}
+
+.dxEditors_edtSpinEditDecrementImageDisabled_Adex {
+    background-position: -132px -13px;
+    width: 7px;
+    height: 5px;
+}
+
+.dxEditors_edtSpinEditLargeIncImage_Adex {
+    background-position: -145px -26px;
+    width: 6px;
+    height: 9px;
+}
+
+.dxEditors_edtSpinEditLargeIncImageDisabled_Adex {
+    background-position: -171px -26px;
+    width: 6px;
+    height: 9px;
+}
+
+.dxEditors_edtSpinEditLargeDecImage_Adex {
+    background-position: -132px -26px;
+    width: 6px;
+    height: 9px;
+}
+
+.dxEditors_edtSpinEditLargeDecImageDisabled_Adex {
+    background-position: -158px -26px;
+    width: 6px;
+    height: 9px;
+}
+
+.dxEditors_fcadd_Adex {
+    background-position: 0px -67px;
+    width: 13px;
+    height: 13px;
+}
+
+.dxEditors_fcaddhot_Adex {
+    background-position: -21px -67px;
+    width: 13px;
+    height: 13px;
+}
+
+.dxEditors_fcremove_Adex {
+    background-position: -42px -67px;
+    width: 13px;
+    height: 13px;
+}
+
+.dxEditors_fcremovehot_Adex {
+    background-position: -63px -67px;
+    width: 13px;
+    height: 13px;
+}
+
+.dxEditors_fcgroupaddcondition_Adex {
+    background-position: -168px -46px;
+    width: 13px;
+    height: 13px;
+}
+
+.dxEditors_fcgroupaddgroup_Adex {
+    background-position: -147px -46px;
+    width: 13px;
+    height: 13px;
+}
+
+.dxEditors_fcgroupremove_Adex {
+    background-position: -126px -67px;
+    width: 13px;
+    height: 13px;
+}
+
+.dxEditors_fcopany_Adex {
+    background-position: 0px -88px;
+    width: 13px;
+    height: 13px;
+}
+
+.dxEditors_fcopbegin_Adex {
+    background-position: -42px -88px;
+    width: 13px;
+    height: 13px;
+}
+
+.dxEditors_fcopbetween_Adex {
+    background-position: -84px -88px;
+    width: 13px;
+    height: 13px;
+}
+
+.dxEditors_fcopcontain_Adex {
+    background-position: -105px -109px;
+    width: 13px;
+    height: 13px;
+}
+
+.dxEditors_fcopnotcontain_Adex {
+    background-position: -147px -109px;
+    width: 13px;
+    height: 13px;
+}
+
+.dxEditors_fcopnotequal_Adex {
+    background-position: -168px -88px;
+    width: 13px;
+    height: 13px;
+}
+
+.dxEditors_fcopend_Adex {
+    background-position: -63px -88px;
+    width: 13px;
+    height: 13px;
+}
+
+.dxEditors_fcopequal_Adex {
+    background-position: 0px -109px;
+    width: 13px;
+    height: 13px;
+}
+
+.dxEditors_fcopgreater_Adex {
+    background-position: -21px -109px;
+    width: 13px;
+    height: 13px;
+}
+
+.dxEditors_fcopgreaterorequal_Adex {
+    background-position: -42px -109px;
+    width: 13px;
+    height: 13px;
+}
+
+.dxEditors_fcopnotblank_Adex {
+    background-position: -105px -88px;
+    width: 13px;
+    height: 13px;
+}
+
+.dxEditors_fcopblank_Adex {
+    background-position: -126px -88px;
+    width: 13px;
+    height: 13px;
+}
+
+.dxEditors_fcopless_Adex {
+    background-position: -63px -109px;
+    width: 13px;
+    height: 13px;
+}
+
+.dxEditors_fcoplessorequal_Adex {
+    background-position: -84px -109px;
+    width: 13px;
+    height: 13px;
+}
+
+.dxEditors_fcoplike_Adex {
+    background-position: -126px -109px;
+    width: 13px;
+    height: 13px;
+}
+
+.dxEditors_fcopnotany_Adex {
+    background-position: -21px -88px;
+    width: 13px;
+    height: 13px;
+}
+
+.dxEditors_fcopnotbetween_Adex {
+    background-position: -147px -88px;
+    width: 13px;
+    height: 13px;
+}
+
+.dxEditors_fcopnotlike_Adex {
+    background-position: -168px -109px;
+    width: 13px;
+    height: 13px;
+}
+
+.dxEditors_fcgroupand_Adex {
+    background-position: -84px -67px;
+    width: 13px;
+    height: 13px;
+}
+
+.dxEditors_fcgroupor_Adex {
+    background-position: -168px -67px;
+    width: 13px;
+    height: 13px;
+}
+
+.dxEditors_fcgroupnotand_Adex {
+    background-position: -105px -67px;
+    width: 13px;
+    height: 13px;
+}
+
+.dxEditors_fcgroupnotor_Adex {
+    background-position: -147px -67px;
+    width: 13px;
+    height: 13px;
+}
+
+.dxEditors_caRefresh_Adex {
+	background-position: 0px -130px;
+    width: 13px;
+    height: 13px;
+}

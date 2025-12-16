@@ -1,0 +1,251 @@
+.dxPivotGrid_pgCollapsedButton_SoftOrange,
+.dxPivotGrid_pgExpandedButton_SoftOrange,
+.dxPivotGrid_pgSortDownButton_SoftOrange,
+.dxPivotGrid_pgSortUpButton_SoftOrange,
+.dxPivotGrid_pgFilterResizer_SoftOrange,
+.dxPivotGrid_pgFilterButton_SoftOrange,
+.dxPivotGrid_pgFilterButtonActive_SoftOrange,
+.dxPivotGrid_pgCustomizationFormCloseButton_SoftOrange,
+.dxPivotGrid_pgDragArrowDown_SoftOrange,
+.dxPivotGrid_pgDragArrowUp_SoftOrange,
+.dxPivotGrid_pgDragHideField_SoftOrange,
+.dxPivotGrid_pgDataHeaders_SoftOrange,
+.dxPivotGrid_pgGroupSeparator_SoftOrange,
+.dxPivotGrid_pgSortByColumn_SoftOrange,
+.dxPivotGrid_pgPrefilterButton_SoftOrange {
+    background-image: url('sprite.png');
+    -background-image: url('sprite.gif'); /* for IE6 */
+    background-repeat: no-repeat;
+    background-color: transparent;
+}
+
+.dxPivotGrid_pgCollapsedButton_SoftOrange {
+    background-position: 0px 0px;
+    width: 13px;
+    height: 13px;
+}
+
+.dxPivotGrid_pgExpandedButton_SoftOrange {
+    background-position: 0px -18px;
+    width: 13px;
+    height: 13px;
+}
+
+.dxPivotGrid_pgSortDownButton_SoftOrange {
+    background-position: -36px 0px;
+    width: 6px;
+    height: 3px;
+}
+
+.dxPivotGrid_pgSortUpButton_SoftOrange {
+    background-position: -36px -18px;
+    width: 6px;
+    height: 3px;
+}
+
+.dxPivotGrid_pgFilterResizer_SoftOrange {
+    background-position: -69px -37px;
+    width: 12px;
+    height: 12px;
+}
+
+.dxPivotGrid_pgFilterButton_SoftOrange {
+    background-position: 0px -36px;
+    width: 21px;
+    height: 21px;
+}
+
+.dxPivotGrid_pgFilterButtonActive_SoftOrange {
+    background-position: -23px -36px;
+    width: 21px;
+    height: 21px;
+}
+
+.dxPivotGrid_pgCustomizationFormCloseButton_SoftOrange {
+    background-position: -46px -39px;
+    width: 18px;
+    height: 18px;
+}
+
+.dxPivotGrid_pgDragArrowDown_SoftOrange {
+    background-position: -17px 0px;
+    width: 11px;
+    height: 9px;
+}
+
+.dxPivotGrid_pgDragArrowUp_SoftOrange {
+    background-position: -17px -17px;
+    width: 11px;
+    height: 9px;
+}
+
+.dxPivotGrid_pgDragHideField_SoftOrange {
+    background-position: -75px 0px;
+    width: 22px;
+    height: 22px;
+}
+
+.dxPivotGrid_pgDataHeaders_SoftOrange {
+    background-position: -53px -19px;
+    width: 12px;
+    height: 12px;
+}
+
+.dxPivotGrid_pgGroupSeparator_SoftOrange {
+    background-position: -105px -21px;
+    width: 5px;
+    height: 1px;
+}
+
+.dxPivotGrid_pgSortByColumn_SoftOrange {
+    background-position: -53px 0px;
+    width: 11px;
+    height: 7px;
+}
+
+.dxPivotGrid_pgPrefilterButton_SoftOrange {
+    background-position: -105px 0px;
+    width: 13px;
+    height: 13px;
+}
+.dxPivotGrid_FLButton_SoftOrange,
+.dxPivotGrid_FLStackedDefault_SoftOrange,
+.dxPivotGrid_FLStackedSideBySide_SoftOrange,
+.dxPivotGrid_FLTopPanelOnly_SoftOrange,
+.dxPivotGrid_FLBottomPanelOnly2by2_SoftOrange,
+.dxPivotGrid_FLBottomPanelOnly1by4_SoftOrange,
+.dxPivotGrid_FLFieldList_SoftOrange,
+.dxPivotGrid_FLFilterAreaHeaders_SoftOrange,
+.dxPivotGrid_FLColumnAreaHeaders_SoftOrange,
+.dxPivotGrid_FLRowAreaHeaders_SoftOrange,
+.dxPivotGrid_FLDataAreaHeaders_SoftOrange,
+.dxPivotGrid_pgDragArrowLeft_SoftOrange,
+.dxPivotGrid_pgDragArrowRight_SoftOrange
+ {
+    background-image: url('FLsprite.png');
+    -background-image: url('FLsprite.gif'); /* for IE6 */
+    background-repeat: no-repeat;
+    background-color: transparent; 
+}
+.dxpgFLTextDiv_SoftOrange img.dxPivotGrid_FLFilterAreaHeaders_SoftOrange,
+.dxpgFLTextDiv_SoftOrange img.dxPivotGrid_FLColumnAreaHeaders_SoftOrange,
+.dxpgFLTextDiv_SoftOrange img.dxPivotGrid_FLRowAreaHeaders_SoftOrange,
+.dxpgFLTextDiv_SoftOrange img.dxPivotGrid_FLDataAreaHeaders_SoftOrange,
+.dxpgFLTextDiv_SoftOrange img.dxPivotGrid_FLFieldList_SoftOrange
+{
+    height:16px;
+    width:16px;
+}
+.dxPivotGrid_FLButton_SoftOrange
+{
+    display:block;
+    height:16px;
+    width:16px
+}
+.dxPivotGrid_FLStackedDefault_SoftOrange,
+.dxPivotGrid_FLStackedSideBySide_SoftOrange,
+.dxPivotGrid_FLTopPanelOnly_SoftOrange,
+.dxPivotGrid_FLBottomPanelOnly2by2_SoftOrange,
+.dxPivotGrid_FLBottomPanelOnly1by4_SoftOrange
+{
+    height:32px;
+    width:32px;
+}
+.dxPivotGrid_pgDragArrowLeft_SoftOrange,
+.dxPivotGrid_pgDragArrowRight_SoftOrange
+{
+    height:11px;
+    width:9px;
+}
+.dxPivotGrid_pgDragArrowLeft_SoftOrange
+{
+  background-position: -96px -11px; 
+}
+.dxPivotGrid_pgDragArrowRight_SoftOrange
+{
+ background-position: -96px -0px; 
+}
+.dxPivotGrid_FLButton_SoftOrange
+{
+    background-position: -96px -32px;
+}
+.dxPivotGrid_FLStackedDefault_SoftOrange
+{
+    background-position: -32px 0px;
+}
+.dxPivotGrid_FLStackedSideBySide_SoftOrange
+{
+    background-position: 0px -32px;
+}
+.dxPivotGrid_FLTopPanelOnly_SoftOrange
+{
+    background-position: 0px 0px;
+}
+.dxPivotGrid_FLBottomPanelOnly2by2_SoftOrange
+{
+    background-position: -32px -32px;
+}
+.dxPivotGrid_FLBottomPanelOnly1by4_SoftOrange
+{
+    background-position: -64px 0px;
+}
+.dxPivotGrid_FLFieldList_SoftOrange
+{
+    background-position: -64px -32px;
+}
+.dxPivotGrid_FLFilterAreaHeaders_SoftOrange
+{
+    background-position: -80px -48px;
+}
+.dxPivotGrid_FLColumnAreaHeaders_SoftOrange
+{
+    background-position: -64px -48px;
+}
+.dxPivotGrid_FLRowAreaHeaders_SoftOrange
+{
+    background-position: -96px -48px;
+}
+.dxPivotGrid_FLDataAreaHeaders_SoftOrange
+{
+    background-position: -80px -32px;
+}
+
+.dxPivotGrid_CTNMeasure,
+.dxPivotGrid_CTNDimension,
+.dxPivotGrid_CTNAttribute,
+.dxPivotGrid_CTNHierarchy,
+.dxPivotGrid_CTNKpi,
+.dxPivotGrid_CTNFolderClosed,
+.dxPivotGrid_CTNFolderOpen,
+.dxPivotGrid_CTNCalculatedMeasure {
+    background-image: url('../../Aqua/PivotGrid/CustomizationTreeNodeImages.png');
+    -background-image: url('../../Aqua/PivotGrid/CustomizationTreeNodeImages.gif');
+    background-repeat: no-repeat;
+    background-color: transparent;
+    height: 16px;
+    width: 16px;
+}
+.dxPivotGrid_CTNMeasure {
+    background-position: 0px 0px;
+}
+.dxPivotGrid_CTNDimension {
+    background-position: -21px 0px;
+}
+.dxPivotGrid_CTNAttribute {
+    background-position: -42px 0px;
+}
+.dxPivotGrid_CTNHierarchy {
+    background-position: -63px 0px;
+}
+.dxPivotGrid_CTNKpi {
+    background-position: -84px 0px;
+}
+.dxPivotGrid_CTNFolderClosed {
+    background-position: 0px -23px;
+}
+.dxPivotGrid_CTNFolderOpen {
+    background-position: -21px -23px;
+}
+.dxPivotGrid_CTNCalculatedMeasure {
+    background-position: -42px -23px;
+}

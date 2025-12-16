@@ -1,0 +1,243 @@
+﻿<?xml version="1.0" encoding="utf-8"?><Database Name="AdMonitor" Class="AdMonitorDataContext" xmlns="http://schemas.microsoft.com/linqtosql/dbml/2007">
+  <Connection Mode="WebSettings" ConnectionString="Data Source=42.117.1.98;Initial Catalog=AdMonitor;Persist Security Info=True;User ID=admonitor" SettingsObjectName="System.Configuration.ConfigurationManager.ConnectionStrings" SettingsPropertyName="ApplicationServices" Provider="System.Data.SqlClient" />
+  <Table Name="dbo.Advertiser" Member="Advertisers">
+    <Type Name="Advertiser">
+      <Column Name="ID" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="Name" Type="System.String" DbType="NVarChar(512)" CanBeNull="true" />
+      <Column Name="Description" Type="System.String" DbType="NVarChar(2048)" CanBeNull="true" />
+      <Column Name="IsDeleted" Type="System.Boolean" DbType="Bit" CanBeNull="true" />
+      <Association Name="Advertiser_AdvertiserProduct" Member="AdvertiserProducts" ThisKey="ID" OtherKey="AdvertiserID" Type="AdvertiserProduct" />
+      <Association Name="Advertiser_Brand" Member="Brands" ThisKey="ID" OtherKey="AdvertiserID" Type="Brand" />
+    </Type>
+  </Table>
+  <Table Name="dbo.[User]" Member="Users">
+    <Type Name="User">
+      <Column Name="ID" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="UserName" Type="System.String" DbType="NVarChar(64)" CanBeNull="true" />
+      <Column Name="Password" Type="System.String" DbType="VarChar(256)" CanBeNull="true" />
+      <Column Name="FullName" Type="System.String" DbType="NVarChar(256)" CanBeNull="true" />
+      <Column Name="OnCreate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="IsDeleted" Type="System.Boolean" DbType="Bit" CanBeNull="true" />
+      <Column Name="Email" Type="System.String" DbType="NChar(50)" CanBeNull="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.AdvertiserProduct" Member="AdvertiserProducts">
+    <Type Name="AdvertiserProduct">
+      <Column Name="ID" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="AdvertiserID" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="ProductID" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Association Name="Advertiser_AdvertiserProduct" Member="Advertiser" ThisKey="AdvertiserID" OtherKey="ID" Type="Advertiser" IsForeignKey="true" />
+      <Association Name="Product_AdvertiserProduct" Member="Product" ThisKey="ProductID" OtherKey="ID" Type="Product" IsForeignKey="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.Campaign" Member="Campaigns">
+    <Type Name="Campaign">
+      <Column Name="ID" Type="System.Int64" DbType="BigInt NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="Name" Type="System.String" DbType="NVarChar(512)" CanBeNull="true" />
+      <Column Name="Description" Type="System.String" DbType="NVarChar(2048)" CanBeNull="true" />
+      <Column Name="StartDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="EndDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="AdNewStatus" Type="System.String" DbType="NVarChar(128)" CanBeNull="true" />
+      <Column Name="ModelID" Type="System.Int64" DbType="BigInt" CanBeNull="true" />
+      <Column Name="IsDeleted" Type="System.Boolean" DbType="Bit" CanBeNull="true" />
+      <Column Name="DateMonitor" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Association Name="Campaign_Banner" Member="Banners" ThisKey="ID" OtherKey="CampaignID" Type="Banner" />
+      <Association Name="Model_Campaign" Member="Model" ThisKey="ModelID" OtherKey="ID" Type="Model" IsForeignKey="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.DateBannerRun" Member="DateBannerRuns">
+    <Type Name="DateBannerRun">
+      <Column Name="ID" Type="System.Int64" DbType="BigInt NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="Date" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="BannerID" Type="System.Int64" DbType="BigInt" CanBeNull="true" />
+      <Association Name="Banner_DateBannerRun" Member="Banner" ThisKey="BannerID" OtherKey="ID" Type="Banner" IsForeignKey="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.[Group]" Member="Groups">
+    <Type Name="Group">
+      <Column Name="ID" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="Name" Type="System.String" DbType="NVarChar(512)" CanBeNull="true" />
+      <Column Name="SectorID" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="IsDeleted" Type="System.Boolean" DbType="Bit" CanBeNull="true" />
+      <Association Name="Group_Product" Member="Products" ThisKey="ID" OtherKey="GroupID" Type="Product" />
+      <Association Name="Sector_Group" Member="Sector" ThisKey="SectorID" OtherKey="ID" Type="Sector" IsForeignKey="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.History" Member="Histories">
+    <Type Name="History">
+      <Column Name="ID" Type="System.Int64" DbType="BigInt NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="Date" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="Message" Type="System.String" DbType="NVarChar(MAX)" CanBeNull="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.Page" Member="Pages">
+    <Type Name="Page">
+      <Column Name="ID" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="Name" Type="System.String" DbType="NVarChar(512)" CanBeNull="true" />
+      <Column Name="Link" Type="System.String" DbType="NVarChar(1024)" CanBeNull="true" />
+      <Column Name="SiteID" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="TypePageID" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="IsDeleted" Type="System.Boolean" DbType="Bit" CanBeNull="true" />
+      <Association Name="Page_Banner" Member="Banners" ThisKey="ID" OtherKey="PageID" Type="Banner" />
+      <Association Name="Site_Page" Member="Site" ThisKey="SiteID" OtherKey="ID" Type="Site" IsForeignKey="true" />
+      <Association Name="TypePage_Page" Member="TypePage" ThisKey="TypePageID" OtherKey="ID" Type="TypePage" IsForeignKey="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.Position" Member="Positions">
+    <Type Name="Position">
+      <Column Name="ID" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="Name" Type="System.String" DbType="NVarChar(512)" CanBeNull="true" />
+      <Column Name="Region" Type="System.String" DbType="NVarChar(128)" CanBeNull="true" />
+      <Column Name="Share" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="Price" Type="System.Int64" DbType="BigInt" CanBeNull="true" />
+      <Column Name="IsDeleted" Type="System.Boolean" DbType="Bit" CanBeNull="true" />
+      <Column Name="Size" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="SiteID" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="TypePageID" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Association Name="Position_PositionPrice" Member="PositionPrices" ThisKey="ID" OtherKey="PositionID" Type="PositionPrice" />
+      <Association Name="Position_Banner" Member="Banners" ThisKey="ID" OtherKey="PositionID" Type="Banner" />
+      <Association Name="Site_Position" Member="Site" ThisKey="SiteID" OtherKey="ID" Type="Site" IsForeignKey="true" />
+      <Association Name="TypePage_Position" Member="TypePage" ThisKey="TypePageID" OtherKey="ID" Type="TypePage" IsForeignKey="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.PositionPrice" Member="PositionPrices">
+    <Type Name="PositionPrice">
+      <Column Name="ID" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="Price" Type="System.Int64" DbType="BigInt" CanBeNull="true" />
+      <Column Name="PositionID" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="DateModify" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="IsDeleted" Type="System.Boolean" DbType="Bit" CanBeNull="true" />
+      <Association Name="Position_PositionPrice" Member="Position" ThisKey="PositionID" OtherKey="ID" Type="Position" IsForeignKey="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.Publisher" Member="Publishers">
+    <Type Name="Publisher">
+      <Column Name="ID" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="Name" Type="System.String" DbType="NVarChar(512)" CanBeNull="true" />
+      <Column Name="Description" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="Phone" Type="System.String" DbType="NVarChar(50)" CanBeNull="true" />
+      <Column Name="Address" Type="System.String" DbType="NVarChar(512)" CanBeNull="true" />
+      <Column Name="Email" Type="System.String" DbType="NVarChar(128)" CanBeNull="true" />
+      <Column Name="IsDeleted" Type="System.Boolean" DbType="Bit" CanBeNull="true" />
+      <Association Name="Publisher_Site" Member="Sites" ThisKey="ID" OtherKey="PublisherID" Type="Site" />
+    </Type>
+  </Table>
+  <Table Name="dbo.Sector" Member="Sectors">
+    <Type Name="Sector">
+      <Column Name="ID" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="Name" Type="System.String" DbType="NVarChar(512)" CanBeNull="true" />
+      <Column Name="IsDeleted" Type="System.Boolean" DbType="Bit" CanBeNull="true" />
+      <Association Name="Sector_Group" Member="Groups" ThisKey="ID" OtherKey="SectorID" Type="Group" />
+    </Type>
+  </Table>
+  <Table Name="dbo.Site" Member="Sites">
+    <Type Name="Site">
+      <Column Name="ID" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="Name" Type="System.String" DbType="NVarChar(512)" CanBeNull="true" />
+      <Column Name="Link" Type="System.String" DbType="NVarChar(512)" CanBeNull="true" />
+      <Column Name="Type" Type="System.String" DbType="NVarChar(64)" CanBeNull="true" />
+      <Column Name="IsDeleted" Type="System.Boolean" DbType="Bit" CanBeNull="true" />
+      <Column Name="PublisherID" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="Parser" Type="System.String" DbType="NVarChar(64)" CanBeNull="true" />
+      <Association Name="Site_Page" Member="Pages" ThisKey="ID" OtherKey="SiteID" Type="Page" />
+      <Association Name="Site_Position" Member="Positions" ThisKey="ID" OtherKey="SiteID" Type="Position" />
+      <Association Name="Site_TypePage" Member="TypePages" ThisKey="ID" OtherKey="SiteID" Type="TypePage" />
+      <Association Name="Publisher_Site" Member="Publisher" ThisKey="PublisherID" OtherKey="ID" Type="Publisher" IsForeignKey="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.TypePage" Member="TypePages">
+    <Type Name="TypePage">
+      <Column Name="ID" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="Name" Type="System.String" DbType="NVarChar(128)" CanBeNull="true" />
+      <Column Name="IsDeleted" Type="System.Boolean" DbType="Bit" CanBeNull="true" />
+      <Column Name="SiteID" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Association Name="TypePage_Page" Member="Pages" ThisKey="ID" OtherKey="TypePageID" Type="Page" />
+      <Association Name="TypePage_Position" Member="Positions" ThisKey="ID" OtherKey="TypePageID" Type="Position" />
+      <Association Name="Site_TypePage" Member="Site" ThisKey="SiteID" OtherKey="ID" Type="Site" IsForeignKey="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.Rate" Member="Rates">
+    <Type Name="Rate">
+      <Column Name="ID" Type="System.Int64" DbType="BigInt NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="Type" Type="System.String" DbType="NVarChar(10)" CanBeNull="true" />
+      <Column Name="VND" Type="System.Int64" DbType="BigInt" CanBeNull="true" />
+      <Column Name="ExchangeRate" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Column Name="DateModify" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="IsDeleted" Type="System.Boolean" DbType="Bit" CanBeNull="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.Banner" Member="Banners">
+    <Type Name="Banner">
+      <Column Name="ID" Type="System.Int64" DbType="BigInt NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="FileName" Type="System.String" DbType="NVarChar(512)" CanBeNull="true" />
+      <Column Name="Source" Type="System.String" DbType="NVarChar(512)" CanBeNull="true" />
+      <Column Name="LinkRedirect" Type="System.String" DbType="NVarChar(1024)" CanBeNull="true" />
+      <Column Name="Size" Type="System.String" DbType="NVarChar(64)" CanBeNull="true" />
+      <Column Name="Type" Type="System.String" DbType="NVarChar(64)" CanBeNull="true" />
+      <Column Name="IsDeleted" Type="System.Boolean" DbType="Bit" CanBeNull="true" />
+      <Column Name="CampaignID" Type="System.Int64" DbType="BigInt" CanBeNull="true" />
+      <Column Name="PositionID" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="PageID" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="PageImage" Type="System.String" DbType="NVarChar(512)" CanBeNull="true" />
+      <Column Name="IsStopped" Type="System.Boolean" DbType="Bit" CanBeNull="true" />
+      <Column Name="Impression" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Column Name="Reach" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Column Name="IsRichBanner" Type="System.Boolean" DbType="Bit" CanBeNull="true" />
+      <Column Name="ModifyDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="UserName" Type="System.String" DbType="NVarChar(20)" CanBeNull="true" />
+      <Column Name="X" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="Y" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="Width" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="Height" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="ModifyUser" Type="System.String" DbType="NVarChar(20)" CanBeNull="true" />
+      <Column Name="Checksum" Type="System.String" DbType="NVarChar(1024)" CanBeNull="true" />
+      <Column Name="Status" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="IsHander" Type="System.Boolean" DbType="Bit" CanBeNull="true" />
+      <Column Name="CreateDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Column Name="ExpandRatio" Type="System.Double" DbType="Float" CanBeNull="true" />
+      <Association Name="Banner_DateBannerRun" Member="DateBannerRuns" ThisKey="ID" OtherKey="BannerID" Type="DateBannerRun" />
+      <Association Name="Campaign_Banner" Member="Campaign" ThisKey="CampaignID" OtherKey="ID" Type="Campaign" IsForeignKey="true" />
+      <Association Name="Page_Banner" Member="Page" ThisKey="PageID" OtherKey="ID" Type="Page" IsForeignKey="true" />
+      <Association Name="Position_Banner" Member="Position" ThisKey="PositionID" OtherKey="ID" Type="Position" IsForeignKey="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.Brand" Member="Brands">
+    <Type Name="Brand">
+      <Column Name="ID" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="Name" Type="System.String" DbType="NVarChar(512)" CanBeNull="true" />
+      <Column Name="Description" Type="System.String" DbType="NVarChar(2048)" CanBeNull="true" />
+      <Column Name="IsDeleted" Type="System.Boolean" DbType="Bit" CanBeNull="true" />
+      <Column Name="AdvertiserID" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="ProductID" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="CreateDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Association Name="Brand_Model" Member="Models" ThisKey="ID" OtherKey="BrandID" Type="Model" />
+      <Association Name="Advertiser_Brand" Member="Advertiser" ThisKey="AdvertiserID" OtherKey="ID" Type="Advertiser" IsForeignKey="true" />
+      <Association Name="Product_Brand" Member="Product" ThisKey="ProductID" OtherKey="ID" Type="Product" IsForeignKey="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.Product" Member="Products">
+    <Type Name="Product">
+      <Column Name="ID" Type="System.Int32" DbType="Int NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="Name" Type="System.String" DbType="NVarChar(512)" CanBeNull="true" />
+      <Column Name="GroupID" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="IsDeleted" Type="System.Boolean" DbType="Bit" CanBeNull="true" />
+      <Column Name="CreateDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Association Name="Product_AdvertiserProduct" Member="AdvertiserProducts" ThisKey="ID" OtherKey="ProductID" Type="AdvertiserProduct" />
+      <Association Name="Product_Brand" Member="Brands" ThisKey="ID" OtherKey="ProductID" Type="Brand" />
+      <Association Name="Group_Product" Member="Group" ThisKey="GroupID" OtherKey="ID" Type="Group" IsForeignKey="true" />
+    </Type>
+  </Table>
+  <Table Name="dbo.Model" Member="Models">
+    <Type Name="Model">
+      <Column Name="ID" Type="System.Int64" DbType="BigInt NOT NULL IDENTITY" IsPrimaryKey="true" IsDbGenerated="true" CanBeNull="false" />
+      <Column Name="Name" Type="System.String" DbType="NVarChar(512)" CanBeNull="true" />
+      <Column Name="Description" Type="System.String" DbType="NVarChar(2048)" CanBeNull="true" />
+      <Column Name="Image" Type="System.String" DbType="NVarChar(512)" CanBeNull="true" />
+      <Column Name="BrandID" Type="System.Int32" DbType="Int" CanBeNull="true" />
+      <Column Name="IsDeleted" Type="System.Boolean" DbType="Bit" CanBeNull="true" />
+      <Column Name="CreateDate" Type="System.DateTime" DbType="DateTime" CanBeNull="true" />
+      <Association Name="Model_Campaign" Member="Campaigns" ThisKey="ID" OtherKey="ModelID" Type="Campaign" />
+      <Association Name="Brand_Model" Member="Brand" ThisKey="BrandID" OtherKey="ID" Type="Brand" IsForeignKey="true" />
+    </Type>
+  </Table>
+</Database>

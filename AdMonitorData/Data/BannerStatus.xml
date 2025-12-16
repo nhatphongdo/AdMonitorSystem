@@ -1,0 +1,27 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<BannerStatus>
+	<Status>
+		<Name>
+			None
+		</Name>
+		<Value>
+			0
+		</Value>
+	</Status>
+  <Status>
+    <Name>
+      FREE COST
+    </Name>
+    <Value>
+      1
+    </Value>
+  </Status>
+  <Status>
+    <Name>
+      MISCELLANEOUS
+    </Name>
+    <Value>
+      4
+    </Value>
+  </Status>
+</BannerStatus>

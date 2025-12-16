@@ -1,0 +1,53 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ChartXmlSerializer version="12.1.5.0">
+  <Chart BackColor="White" PaletteBaseColorNumber="2" AppearanceNameSerializable="Light" PaletteName="Flow">
+    <Border Visible="false" />
+    <Diagram TypeNameSerializable="XYDiagram">
+      <AxisX VisibleInPanesSerializable="-1">
+        <Range SideMarginsEnabled="true">
+          <ScrollingRange SideMarginsEnabled="true" />
+        </Range>
+        <WorkdaysOptions />
+        <AutoScaleBreaks Enabled="true" />
+        <Label EnableAntialiasing="True">
+          <ResolveOverlappingOptions AllowRotate="false" AllowHide="false" MinIndent="10" />
+        </Label>
+        <Title Text="Sector" Visible="true" Font="Tahoma, 10pt" />
+      </AxisX>
+      <DefaultPane BackColor="White">
+        <Shadow Visible="true" />
+      </DefaultPane>
+      <AxisY VisibleInPanesSerializable="-1">
+        <Range SideMarginsEnabled="true">
+          <ScrollingRange SideMarginsEnabled="true" />
+        </Range>
+        <NumericOptions Format="Number" />
+        <WorkdaysOptions />
+        <AutoScaleBreaks MaxCount="11" />
+        <Title Text="Total Spent Cost (billions VNĐ)" Visible="true" Font="Tahoma, 10pt" />
+        <Label EnableAntialiasing="True" />
+      </AxisY>
+    </Diagram>
+    <Legend Visible="false" />
+    <SeriesTemplate>
+      <Label TextOrientation="Horizontal" LineVisible="true" TypeNameSerializable="SideBySideBarSeriesLabel" />
+    </SeriesTemplate>
+    <SeriesSerializable>
+      <Item1 Name="SectorSeries" ArgumentDataMember="ItemName" LabelsVisibility="True" ValueDataMembersSerializable="ItemValue">
+        <View TypeNameSerializable="SideBySideBarSeriesView">
+          <Shadow Visible="true" />
+          <FillStyle FillMode="Gradient">
+            <Options Color2="Highlight" TypeNameSerializable="RectangleGradientFillOptions" />
+          </FillStyle>
+        </View>
+        <Label ShowForZeroValues="true" TextOrientation="Horizontal" ResolveOverlappingMode="Default" LineVisible="true" Antialiasing="true" TypeNameSerializable="SideBySideBarSeriesLabel">
+          <PointOptions TypeNameSerializable="PointOptions">
+            <ValueNumericOptions Format="Number" />
+          </PointOptions>
+          <LineStyle DashStyle="Dot" />
+          <Shadow Visible="true" />
+        </Label>
+      </Item1>
+    </SeriesSerializable>
+  </Chart>
+</ChartXmlSerializer>

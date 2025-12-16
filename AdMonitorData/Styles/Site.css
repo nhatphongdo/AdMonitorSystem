@@ -1,0 +1,895 @@
+﻿/* DEFAULTS
+----------------------------------------------------------*/
+
+body
+{
+    background: #b6b7bc;
+    font-size: .80em;
+    font-family: Arial;
+    margin: 0px;
+    padding: 0px;
+    color: #696969;
+}
+
+a:link, a:visited
+{
+    color: #034af3;
+}
+
+a:hover
+{
+    color: #1d60ff;
+    text-decoration: none;
+}
+
+a:active
+{
+    color: #034af3;
+}
+
+p
+{
+    margin-bottom: 10px;
+    line-height: 1.6em;
+}
+
+
+/* HEADINGS   
+----------------------------------------------------------*/
+
+h1, h2, h3, h4, h5, h6
+{
+    font-size: 1.5em;
+    color: #666666;
+    font-variant: small-caps;
+    text-transform: none;
+    font-weight: 200;
+    margin-bottom: 0px;
+}
+
+h1
+{
+    font-size: 1.6em;
+    padding-bottom: 0px;
+    margin-bottom: 0px;
+}
+
+h2
+{
+    font-size: 1.5em;
+    font-weight: 600;
+}
+
+h3
+{
+    font-size: 1.2em;
+}
+
+h4
+{
+    font-size: 1.1em;
+}
+
+h5, h6
+{
+    font-size: 1em;
+}
+
+/* this rule styles <h1> and <h2> tags that are the 
+first child of the left and right table columns */
+.rightColumn > h1, .rightColumn > h2, .leftColumn > h1, .leftColumn > h2
+{
+    margin-top: 0px;
+}
+
+
+/* PRIMARY LAYOUT ELEMENTS   
+----------------------------------------------------------*/
+
+.page
+{
+    width: 1000px;
+    margin: 0 auto;
+    background-color: #fff;
+}
+
+.header h1
+{
+    font-weight: 700;
+    margin: 0px;
+    padding: 0px 0px 0px 20px;
+    color: #f9f9f9;
+    border: none;
+    line-height: 2em;
+    font-size: 2em;
+}
+
+.main
+{
+    padding: 0px 12px;
+    margin: 12px 8px 8px 8px;
+    min-height: 420px;
+}
+
+.leftCol
+{
+    padding: 6px 0px;
+    margin: 12px 8px 8px 8px;
+    width: 400px;
+}
+
+.footer
+{
+    color: #4e5766;
+    padding: 8px 0px 0px 0px;
+    margin: 0px auto;
+    text-align: center;
+    line-height: normal;
+}
+
+
+/* TAB MENU   
+----------------------------------------------------------*/
+
+div.hideSkiplink
+{
+    background-color: #3a4f63;
+    width: 100%;
+}
+
+div.menu
+{
+    background-color: #465c71;
+    line-height: 25px;
+    padding: 4px 0px 4px 0px;
+    width: 100%;
+    height: 21px;
+}
+
+div.menu li
+{
+    float: left;
+    position: relative;
+    width: 139px;
+    top: 0px;
+    left: 0px;
+}
+
+div.menu ul
+{
+    background-color: #465c71;
+    list-style: none;
+    margin: 0px 0 0 10px;
+    padding: 0px;
+    width: auto;
+}
+
+div.menu ul ul
+{
+    margin-left: 0px;
+}
+
+div.menu ul li a, div.menu ul li a:visited
+{
+    background-color: #465c71;
+    color: #dde4ec;
+    display: block;
+    line-height: 1.35em;
+    padding: 4px 20px;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+div.menu ul li a:hover
+{
+    background-color: #bfcbd6;
+    color: #465c71;
+    text-decoration: none;
+    display: block;
+}
+
+div.menu ul li a:active
+{
+    background-color: #465c71;
+    color: #cfdbe6;
+    text-decoration: none;
+}
+
+/*------------------------------------------------*/
+
+div.menu ul ul
+{
+    display: none;
+    position: absolute;
+    float: left;
+}
+
+div.menu ul ul li
+{
+    min-width: auto;
+}
+
+/* the third level menu (sub sub menu) is placed to the left side of its parent*/
+div.menu ul ul ul
+{
+    left: 100%;
+}
+div.menu ul ul a
+{
+    line-height: 1em;
+    padding: 10px;
+    width: auto;
+}
+div.menu li:hover > a, ul ul :hover > a
+{
+    background: #333;
+    color: #fff;
+}
+ul li:hover > ul
+{
+    display: block;
+}
+
+
+/* FORM ELEMENTS   
+----------------------------------------------------------*/
+
+fieldset
+{
+    margin: 1em 0px;
+    padding: 1em;
+    border: 1px solid #ccc;
+}
+
+fieldset p
+{
+    margin: 2px 12px 10px 10px;
+    height: 16px;
+}
+
+fieldset.login label, fieldset.register label, fieldset.changePassword label
+{
+    display: block;
+}
+
+fieldset label.inline
+{
+    display: inline;
+}
+
+legend
+{
+    font-size: 1.1em;
+    font-weight: 600;
+    padding: 2px 4px 8px 4px;
+}
+
+.textEntry
+{
+    width: 320px;
+    border: 1px solid #ccc;
+}
+
+.passwordEntry
+{
+    width: 320px;
+    border: 1px solid #ccc;
+}
+div.accountInfo
+{
+    width: 80%;
+    margin: 2px 12px 10px 0px;
+    font-size: 1.1em;
+}
+
+/* MISC  
+----------------------------------------------------------*/
+
+.clear
+{
+    clear: both;
+}
+
+
+
+.loginDisplay
+{
+    font-size: 1.1em;
+    display: block;
+    text-align: right;
+    padding: 10px;
+    color: White;
+}
+
+.loginDisplay a:link
+{
+    color: white;
+}
+
+.loginDisplay a:visited
+{
+    color: white;
+}
+
+.loginDisplay a:hover
+{
+    color: white;
+}
+
+.failureNotification
+{
+    font-size: 1.2em;
+    color: Red;
+}
+
+.bold
+{
+    font-weight: bold;
+}
+
+.submitButton
+{
+    text-align: right;
+    padding-right: 10px;
+}
+.header
+{
+    font-size: 24px;
+    color: #bbaC0C;
+    padding: 20px 100px 20px 110px;
+    font-weight: bold;
+    -webkit-box-shadow: 0px 0px 5px 1px #BBb;
+    -moz-box-shadow: 0px 0px 5px 1px #BBb;
+    -box-shadow: 0px 0px 5px 1px #BBb;
+}
+.headerAcc
+{
+    font-size: 12px;
+    color: Blue;
+    padding: 20px 100px 20px 110px;
+    font-weight: normal;
+}
+.left
+{
+    width: 0;
+    margin-left: 0px;
+    width: 150px;
+    margin-right: 10px;
+    height: 100%;
+    min-height: 700px;
+    float: left;
+}
+.left ul
+{
+    margin: 5px 0 0;
+    padding: 0;
+}
+.left li
+{
+    padding: 5px 10px;
+    list-style: none;
+}
+
+.left li:hover a
+{
+    color: #bdcfe8;
+}
+.right
+{
+    width: 799px;
+    float: left;
+    height: 100%;
+}
+.left a
+{
+    color: #fff;
+    text-decoration: none;
+}
+.left a:hover
+{
+    text-decoration: underline;
+}
+
+.title
+{
+    font-size: 18px;
+    color: #222;
+}
+
+.title1
+{
+    font-size: 18px;
+    color: #222;
+}
+
+.inputbox
+{
+    border: 1px inset #bbb;
+    padding: 0 10px;
+    text-align: left;
+}
+.inputbox input
+{
+}
+#MainContent_cbxDelete
+{
+    width: 20px;
+}
+.leftCol
+{
+    float: left;
+    width: 530px;
+}
+.leftColRe
+{
+    float: left;
+    width: 750px;
+}
+.rightcol
+{
+    float: left;
+    margin: 10px;
+    border-left: 1px solid #ccc;
+    min-height: 180px;
+}
+.rightcol .input-dev
+{
+    border: 1px outset #bbb;
+    color: #fff;
+    background: #4477D6;
+    padding: 10px;
+    font-weight: bold;
+}
+.rightcol .input-dev:hover
+{
+    background: #ffa955;
+    cursor: pointer;
+}
+.error
+{
+    color: Red;
+    font-size: 11px;
+}
+.success
+{
+    color: Green;
+    font-size: 11px;
+}
+
+.imagebanner
+{
+    max-height: 150px;
+    width: 600px;
+}
+.embeds
+{
+    width: 100%;
+    height: 200px;
+}
+
+.leftmenu
+{
+    -webkit-border-radius: 7px;
+    -moz-border-radius: 7px;
+    border-radius: 7px;
+    border: 1px solid #bbb;
+    padding: 7px;
+    display: none;
+    background: #465C71;
+}
+
+.selectleftmenu
+{
+    display: block;
+}
+
+.menutitle
+{
+    font-size: 14px;
+    border-bottom: 1px dotted #bbb;
+    color: #fff;
+    padding-left: 10px;
+    padding-bottom: 5px;
+    padding-top: 5px;
+}
+
+html, body, div, ul
+{
+    margin: 0;
+    padding: 0;
+}
+
+body
+{
+    color: #262626;
+    background: #f4f4f4;
+    font: normal 12px/18px Verdana, sans-serif;
+}
+
+#content
+{
+    width: 400px;
+    margin: 40px auto 0 auto;
+    padding: 0 60px 30px 60px;
+    border: solid 1px #cbcbcb;
+    background: #fafafa;
+    -moz-box-shadow: 0px 0px 10px #cbcbcb;
+    -webkit-box-shadow: 0px 0px 10px #cbcbcb;
+}
+
+h1
+{
+    margin: 30px 0 15px 0;
+    font-size: 30px;
+    font-weight: bold;
+    font-family: Arial;
+}
+
+h1 span
+{
+    font-size: 50%;
+    letter-spacing: -0.05em;
+}
+
+hr
+{
+    border: none;
+    height: 1px;
+    line-height: 1px;
+    background: #E5E5E5;
+    margin-bottom: 20px;
+    padding: 0;
+}
+
+p
+{
+    margin: 0;
+    padding: 7px 0;
+}
+
+a
+{
+    outline: none;
+}
+
+a img
+{
+    border: 1px solid #BBB;
+    padding: 2px;
+    margin: 10px 20px 10px 0;
+    vertical-align: top;
+}
+
+a img.last
+{
+    margin-right: 0;
+}
+
+ul
+{
+    margin-bottom: 24px;
+    padding-left: 30px;
+}
+
+.rgRow td
+{
+    border-left: 1px solid #F2F2F2 !important;
+}
+.rgAltRow td
+{
+    border-left: 1px solid white !important;
+}
+.rgFilterRow td:last-child .rgFilterBox
+{
+    display: none !important;
+}
+.comboUpdate
+{
+    margin-top: 6px;
+}
+.statusLogin
+{
+    font-size: 14px;
+    text-align: right;
+    color: white;
+    margin-top: -9px;*
+ /*;
+}
+.ys
+{
+    /*pp
+}
+.container
+{
+    min-height: 665px;
+}
+.rp-header
+{
+    height: 60px;
+    line-height: 60px;
+    font-size: 20px;
+    font-weight: bold;
+    color: #bbb;
+    margin-left: 10px;
+}
+.rp-menu
+{
+    background-color: #D67632;
+    background-image: -moz-linear-gradient(center top , #F78C40, #D67632);
+    background-image: -webkit-gradient(linear,left bottom,left top,color-stop(0,rgb(212,111,42)),color-stop(1,rgb(253,145,68)));
+    display: block;
+    height: 40px;
+    margin: 0;
+    padding: 0;
+}
+body form
+{
+    width: 100%;
+    padding: 0;
+    margin: 0;
+    background: #fff;
+}
+.ys
+{
+    /*padding-bottom: 7px;     padding-top: 6px;*/
+}
+.Mb
+{
+    float: left;
+    margin-bottom: 0;
+}
+.Mb li
+{
+    color: #FFFFFF;
+    font-size: 12px;
+    font-weight: bold;
+    overflow: hidden;
+    text-align: center;
+    text-overflow: ellipsis;
+    text-shadow: 0 -1px #985813;
+    white-space: nowrap;
+    width: 187px;
+    float: left;
+    height: 40px;
+    border-right: 1px solid #F09D61;
+    padding-right: 10px;
+    list-style: none;
+}
+.Mb li:hover
+{
+    background: #c3692c;
+}
+.Mb li a
+{
+    color: #fff;
+    text-decoration: none;
+    line-height: 40px;
+    margin-left: 10px;
+}
+.rp-menu p
+{
+    text-overflow: ellipsis;
+    text-shadow: 0 -1px #985813;
+    white-space: nowrap;
+    font-weight: bold;
+    font-size: 12px;
+    margin-right: 10px;
+    line-height: 25px;
+}
+.rp-title
+{
+    color: #000000;
+    font-size: 16pt;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+.rp-main
+{
+    padding: 10px;
+}
+body
+{
+    font-family: Arial;
+    font-size: 13px;
+}
+.rp-leftColRe
+{
+    -moz-border-bottom-colors: none;
+    -moz-border-image: none;
+    -moz-border-left-colors: none;
+    -moz-border-right-colors: none;
+    -moz-border-top-colors: none;
+    -webkit-border-bottom-colors: none;
+    -webkit-border-image: none;
+    -webkit-border-left-colors: none;
+    -webkit-border-right-colors: none;
+    -webkit-border-top-colors: none;
+    background: none repeat scroll 0 0 #EFEFEF;
+    border-color: #CCCCCC #CCCCCC #BBBBBB;
+    border-style: solid;
+    border-width: 1px;
+    height: 60px;
+    padding: 3px 8px;
+    position: relative;
+    vertical-align: middle;
+    z-index: 2;
+    width: 1024px;
+}
+
+.select-box
+{
+    border-left: 1px solid #CCCCCC;
+    border-bottom: 1px solid #CCCCCC;
+    border-spacing: 0;
+    width: 1042px;
+    border-right-style: none;
+    border-right-color: inherit;
+    border-right-width: 0px;
+    border-top-style: none;
+    border-top-color: inherit;
+    border-top-width: medium;
+}
+.select-box td
+{
+    border-right: 1px solid #CCCCCC;
+    border-bottom: 1px solid #CCCCCC;
+}
+.select-box .tb-title td
+{
+    text-align: center;
+    font-weight: bold;
+}
+.select-box .RadListBox_Default .rlbGroup
+{
+    border: none;
+    border-spacing: 0;
+}
+.button-container
+{
+    float: left;
+    margin-left: 70px;
+}
+.button
+{
+    background-color: #F3F3F3;
+    background-image: -webkit-linear-gradient(top,#fefefe,#f3f3f3);
+    background-image: -moz-linear-gradient(top,#fefefe,#f3f3f3);
+    border: 1px solid #CCC;
+    -moz-border-radius: 3px;
+    -webkit-border-radius: 3px;
+    border-radius: 3px;
+    color: #444;
+    cursor: pointer;
+    font: bold 11px Arial;
+    margin-right: -1px;
+    min-width: 18px;
+    padding: 7px 7px 6px 7px;
+    text-align: center;
+    text-decoration: none;
+    text-shadow: 0 1px 0 #F2F2F2;
+    vertical-align: middle;
+    white-space: nowrap;
+}
+.RadListBox
+{
+    position: relative;
+    vertical-align: top;
+    display: block;
+    display: inline-block;
+    zoom: 1;
+    width: 240px !important;
+}
+.button:hover
+{
+    background-image: -webkit-linear-gradient(top,#fafafa,#e9e9e9);
+    background-image: -moz-linear-gradient(top,#fafafa,#e9e9e9);
+    border-color: #ccc;
+    border-radius: 3px;
+    box-shadow: inset 0px 1px 5px rgba(0,0,0,.2);
+    color: #222;
+}
+.rp-left
+{
+    float: left;
+    width: 975px;
+}
+#PlanReport
+{
+    border-spacing: 0;
+    border: 1px solid #bbb;
+    border-bottom: none;
+    border-right: none;
+    z-index: 99999;
+}
+#PlanReport td
+{
+    border-right: 1px solid #bbb;
+    border-bottom: 1px solid #bbb;
+    font-size: 11px;
+    padding: 0 3px;
+}
+#PlanReport tr:first-child
+{
+    font-weight: bold;
+    text-align: center;
+    background: #bebebe;
+}
+.rp-displaybox div:first-child
+{
+    width: 100%;
+    -webkit-box-shadow: 1px 1px 1px 1px #bbb;
+}
+#PlanReport .tooltip
+{
+    /*display: none;
+    position: absolute;
+    bottom: 100%;
+    right: 100%;
+    background: #CAF0EB;
+    width: 250px;
+    height: auto;
+    z-index: 99999;*/
+     display: none;
+    background: #CAF0EB;
+    border-radius: 5px 5px;
+    -moz-border-radius: 5px;
+    -webkit-border-radius: 5px;
+    box-shadow: 5px 5px 5px rgba(0, 0, 0, 0.1);
+    -webkit-box-shadow: 5px 5px rgba(0, 0, 0, 0.1);
+    -moz-box-shadow: 5px 5px rgba(0, 0, 0, 0.1);
+    font-family: Calibri, Tahoma, Geneva, sans-serif;
+    position:  absolute;
+    left: 1em;
+    top: 2em;
+    margin-left: 0;
+    width: 200px;
+    z-index: 1000;
+}
+
+#PlanReport .tooltipCampaign
+{
+    display: none;
+    background: #CAF0EB;
+    border-radius: 5px 5px;
+    -moz-border-radius: 5px;
+    -webkit-border-radius: 5px;
+    box-shadow: 5px 5px 5px rgba(0, 0, 0, 0.1);
+    -webkit-box-shadow: 5px 5px rgba(0, 0, 0, 0.1);
+    -moz-box-shadow: 5px 5px rgba(0, 0, 0, 0.1);
+    font-family: Calibri, Tahoma, Geneva, sans-serif;
+    position: absolute;
+    left: 1em;
+    top: 2em;
+    margin-left: 0;
+    width: 250px;
+    z-index: 99999;
+}
+#PlanReport tr td
+{
+    position: relative;
+    height:20px;
+}
+
+
+#PlanReportCreative
+{
+    border-spacing: 0;
+    border: 1px solid #bbb;
+    border-bottom: none;
+    border-right: none;
+    z-index: 99999;
+}
+#PlanReportCreative td
+{
+    border-right: 1px solid #bbb;
+    border-bottom: 1px solid #bbb;
+    font-size: 11px;
+    padding: 0 3px;
+    text-align: center;
+}
+
+.left-button
+{
+    float:left;
+    margin-left:5px;
+}

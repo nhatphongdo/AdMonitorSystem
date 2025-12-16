@@ -1,0 +1,5263 @@
+/* -- CheckBox -- */
+.dxICBFocused_Adex 
+{
+	background-color: #d2f67d!important;
+}
+.dxICheckBox_Adex 
+{
+    cursor: default;
+	display: inline-block;
+	margin: auto;
+	vertical-align: middle;
+}
+/* -- ASPxCallbackPanel -- */
+.dxcpLoadingPanel_Adex
+{
+	font: 12px Tahoma;
+	color: #303030;
+}
+.dxcpLoadingPanel_Adex td.dx
+{
+	white-space: nowrap;
+	text-align: center;
+	padding: 12px;
+}
+.dxcpLoadingPanelWithContent_Adex
+{
+	font: 12px Tahoma;
+	color: #303030;
+	border: 1px solid #9BC424;
+	background-color: White;
+}
+.dxcpLoadingPanelWithContent_Adex td.dx
+{
+	white-space: nowrap;
+	text-align: center;
+	padding: 12px;
+}
+.dxcpLoadingDiv_Adex
+{
+	background-color: Gray;
+	opacity: 0.01;
+	filter: progid:DXImageTransform.Microsoft.Alpha(Style=0, Opacity=1);
+}
+/* Disabled */
+.dxcpDisabled_Adex
+{
+	color: #CBDCA2;
+	cursor: default;
+}
+
+/* -- ASPxCloudControl -- */
+.dxccControl_Adex 
+{
+	font: 25px Tahoma;
+	text-decoration: none;
+	background-color: White;
+	color: #7B9B08;
+}
+.dxccControl_Adex a 
+{
+	text-decoration: none!important;
+}
+.dxccControl_Adex a:hover 
+{
+	text-decoration: underline!important;
+}
+/* Disabled */
+.dxccDisabled_Adex
+{
+	color: #CBDCA2;
+	cursor: default;
+}
+
+/* -- ASPxDataView -- */
+.dxdvControl_Adex 
+{
+	color: #9AA481;
+	background-color: White;
+	font: 12px Verdana;
+}
+.dxdvControl_Adex td.dxdvCtrl
+{
+	padding: 0px;
+}
+.dxdvLoadingPanel_Adex 
+{
+	font: 12px Tahoma;
+	color: #303030;
+	border: 1px solid #9BC424;
+	background-color: White;
+}
+.dxdvLoadingPanel_Adex td.dx 
+{
+	padding: 12px;
+	font-family: Tahoma;
+	text-align: center;
+}
+.dxdvContent_Adex 
+{
+	border: 5px 0px 5px 0px Solid #9CC525;
+	background-color: White;
+	padding: 1px 0px;
+}
+.dxdvItem_Adex,
+.dxdvFlowItem_Adex
+{
+	background-color: #E5EECF;
+	border: 1px None #A8A8A8;
+	padding: 12px 12px 12px 14px;
+	width: 249px;
+	height: 156px;
+	height: expression("154px");
+}
+.dxdvFlowItem_Adex
+{
+	float: left;
+	overflow: hidden;
+}
+.dxdvFlowItemsContainer_Adex
+{
+}
+.dxdvEmptyItem_Adex 
+{
+	background-color: #E5EECF;
+	border: 1px None #A8A8A8;
+	padding: 12px 12px 12px 14px;
+	width: 249px;
+	height: 156px;
+	height: expression("154px");
+}
+.dxdvPagerPanel_Adex 
+{
+	background-color: #D3E4A6;
+	color: Black;
+	padding: 15px 0px;
+}
+.dxdvPagerPanel_Adex td 
+{
+	color: Black;
+}
+.dxpcModalBackground_Adex
+{
+	background-color: #777777;
+	opacity: 0.7;
+	filter: progid:DXImageTransform.Microsoft.Alpha(Style=0, Opacity=70);
+}
+.dxdvEmptyData_Adex
+{
+	color: #9CC525;
+	padding: 12px 40px;
+}
+/* Disabled */
+.dxdvDisabled_Adex
+{
+	color: #abb590;
+	cursor: default;
+}
+
+/* -- ASPxHeadline -- */
+.dxhlControl_Adex 
+{
+	font: 11px Tahoma;
+	color: Black;
+}
+.dxhlControl_Adex a
+{
+	text-decoration: none;
+	color: #7A9F0E;
+}
+.dxhlControl_Adex a:hover
+{
+	text-decoration: underline;
+}
+.dxhlContent_Adex 
+{
+	line-height: 120%;
+	font-size: 12px;
+	padding-left: 12px;
+}
+.dxhlDate_Adex,
+.dxhlDateLeftPanel_Adex,
+.dxhlDateRightPanel_Adex 
+{
+	color: #80A70E;
+	white-space: nowrap;
+	font: 12px Verdana;
+}
+.dxhlDateLeftPanel_Adex,
+.dxhlDateRightPanel_Adex 
+{
+	line-height: 121%;
+}
+.dxhlHeader_Adex 
+{
+	line-height: 121%;
+	font-size: 1.5em;
+	font-weight: normal;
+	color: #80A70E;
+	padding-bottom: 2px;
+	padding-left: 7px;
+	border-left: 5px Solid #F4921B;
+}
+.dxhlLeftPanel_Adex 
+{
+	text-align: right;
+	color: Black;
+	padding-top: 4px;
+}
+.dxhlRightPanel_Adex 
+{
+	color: Black;
+	padding-top: 4px;
+}
+/* Disabled */
+.dxhlDisabled_Adex
+{
+	color: #cbdca2;
+	cursor: default;
+}
+
+/* -- ASPxLoadingPanel -- */
+.dxlpLoadingPanel_Adex
+{
+	font: 12px Tahoma;
+	color: #303030;
+	border: 1px solid #9BC424;
+	background-color: White;
+}
+.dxlpLoadingPanel_Adex td.dx
+{
+	white-space: nowrap;
+	text-align: center;
+	padding: 12px;
+}
+.dxlpLoadingDiv_Adex
+{
+	background-color: #777777;
+	opacity: 0.7;
+	filter: progid:DXImageTransform.Microsoft.Alpha(Style=0, Opacity=70);
+}
+
+/* -- ASPxMenu -- */
+.dxmMenu_Adex a,
+.dxmVerticalMenu_Adex a,
+.dxmSubMenu_Adex a 
+{
+	color: Black;
+	font: 12px Tahoma;
+	text-decoration: none;
+}
+.dxmLoadingPanel_Adex 
+{
+	font: 12px Tahoma;
+	color: Black;
+}
+.dxmLoadingPanel_Adex td.dx 
+{
+	white-space: nowrap;
+	text-align: center;
+	padding: 6px;
+}
+.dxmMenu_Adex,
+.dxmVerticalMenu_Adex 
+{
+	color: Black;
+	font: 12px Tahoma;
+	border: 1px Solid White;
+	padding: 0px;
+}
+.dxmVerticalMenu_Adex 
+{
+	background-color: #abe1fa;
+}
+.dxmVerticalMenu_Adex table 
+{
+	border-collapse: separate!important;
+}
+.dxmMenuGutter_Adex,
+.dxmMenuRtlGutter_Adex
+{
+}
+
+.dxmMenuSeparator_Adex .dx,
+.dxmMenuFullHeightSeparator_Adex .dx 
+{
+	font-size: 0;
+	line-height: 0;
+	overflow: hidden;
+	width: 1px;
+	height: 1px;
+}
+.dxmMenuSeparator_Adex,
+.dxmMenuFullHeightSeparator_Adex
+{
+	width: 1px;
+}
+
+.dxmMenuSeparator_Adex .dx,
+.dxmMenuFullHeightSeparator_Adex
+{
+	background-color: White;
+	width: 1px;
+}
+.dxmMenuSeparator_Adex
+{
+	display: none;
+}
+.dxmMenuVerticalSeparator_Adex
+{
+	width: 100%;
+	height: 1px;
+border-top:1px solid #fff;
+}
+
+.dxmMenuItem_Adex,
+.dxmMenuItemWithImage_Adex,
+.dxmMenuItemWithPopOutImage_Adex,
+.dxmMenuItemWithImageWithPopOutImage_Adex,
+.dxmVerticalMenuItem_Adex,
+.dxmVerticalMenuItemWithImage_Adex,
+.dxmVerticalMenuItemWithPopOutImage_Adex,
+.dxmVerticalMenuItemWithImageWithPopOutImage_Adex,
+.dxmVerticalMenuRtlItem_Adex,
+.dxmVerticalMenuRtlItemWithImage_Adex,
+.dxmVerticalMenuRtlItemWithPopOutImage_Adex,
+.dxmVerticalMenuRtlItemWithImageWithPopOutImage_Adex, 
+.dxmMenuLargeItem_Adex,
+.dxmMenuLargeItemWithImage_Adex,
+.dxmMenuLargeItemWithPopOutImage_Adex,
+.dxmMenuLargeItemWithImageWithPopOutImage_Adex,
+.dxmVerticalMenuLargeItem_Adex,
+.dxmVerticalMenuLargeItemWithImage_Adex,
+.dxmVerticalMenuLargeItemWithPopOutImage_Adex,
+.dxmVerticalMenuLargeItemWithImageWithPopOutImage_Adex,
+.dxmVerticalMenuLargeRtlItem_Adex,
+.dxmVerticalMenuLargeRtlItemWithImage_Adex,
+.dxmVerticalMenuLargeRtlItemWithPopOutImage_Adex,
+.dxmVerticalMenuLargeRtlItemWithImageWithPopOutImage_Adex
+{
+	white-space: nowrap;
+	border-width: 0px;
+	background: #c7eafb url('mItemBack_new.jpg') repeat-x bottom;
+}
+.dxmVerticalMenuItem_Adex,
+.dxmVerticalMenuItemWithImage_Adex,
+.dxmVerticalMenuItemWithPopOutImage_Adex,
+.dxmVerticalMenuItemWithImageWithPopOutImage_Adex,
+.dxmVerticalMenuRtlItem_Adex,
+.dxmVerticalMenuRtlItemWithImage_Adex,
+.dxmVerticalMenuRtlItemWithPopOutImage_Adex,
+.dxmVerticalMenuRtlItemWithImageWithPopOutImage_Adex,
+.dxmVerticalMenuLargeItem_Adex,
+.dxmVerticalMenuLargeItemWithImage_Adex,
+.dxmVerticalMenuLargeItemWithPopOutImage_Adex,
+.dxmVerticalMenuLargeItemWithImageWithPopOutImage_Adex,
+.dxmVerticalMenuLargeRtlItem_Adex,
+.dxmVerticalMenuLargeRtlItemWithImage_Adex,
+.dxmVerticalMenuLargeRtlItemWithPopOutImage_Adex,
+.dxmVerticalMenuLargeRtlItemWithImageWithPopOutImage_Adex
+{
+	background: transparent none;
+}
+.dxmMenuItem_Adex,
+.dxmMenuItemWithImage_Adex,
+.dxmMenuItemWithPopOutImage_Adex,
+.dxmMenuItemWithImageWithPopOutImage_Adex
+{
+	padding: 7px 12px 12px;
+}	
+.dxmVerticalMenuItem_Adex,
+.dxmVerticalMenuItemWithImage_Adex,
+.dxmVerticalMenuItemWithPopOutImage_Adex,
+.dxmVerticalMenuItemWithImageWithPopOutImage_Adex,
+.dxmVerticalMenuRtlItem_Adex,
+.dxmVerticalMenuRtlItemWithImage_Adex,
+.dxmVerticalMenuRtlItemWithPopOutImage_Adex,
+.dxmVerticalMenuRtlItemWithImageWithPopOutImage_Adex
+{
+	padding: 5px 12px;
+}
+.dxmMenuLargeItem_Adex,
+.dxmMenuLargeItemWithImage_Adex,
+.dxmMenuLargeItemWithPopOutImage_Adex,
+.dxmMenuLargeItemWithImageWithPopOutImage_Adex
+{
+	padding: 7px 12px 12px;
+}
+.dxmVerticalMenuLargeItem_Adex,
+.dxmVerticalMenuLargeItemWithImage_Adex,
+.dxmVerticalMenuLargeItemWithPopOutImage_Adex,
+.dxmVerticalMenuLargeItemWithImageWithPopOutImage_Adex,
+.dxmVerticalMenuLargeRtlItem_Adex,
+.dxmVerticalMenuLargeRtlItemWithImage_Adex,
+.dxmVerticalMenuLargeRtlItemWithPopOutImage_Adex,
+.dxmVerticalMenuLargeRtlItemWithImageWithPopOutImage_Adex
+{
+	padding: 5px 12px;
+}
+.dxmMenuItemDropDownButton_Adex,
+.dxmMenuLargeItemDropDownButton_Adex
+{
+	padding-right: 13px;
+	padding-left: 11px;
+}
+.dxmMenuRtlItemDropDownButton_Adex,
+.dxmMenuLargeRtlItemDropDownButton_Adex
+{
+	padding-right: 11px;
+	padding-left: 13px;
+}
+.dxmVerticalMenuItemDropDownButton_Adex,
+.dxmVerticalMenuLargeItemDropDownButton_Adex
+{
+	padding-right: 5px;
+	padding-left: 6px;
+}
+.dxmVerticalMenuRtlItemDropDownButton_Adex,
+.dxmVerticalMenuLargeRtlItemDropDownButton_Adex
+{
+	padding-right: 6px;
+	padding-left: 5px;
+}
+.dxmMenuItemSelected_Adex,
+.dxmMenuItemSelectedWithImage_Adex,
+.dxmMenuItemSelectedWithPopOutImage_Adex,
+.dxmMenuItemSelectedWithImageWithPopOutImage_Adex,
+.dxmMenuLargeItemSelected_Adex,
+.dxmMenuLargeItemSelectedWithImage_Adex,
+.dxmMenuLargeItemSelectedWithPopOutImage_Adex,
+.dxmMenuLargeItemSelectedWithImageWithPopOutImage_Adex 
+{
+	border-width: 0px;
+	background: #D3E4A6 url('mItemSBack.gif') repeat-x bottom;
+}
+.dxmVerticalMenuItemSelected_Adex,
+.dxmVerticalMenuItemSelectedWithImage_Adex,
+.dxmVerticalMenuItemSelectedWithPopOutImage_Adex,
+.dxmVerticalMenuItemSelectedWithImageWithPopOutImage_Adex,
+.dxmVerticalMenuRtlItemSelected_Adex,
+.dxmVerticalMenuRtlItemSelectedWithImage_Adex,
+.dxmVerticalMenuRtlItemSelectedWithPopOutImage_Adex,
+.dxmVerticalMenuRtlItemSelectedWithImageWithPopOutImage_Adex,
+.dxmVerticalMenuLargeItemSelected_Adex,
+.dxmVerticalMenuLargeItemWithImageSelected_Adex,
+.dxmVerticalMenuLargeItemSelectedWithPopOutImage_Adex,
+.dxmVerticalMenuLargeItemSelectedWithImageWithPopOutImage_Adex,
+.dxmVerticalMenuLargeRtlItemSelected_Adex,
+.dxmVerticalMenuLargeRtlItemWithImageSelected_Adex,
+.dxmVerticalMenuLargeRtlItemSelectedWithPopOutImage_Adex,
+.dxmVerticalMenuLargeRtlItemSelectedWithImageWithPopOutImage_Adex
+{
+	background-color: #DCE6C3;
+	border: 1px Solid #C4D3A0;
+}
+.dxmMenuItemSelected_Adex,
+.dxmMenuItemSelectedWithImage_Adex,
+.dxmMenuItemSelectedWithPopOutImage_Adex,
+.dxmMenuItemSelectedWithImageWithPopOutImage_Adex
+{
+	padding: 7px 12px 12px;
+}	
+.dxmVerticalMenuItemSelected_Adex,
+.dxmVerticalMenuItemSelectedWithImage_Adex,
+.dxmVerticalMenuItemSelectedWithPopOutImage_Adex,
+.dxmVerticalMenuItemSelectedWithImageWithPopOutImage_Adex,
+.dxmVerticalMenuRtlItemSelected_Adex,
+.dxmVerticalMenuRtlItemSelectedWithImage_Adex,
+.dxmVerticalMenuRtlItemSelectedWithPopOutImage_Adex,
+.dxmVerticalMenuRtlItemSelectedWithImageWithPopOutImage_Adex
+{
+	padding: 4px 11px;
+}
+.dxmMenuLargeItemSelected_Adex,
+.dxmMenuLargeItemSelectedWithImage_Adex,
+.dxmMenuLargeItemSelectedWithPopOutImage_Adex,
+.dxmMenuLargeItemSelectedWithImageWithPopOutImage_Adex
+{
+	padding: 7px 12px 12px;
+}
+.dxmVerticalMenuLargeItemSelected_Adex,
+.dxmVerticalMenuLargeItemWithImageSelected_Adex,
+.dxmVerticalMenuLargeItemSelectedWithPopOutImage_Adex,
+.dxmVerticalMenuLargeItemSelectedWithImageWithPopOutImage_Adex,
+.dxmVerticalMenuLargeRtlItemSelected_Adex,
+.dxmVerticalMenuLargeRtlItemWithImageSelected_Adex,
+.dxmVerticalMenuLargeRtlItemSelectedWithPopOutImage_Adex,
+.dxmVerticalMenuLargeRtlItemSelectedWithImageWithPopOutImage_Adex
+{
+	padding: 4px 11px;
+}
+.dxmMenuItemDropDownButtonSelected_Adex,
+.dxmMenuLargeItemDropDownButtonSelected_Adex
+{
+	padding-right: 13px;
+	padding-left: 11px;
+}
+.dxmMenuRtlItemDropDownButtonSelected_Adex,
+.dxmMenuLargeRtlItemDropDownButtonSelected_Adex
+{
+	padding-right: 11px;
+	padding-left: 13px;
+}
+.dxmVerticalMenuItemDropDownButtonSelected_Adex,
+.dxmVerticalMenuLargeItemDropDownButtonSelected_Adex
+{
+	padding-right: 4px;
+	padding-left: 5px;
+}
+.dxmVerticalMenuRtlItemDropDownButtonSelected_Adex,
+.dxmVerticalMenuLargeRtlItemDropDownButtonSelected_Adex
+{
+	padding-right: 5px;
+	padding-left: 4px;
+}
+.dxmMenuItemChecked_Adex,
+.dxmMenuItemCheckedWithImage_Adex,
+.dxmMenuItemCheckedWithPopOutImage_Adex,
+.dxmMenuItemCheckedWithImageWithPopOutImage_Adex,
+.dxmMenuLargeItemChecked_Adex,
+.dxmMenuLargeItemCheckedWithImage_Adex,
+.dxmMenuLargeItemCheckedWithPopOutImage_Adex,
+.dxmMenuLargeItemCheckedWithImageWithPopOutImage_Adex 
+{
+	border-width: 0px;
+	background: #D3E4A6 url('mItemSBack.gif') repeat-x bottom;
+}
+.dxmVerticalMenuItemChecked_Adex,
+.dxmVerticalMenuItemCheckedWithImage_Adex,
+.dxmVerticalMenuItemCheckedWithPopOutImage_Adex,
+.dxmVerticalMenuItemCheckedWithImageWithPopOutImage_Adex,
+.dxmVerticalMenuRtlItemChecked_Adex,
+.dxmVerticalMenuRtlItemCheckedWithImage_Adex,
+.dxmVerticalMenuRtlItemCheckedWithPopOutImage_Adex,
+.dxmVerticalMenuRtlItemCheckedWithImageWithPopOutImage_Adex,
+.dxmVerticalMenuLargeItemChecked_Adex,
+.dxmVerticalMenuLargeItemWithImageChecked_Adex,
+.dxmVerticalMenuLargeItemCheckedWithPopOutImage_Adex,
+.dxmVerticalMenuLargeItemCheckedWithImageWithPopOutImage_Adex,
+.dxmVerticalMenuLargeRtlItemChecked_Adex,
+.dxmVerticalMenuLargeRtlItemWithImageChecked_Adex,
+.dxmVerticalMenuLargeRtlItemCheckedWithPopOutImage_Adex,
+.dxmVerticalMenuLargeRtlItemCheckedWithImageWithPopOutImage_Adex
+{
+	background-color: #DCE6C3;
+	border: 1px Solid #C4D3A0;
+}
+.dxmMenuItemChecked_Adex,
+.dxmMenuItemCheckedWithImage_Adex,
+.dxmMenuItemCheckedWithPopOutImage_Adex,
+.dxmMenuItemCheckedWithImageWithPopOutImage_Adex
+{
+	padding: 7px 12px 12px;
+}
+.dxmVerticalMenuItemChecked_Adex,
+.dxmVerticalMenuItemCheckedWithImage_Adex,
+.dxmVerticalMenuItemCheckedWithPopOutImage_Adex,
+.dxmVerticalMenuItemCheckedWithImageWithPopOutImage_Adex,
+.dxmVerticalMenuRtlItemChecked_Adex,
+.dxmVerticalMenuRtlItemCheckedWithImage_Adex,
+.dxmVerticalMenuRtlItemCheckedWithPopOutImage_Adex,
+.dxmVerticalMenuRtlItemCheckedWithImageWithPopOutImage_Adex
+{
+	padding: 4px 11px;
+}
+.dxmMenuLargeItemChecked_Adex,
+.dxmMenuLargeItemCheckedWithImage_Adex,
+.dxmMenuLargeItemCheckedWithPopOutImage_Adex,
+.dxmMenuLargeItemCheckedWithImageWithPopOutImage_Adex
+{
+	padding: 7px 12px 12px;
+}
+.dxmVerticalMenuLargeItemChecked_Adex,
+.dxmVerticalMenuLargeItemWithImageChecked_Adex,
+.dxmVerticalMenuLargeItemCheckedWithPopOutImage_Adex,
+.dxmVerticalMenuLargeItemCheckedWithImageWithPopOutImage_Adex,
+.dxmVerticalMenuLargeRtlItemChecked_Adex,
+.dxmVerticalMenuLargeRtlItemWithImageChecked_Adex,
+.dxmVerticalMenuLargeRtlItemCheckedWithPopOutImage_Adex,
+.dxmVerticalMenuLargeRtlItemCheckedWithImageWithPopOutImage_Adex
+{
+	padding: 4px 11px;
+}
+.dxmMenuItemDropDownButtonChecked_Adex,
+.dxmMenuLargeItemDropDownButtonChecked_Adex
+{
+	padding-right: 13px;
+	padding-left: 11px;
+}
+.dxmMenuRtlItemDropDownButtonChecked_Adex,
+.dxmMenuLargeRtlItemDropDownButtonChecked_Adex
+{
+	padding-right: 11px;
+	padding-left: 13px;
+}
+.dxmVerticalMenuItemDropDownButtonChecked_Adex,
+.dxmVerticalMenuLargeItemDropDownButtonChecked_Adex
+{
+	padding-right: 4px;
+	padding-left: 5px;
+}
+.dxmVerticalMenuRtlItemDropDownButtonChecked_Adex,
+.dxmVerticalMenuLargeRtlItemDropDownButtonChecked_Adex
+{
+	padding-right: 5px;
+	padding-left: 4px;
+}
+.dxmMenuItemHover_Adex,
+.dxmMenuItemHoverWithImage_Adex,
+.dxmMenuItemHoverWithPopOutImage_Adex,
+.dxmMenuItemHoverWithImageWithPopOutImage_Adex, 
+.dxmMenuLargeItemHover_Adex,
+.dxmMenuLargeItemHoverWithImage_Adex,
+.dxmMenuLargeItemHoverWithPopOutImage_Adex,
+.dxmMenuLargeItemHoverWithImageWithPopOutImage_Adex 
+{
+	border-width: 0px;
+	background: #D3E4A6 url('mItemHBack.gif') repeat-x bottom;
+}
+.dxmVerticalMenuItemHover_Adex,
+.dxmVerticalMenuItemHoverWithImage_Adex,
+.dxmVerticalMenuItemHoverWithPopOutImage_Adex,
+.dxmVerticalMenuItemHoverWithImageWithPopOutImage_Adex,
+.dxmVerticalMenuRtlItemHover_Adex,
+.dxmVerticalMenuRtlItemHoverWithImage_Adex,
+.dxmVerticalMenuRtlItemHoverWithPopOutImage_Adex,
+.dxmVerticalMenuRtlItemHoverWithImageWithPopOutImage_Adex,
+.dxmVerticalMenuLargeItemHover_Adex,
+.dxmVerticalMenuLargeItemHoverWithImage_Adex,
+.dxmVerticalMenuLargeItemHoverWithPopOutImage_Adex,
+.dxmVerticalMenuLargeItemHoverWithImageWithPopOutImage_Adex,
+.dxmVerticalMenuLargeRtlItemHover_Adex,
+.dxmVerticalMenuLargeRtlItemHoverWithImage_Adex,
+.dxmVerticalMenuLargeRtlItemHoverWithPopOutImage_Adex,
+.dxmVerticalMenuLargeRtlItemHoverWithImageWithPopOutImage_Adex
+{
+	background-color: #F8FCF1;
+	border: 1px Solid #C4D3A0;
+}
+.dxmMenuItemHover_Adex,
+.dxmMenuItemHoverWithImage_Adex,
+.dxmMenuItemHoverWithPopOutImage_Adex,
+.dxmMenuItemHoverWithImageWithPopOutImage_Adex
+{
+	padding: 7px 12px 12px;
+}	
+.dxmVerticalMenuItemHover_Adex,
+.dxmVerticalMenuItemHoverWithImage_Adex,
+.dxmVerticalMenuItemHoverWithPopOutImage_Adex,
+.dxmVerticalMenuItemHoverWithImageWithPopOutImage_Adex,
+.dxmVerticalMenuRtlItemHover_Adex,
+.dxmVerticalMenuRtlItemHoverWithImage_Adex,
+.dxmVerticalMenuRtlItemHoverWithPopOutImage_Adex,
+.dxmVerticalMenuRtlItemHoverWithImageWithPopOutImage_Adex
+{
+	padding: 4px 11px;
+}
+.dxmMenuLargeItemHover_Adex,
+.dxmMenuLargeItemHoverWithImage_Adex,
+.dxmMenuLargeItemHoverWithPopOutImage_Adex,
+.dxmMenuLargeItemHoverWithImageWithPopOutImage_Adex
+{
+	padding: 7px 12px 12px;
+}
+.dxmVerticalMenuLargeItemHover_Adex,
+.dxmVerticalMenuLargeItemHoverWithImage_Adex,
+.dxmVerticalMenuLargeItemHoverWithPopOutImage_Adex,
+.dxmVerticalMenuLargeItemHoverWithImageWithPopOutImage_Adex,
+.dxmVerticalMenuLargeRtlItemHover_Adex,
+.dxmVerticalMenuLargeRtlItemHoverWithImage_Adex,
+.dxmVerticalMenuLargeRtlItemHoverWithPopOutImage_Adex,
+.dxmVerticalMenuLargeRtlItemHoverWithImageWithPopOutImage_Adex
+{
+	padding: 4px 11px;
+}
+.dxmMenuItemDropDownButtonHover_Adex,
+.dxmMenuLargeItemDropDownButtonHover_Adex
+{
+	border-left: 1px solid white;
+	padding-right: 13px;
+	padding-left: 10px;
+}
+.dxmMenuRtlItemDropDownButtonHover_Adex,
+.dxmMenuLargeRtlItemDropDownButtonHover_Adex
+{
+	border-right: 1px solid white;
+	padding-right: 10px;
+	padding-left: 13px;
+}
+.dxmVerticalMenuItemDropDownButtonHover_Adex,
+.dxmVerticalMenuLargeItemDropDownButtonHover_Adex
+{
+	padding-right: 4px;
+	padding-left: 5px;
+}
+.dxmVerticalMenuRtlItemDropDownButtonHover_Adex,
+.dxmVerticalMenuLargeRtlItemDropDownButtonHover_Adex
+{
+	padding-right: 5px;
+	padding-left: 4px;
+}
+.dxmSubMenu_Adex 
+{
+	color: Black;
+	font: 12px Tahoma;
+	border: 1px Solid White;
+	padding: 0px;
+	background-color: #E5EECF;
+}
+.dxmSubMenuGutter_Adex,
+.dxmSubMenuRtlGutter_Adex
+{
+	background-color: #E5EECF;
+}
+.dxmSubMenuSeparator_Adex 
+{
+	width: 100%;
+	height: 1px;
+	background-color: White;
+}
+.dxmSubMenuItem_Adex,
+.dxmSubMenuItemWithImage_Adex,
+.dxmSubMenuItemWithPopOutImage_Adex,
+.dxmSubMenuItemWithImageWithPopOutImage_Adex,
+.dxmSubMenuRtlItem_Adex,
+.dxmSubMenuRtlItemWithImage_Adex,
+.dxmSubMenuRtlItemWithPopOutImage_Adex,
+.dxmSubMenuRtlItemWithImageWithPopOutImage_Adex
+{
+	white-space: nowrap;
+	background-color: #C7EAFB;
+}
+.dxmSubMenuItem_Adex,
+.dxmSubMenuItemWithImage_Adex,
+.dxmSubMenuItemWithPopOutImage_Adex,
+.dxmSubMenuItemWithImageWithPopOutImage_Adex,
+.dxmSubMenuRtlItem_Adex,
+.dxmSubMenuRtlItemWithImage_Adex,
+.dxmSubMenuRtlItemWithPopOutImage_Adex,
+.dxmSubMenuRtlItemWithImageWithPopOutImage_Adex
+{
+	padding: 5px 12px;
+}
+.dxmSubMenuItemDropDownButton_Adex
+{
+	padding-right: 5px;
+	padding-left: 6px;
+}
+.dxmSubMenuRtlItemDropDownButton_Adex
+{
+	padding-right: 6px;
+	padding-left: 5px;
+}
+.dxmSubMenuItemSelected_Adex,
+.dxmSubMenuItemSelectedWithImage_Adex,
+.dxmSubMenuItemSelectedWithPopOutImage_Adex,
+.dxmSubMenuItemSelectedWithImageWithPopOutImage_Adex,
+.dxmSubMenuRtlItemSelected_Adex,
+.dxmSubMenuRtlItemSelectedWithImage_Adex,
+.dxmSubMenuRtlItemSelectedWithPopOutImage_Adex,
+.dxmSubMenuRtlItemSelectedWithImageWithPopOutImage_Adex
+{
+	background-color: #DCE6C3;
+	border: 1px Solid #C4D3A0;
+}
+.dxmSubMenuItemSelected_Adex,
+.dxmSubMenuItemSelectedWithImage_Adex,
+.dxmSubMenuItemSelectedWithPopOutImage_Adex,
+.dxmSubMenuItemSelectedWithImageWithPopOutImage_Adex,
+.dxmSubMenuRtlItemSelected_Adex,
+.dxmSubMenuRtlItemSelectedWithImage_Adex,
+.dxmSubMenuRtlItemSelectedWithPopOutImage_Adex,
+.dxmSubMenuRtlItemSelectedWithImageWithPopOutImage_Adex
+{
+	padding: 4px 11px;
+}
+.dxmSubMenuItemDropDownButtonSelected_Adex
+{
+	padding-right: 4px;
+	padding-left: 5px;
+}
+.dxmSubMenuRtlItemDropDownButtonSelected_Adex
+{
+	padding-right: 5px;
+	padding-left: 4px;
+}
+.dxmSubMenuItemChecked_Adex,
+.dxmSubMenuItemCheckedWithImage_Adex,
+.dxmSubMenuItemCheckedWithPopOutImage_Adex,
+.dxmSubMenuItemCheckedWithImageWithPopOutImage_Adex,
+.dxmSubMenuRtlItemChecked_Adex,
+.dxmSubMenuRtlItemCheckedWithImage_Adex,
+.dxmSubMenuRtlItemCheckedWithPopOutImage_Adex,
+.dxmSubMenuRtlItemCheckedWithImageWithPopOutImage_Adex
+{
+}
+.dxmSubMenuItemChecked_Adex,
+.dxmSubMenuItemCheckedWithImage_Adex,
+.dxmSubMenuRtlItemChecked_Adex,
+.dxmSubMenuRtlItemCheckedWithImage_Adex
+{
+}
+.dxmSubMenuItemCheckedWithPopOutImage_Adex,
+.dxmSubMenuItemCheckedWithImageWithPopOutImage_Adex,
+.dxmSubMenuRtlItemCheckedWithPopOutImage_Adex,
+.dxmSubMenuRtlItemCheckedWithImageWithPopOutImage_Adex
+{
+}
+.dxmSubMenuItemDropDownButtonChecked_Adex,
+.dxmSubMenuRtlItemDropDownButtonChecked_Adex
+{
+}
+.dxmSubMenuItemHover_Adex,
+.dxmSubMenuItemHoverWithImage_Adex,
+.dxmSubMenuItemHoverWithPopOutImage_Adex,
+.dxmSubMenuItemHoverWithImageWithPopOutImage_Adex,
+.dxmSubMenuRtlItemHover_Adex,
+.dxmSubMenuRtlItemHoverWithImage_Adex,
+.dxmSubMenuRtlItemHoverWithPopOutImage_Adex,
+.dxmSubMenuRtlItemHoverWithImageWithPopOutImage_Adex
+{
+	background-color: #F8FCF1;
+	border: 1px Solid #C4D3A0;
+}
+.dxmSubMenuItemHover_Adex,
+.dxmSubMenuItemHoverWithImage_Adex,
+.dxmSubMenuItemHoverWithPopOutImage_Adex,
+.dxmSubMenuItemHoverWithImageWithPopOutImage_Adex,
+.dxmSubMenuRtlItemHover_Adex,
+.dxmSubMenuRtlItemHoverWithImage_Adex,
+.dxmSubMenuRtlItemHoverWithPopOutImage_Adex,
+.dxmSubMenuRtlItemHoverWithImageWithPopOutImage_Adex
+{
+	padding: 4px 11px;
+}
+.dxmSubMenuItemDropDownButtonHover_Adex
+{
+	padding-right: 4px;
+	padding-left: 5px;
+}
+.dxmSubMenuRtlItemDropDownButtonHover_Adex
+{
+	padding-right: 5px;
+	padding-left: 4px;
+}
+.dxmSubMenuBorderCorrector_Adex 
+{
+	position: absolute;
+	border-width: 0px;
+	padding: 0px;
+}
+
+.dxmMenuItemSpacing_Adex,
+.dxmMenuLargeItemSpacing_Adex,
+.dxmMenuItemSeparatorSpacing_Adex,
+.dxmMenuLargeItemSeparatorSpacing_Adex,
+.dxmVerticalMenuItemSeparatorSpacing_Adex,
+.dxmVerticalMenuLargeItemSeparatorSpacing_Adex
+{
+	display: none;
+}
+.dxmVerticalMenuItemSpacing_Adex,
+.dxmVerticalMenuLargeItemSpacing_Adex,
+.dxmSubMenuItemSpacing_Adex,
+.dxmSubMenuItemSeparatorSpacing_Adex 
+{
+	height: 1px;
+}
+
+.dxmMenuItemLeftImageSpacing_Adex
+{
+	padding-right: 5px;
+}
+.dxmMenuItemRightImageSpacing_Adex
+{
+	padding-left: 5px;
+}
+.dxmVerticalMenuItemLeftImageSpacing_Adex,
+.dxmVerticalMenuItemRightImageSpacing_Adex,
+.dxmSubMenuItemImageSpacing_Adex
+{
+	width: 1px;
+	padding-left: 0px!important;
+	padding-right: 0px!important;
+	border-left-width: 0px!important;
+	border-right-width: 0px!important;
+}
+.dxmVerticalMenuItemLeftImageSpacing_Adex div,
+.dxmVerticalMenuItemRightImageSpacing_Adex div
+{
+	width: 5px;
+	height: 1px;
+}
+.dxmMenuItemTopImageSpacing_Adex,
+.dxmVerticalMenuItemTopImageSpacing_Adex
+{
+	margin-bottom: 5px;
+}
+.dxmMenuItemBottomImageSpacing_Adex,
+.dxmVerticalMenuItemBottomImageSpacing_Adex
+{
+	margin-top: 5px;
+}
+.dxmSubMenuItemImageSpacing_Adex div
+{
+	width: 5px;
+	height: 1px;
+}
+
+.dxmScrollUpButton_Adex,
+.dxmScrollDownButton_Adex
+{
+	border-style: none;
+	background-color: #6e6e6e;
+	cursor: pointer;
+	font-size: 0px;
+	padding: 3px;
+	text-align: center;
+}
+.dxmScrollUpButton_Adex
+{
+	margin-bottom: 1px;
+	border-bottom: 1px solid White;
+}
+.dxmScrollDownButton_Adex
+{
+	margin-top: 1px;
+	border-top: 1px solid White;
+}
+.dxmScrollButtonHover_Adex
+{
+	background-color: #f4bd17;
+}
+.dxmScrollButtonPressed_Adex
+{
+	background-color: #f4921b;
+}
+.dxmScrollButtonDisabled_Adex
+{
+	cursor: default;
+}
+.dxmScrollArea_Adex
+{
+	overflow: hidden;
+}
+
+/* Disabled */
+.dxmDisabled_Adex
+{
+	color: #abb590;
+	cursor: default;
+}
+
+/*                                  */
+/* -- ASPxMenu Toolbar mode -- */
+/*                                  */
+td.dxmtb.dxmMenu_Adex
+{
+	background-color: #D3E4A6;
+	padding: 2px 4px;
+}
+.dxmtb .dxmMenuItem_Adex,
+.dxmtb .dxmMenuItemWithImage_Adex,
+.dxmtb .dxmMenuItemWithPopOutImage_Adex,
+.dxmtb .dxmMenuItemWithImageWithPopOutImage_Adex
+{
+	background: transparent none;
+	padding: 5px 5px 4px;
+}
+.dxmtb .dxmMenuItemSelected_Adex,
+.dxmtb .dxmMenuItemSelectedWithImage_Adex,
+.dxmtb .dxmMenuItemSelectedWithPopOutImage_Adex,
+.dxmtb .dxmMenuItemSelectedWithImageWithPopOutImage_Adex
+{
+	background-color: #F4921B;
+}
+.dxmtb .dxmMenuItemSelected_Adex,
+.dxmtb .dxmMenuItemSelectedWithImage_Adex,
+.dxmtb .dxmMenuItemSelectedWithPopOutImage_Adex,
+.dxmtb .dxmMenuItemSelectedWithImageWithPopOutImage_Adex
+{
+	padding: 5px 5px 4px;
+}
+.dxmtb .dxmMenuItemChecked_Adex,
+.dxmtb .dxmMenuItemCheckedWithImage_Adex,
+.dxmtb .dxmMenuItemCheckedWithPopOutImage_Adex,
+.dxmtb .dxmMenuItemCheckedWithImageWithPopOutImage_Adex
+{
+	background-color: #F4921B;
+}
+.dxmtb .dxmMenuItemChecked_Adex,
+.dxmtb .dxmMenuItemCheckedWithImage_Adex,
+.dxmtb .dxmMenuItemCheckedWithPopOutImage_Adex,
+.dxmtb .dxmMenuItemCheckedWithImageWithPopOutImage_Adex
+{
+	padding: 5px 5px 4px;
+}
+.dxmtb .dxmMenuItemHover_Adex,
+.dxmtb .dxmMenuItemHoverWithImage_Adex,
+.dxmtb .dxmMenuItemHoverWithPopOutImage_Adex,
+.dxmtb .dxmMenuItemHoverWithImageWithPopOutImage_Adex
+{
+	background-color: #F4BD17;
+}
+.dxmtb .dxmMenuItemHover_Adex,
+.dxmtb .dxmMenuItemHoverWithImage_Adex,
+.dxmtb .dxmMenuItemHoverWithPopOutImage_Adex,
+.dxmtb .dxmMenuItemHoverWithImageWithPopOutImage_Adex
+{
+	padding: 5px 5px 4px;
+}
+.dxmtb .dxmMenuItemSpacing_Adex,
+.dxmtb .dxmMenuItemSeparatorSpacing_Adex
+{
+	width: 4px;
+	display: block;
+}
+.dxmtb .dxmMenuItemDropDownButtonHover_Adex,
+.dxmtb .dxmMenuItemDropDownButtonSelected_Adex,
+.dxmtb .dxmMenuItemDropDownButtonChecked_Adex
+{
+	border-left: 1px Solid #D3E4A6;
+	padding-left: 4px;
+}
+.dxmtb .dxmMenuRtlItemDropDownButtonHover_Adex,
+.dxmtb .dxmMenuRtlItemDropDownButtonSelected_Adex,
+.dxmtb .dxmMenuRtlItemDropDownButtonChecked_Adex
+{
+	border-right: 1px Solid #D3E4A6;
+	padding-right: 4px;
+}
+
+/*                     */
+/* -- ASPxMenu Lite -- */
+/*                     */
+.dxm-rtl
+{
+	direction: ltr;
+}
+.dxm-rtl .dxm-content
+{
+	direction: rtl;
+}
+
+.dxm-ltr .dxm-main,
+.dxm-ltr .dxm-horizontal ul.dx 
+{
+	float: left;
+}
+.dxm-rtl .dxm-main,
+.dxm-rtl .dxm-horizontal ul.dx 
+{
+	float: right;
+}
+.dxm-popup 
+{
+	position: relative;
+}
+ul.dx 
+{
+	list-style: none none outside;
+	margin: 0;
+	padding: 0;
+	background-repeat: repeat-y;
+	background-position: left top;
+}
+.dxm-rtl ul.dx 
+{
+	background-position: right top;
+}
+.dxm-image,
+.dxm-pImage 
+{
+	border-width: 0px;
+	vertical-align: top;
+}
+.dxm-popOut,
+.dxm-spacing,
+.dxm-separator,
+.dxm-separator b 
+{
+	font-size: 0px;
+	line-height: 0px;
+	display: block;
+}
+
+.dxm-ltr .dxm-horizontal .dxm-item,
+.dxm-ltr .dxm-horizontal .dxm-spacing,
+.dxm-ltr .dxm-horizontal .dxm-separator,
+.dxm-ltr .dxm-content
+{
+	float: left;
+}
+.dxm-rtl .dxm-horizontal .dxm-item,
+.dxm-rtl .dxm-horizontal .dxm-spacing,
+.dxm-rtl .dxm-horizontal .dxm-separator,
+.dxm-rtl .dxm-content
+{
+	float: right;
+}
+
+.dxm-vertical .dxm-image-r .dxm-popOut
+{
+	float: left;
+}
+.dxm-vertical .dxm-image-l .dxm-popOut
+{
+	float: right;
+}
+
+.dxm-ltr .dxm-horizontal .dxm-popOut
+{
+	float: left;
+}
+.dxm-ltr .dxm-vertical .dxm-image-t .dxm-popOut,
+.dxm-ltr .dxm-vertical .dxm-image-b .dxm-popOut,
+.dxm-ltr .dxm-popup .dxm-popOut 
+{
+	float: right;
+}
+
+.dxm-rtl .dxm-horizontal .dxm-popOut
+{
+	float: right;
+}
+.dxm-rtl .dxm-vertical .dxm-image-t .dxm-popOut,
+.dxm-rtl .dxm-vertical .dxm-image-b .dxm-popOut,
+.dxm-rtl .dxm-popup .dxm-popOut 
+{
+	float: left;
+}
+.dxm-ie7 .dxm-vertical ul.dx,
+.dxm-ie7 .dxm-popup ul.dx
+{
+	height: 1%;
+}
+.dxm-ie7 .dxm-vertical .dxm-item,
+.dxm-ie7 .dxm-popup .dxm-item
+{
+	margin-bottom: -2px;
+}
+.dxm-ie7 .dxm-vertical .dxm-spacing,
+.dxm-ie7 .dxm-popup .dxm-spacing
+{
+	margin-top: -3px;
+}
+.dxm-ie7 .dxm-vertical .dxm-item,
+.dxm-ie7 .dxm-vertical .dxm-spacing,
+.dxm-ie7 .dxm-vertical .dxm-separator,
+.dxm-ie7 .dxm-popup .dxm-item,
+.dxm-ie7 .dxm-popup .dxm-spacing,
+.dxm-ie7 .dxm-popup .dxm-separator
+{
+	zoom: 1;
+}
+.dxm-vertical .dxm-separator b,
+.dxm-popup .dxm-separator b
+{
+	margin: 0px auto;
+}
+.dxm-ie7 .dxm-vertical .dxm-separator b,
+.dxm-ie7 .dxm-popup .dxm-separator b
+{
+	margin: 0px;
+}
+.dxm-ie7 .dxm-vertical .dxm-separator,
+.dxm-ie7 .dxm-popup .dxm-separator
+{
+	text-align: center;
+}
+/* Horizontal align = Center */
+.dxm-haCenter 
+{
+	padding-left: 0px!important;
+	padding-right: 0px!important;
+	overflow: hidden;
+}
+.dxm-haCenter .dxm-haWrapper,
+.dxm-haCenter .dxm-content 
+{
+	position: relative;
+}
+.dxm-ltr .dxm-image-l .dxm-haCenter .dxm-haWrapper,
+.dxm-ltr .dxm-image-t .dxm-haCenter .dxm-haWrapper,
+.dxm-ltr .dxm-image-b .dxm-haCenter .dxm-haWrapper
+{
+	float: left;
+	left: 50%;
+}
+.dxm-rtl .dxm-image-r .dxm-haCenter .dxm-haWrapper,
+.dxm-rtl .dxm-image-t .dxm-haCenter .dxm-haWrapper,
+.dxm-rtl .dxm-image-b .dxm-haCenter .dxm-haWrapper
+{
+	float: right;
+	right: 50%;
+}
+.dxm-ltr .dxm-image-l .dxm-haCenter .dxm-content,
+.dxm-ltr .dxm-image-t .dxm-haCenter .dxm-content,
+.dxm-ltr .dxm-image-b .dxm-haCenter .dxm-content 
+{
+	left: -50%;
+}
+.dxm-rtl .dxm-image-r .dxm-haCenter .dxm-content,
+.dxm-rtl .dxm-image-t .dxm-haCenter .dxm-content,
+.dxm-rtl .dxm-image-b .dxm-haCenter .dxm-content 
+{
+	right: -50%;
+}
+.dxm-ltr .dxm-image-r .dxm-haCenter .dxm-haWrapper 
+{
+	float: right;
+	right: 50%;
+}
+.dxm-rtl .dxm-image-l .dxm-haCenter .dxm-haWrapper 
+{
+	float: left;
+	left: 50%;
+}
+.dxm-ltr .dxm-image-r .dxm-haCenter .dxm-content 
+{
+	right: -50%;
+}
+.dxm-rtl .dxm-image-l .dxm-haCenter .dxm-content 
+{
+	left: -50%;
+}
+
+/* Appearance */
+.dxmLite_Adex .dxm-main,
+.dxmLite_Adex .dxm-popup
+{
+	border: 1px solid White;
+	padding: 0px;
+}
+.dxmLite_Adex .dxm-main 
+{
+	-webkit-box-sizing: border-box;
+	-moz-box-sizing: border-box;
+	box-sizing: border-box;
+}
+
+.dxmLite_Adex .dxm-horizontal
+{
+	background: #D3E4A6 url('mItemBack.gif') repeat-x bottom;
+}
+.dxmLite_Adex .dxm-vertical
+{
+	width: 150px;
+	background-color: #E5EECF;
+}
+
+.dxmLite_Adex .dxm-popup
+{
+	background-color: #E5EECF;
+}
+
+.dxmBrdCor_Adex
+{
+	background-color: #E5EECF;
+}
+
+.dxmLite_Adex ul.dx
+{
+	font: 12px Tahoma;
+}
+
+.dxmLite_Adex .dxm-item
+{
+	cursor: default;
+	background-color: #6DCFF6;
+}
+
+.dxmLite_Adex .dxm-image-t .dxm-item,
+.dxmLite_Adex .dxm-image-b .dxm-item,
+.dxmLite_Adex .dxm-content
+{
+	text-align: center;
+	white-space: nowrap;
+}
+
+.dxmLite_Adex,
+.dxmLite_Adex .dxm-content a.dx
+{
+	color: Black;
+}
+
+.dxmLite_Adex .dxm-disabled,
+.dxmLite_Adex .dxm-disabled .dxm-content a.dx
+{
+	color: #abb590;
+}
+
+.dxmLite_Adex .dxm-content a.dx
+{
+	text-decoration: none;
+}
+
+.dxmLite_Adex .dxm-vertical .dxm-item,
+.dxmLite_Adex .dxm-popup .dxm-item
+{
+	border-width: 1px;
+}
+.dxm-ltr.dxmLite_Adex .dxm-popOut,
+.dxm-rtl.dxmLite_Adex .dxm-image-l .dxm-popOut
+{
+	border-width: 0 0 0 1px;
+}
+.dxm-rtl.dxmLite_Adex .dxm-popOut,
+.dxm-ltr.dxmLite_Adex .dxm-image-r .dxm-popOut
+{
+	border-width: 0 1px 0 0;
+}
+.dxmLite_Adex .dxm-vertical .dxm-item,
+.dxmLite_Adex .dxm-popup .dxm-item,
+.dxmLite_Adex .dxm-popOut
+{
+	border-color: transparent;
+	border-style: solid;
+}
+.dxmLite_Adex .dxm-popup .dxm-image
+{
+	float: left;
+}
+.dxm-rtl.dxmLite_Adex .dxm-popup .dxm-image
+{
+	float: right;
+}
+
+
+/* Checked, Selected, Hovered */
+.dxmLite_Adex .dxm-horizontal .dxm-checked,
+.dxmLite_Adex .dxm-horizontal .dxm-selected
+{
+	background: url('mItemSBack.gif') repeat-x bottom;
+}
+.dxmLite_Adex .dxm-horizontal .dxm-hovered
+{
+	background: url('mItemHBack.gif') repeat-x bottom;
+}
+.dxmLite_Adex .dxm-vertical .dxm-checked,
+.dxmLite_Adex .dxm-vertical .dxm-selected,
+.dxmLite_Adex .dxm-popup .dxm-selected
+{
+	background-color: #DCE6C3;
+}
+.dxmLite_Adex .dxm-vertical .dxm-hovered,
+.dxmLite_Adex .dxm-popup .dxm-hovered
+{
+	background-color: #F8FCF1;
+}
+.dxmLite_Adex .dxm-horizontal .dxm-dropDownMode.dxm-hovered .dxm-popOut
+{
+	border-color: White;
+}
+.dxmLite_Adex .dxm-vertical .dxm-checked,
+.dxmLite_Adex .dxm-vertical .dxm-dropDownMode.dxm-checked .dxm-popOut,
+.dxmLite_Adex .dxm-vertical .dxm-selected,
+.dxmLite_Adex .dxm-vertical .dxm-dropDownMode.dxm-selected .dxm-popOut,
+.dxmLite_Adex .dxm-vertical .dxm-hovered,
+.dxmLite_Adex .dxm-vertical .dxm-dropDownMode.dxm-hovered .dxm-popOut,
+.dxmLite_Adex .dxm-popup .dxm-selected,
+.dxmLite_Adex .dxm-popup .dxm-dropDownMode.dxm-selected .dxm-popOut,
+.dxmLite_Adex .dxm-popup .dxm-hovered,
+.dxmLite_Adex .dxm-popup .dxm-dropDownMode.dxm-hovered .dxm-popOut
+{
+	border-color: #C4D3A0;
+}
+
+/* Content */
+.dxmLite_Adex .dxm-horizontal .dxm-content
+{
+	padding: 7px 12px 12px;
+}
+.dxmLite_Adex .dxm-horizontal .dxm-image-t .dxm-noImage .dxm-content,
+.dxmLite_Adex .dxm-horizontal .dxm-image-b .dxm-noImage .dxm-content
+{
+	padding-top: 26px;
+	padding-bottom: 30px;
+}
+.dxmLite_Adex .dxm-horizontal .dxm-image-t.dxm-noImages .dxm-item .dxm-content,
+.dxmLite_Adex .dxm-horizontal .dxm-image-b.dxm-noImages .dxm-item .dxm-content,
+.dxmLite_Adex .dxm-horizontal .dxm-image-t .dxm-noImage .dxm-content,
+.dxmLite_Adex .dxm-horizontal .dxm-image-b .dxm-noImage .dxm-content
+{
+	padding-top: 27px;
+	padding-bottom: 31px;
+}
+
+.dxmLite_Adex .dxm-vertical .dxm-content,
+.dxmLite_Adex .dxm-popup .dxm-content
+{
+	padding: 4px 11px;
+}
+
+/* Image */
+.dxmLite_Adex .dxm-horizontal .dxm-image-l .dxm-image,
+.dxm-ltr.dxmLite_Adex .dxm-horizontal.dxmtb .dxm-image-l .dxm-hasText .dxm-image
+{
+	margin-right: 5px;
+}
+.dxmLite_Adex .dxm-horizontal .dxm-image-r .dxm-image,
+.dxm-ltr.dxmLite_Adex .dxm-horizontal.dxmtb .dxm-image-r .dxm-hasText .dxm-image,
+.dxm-rtl.dxmLite_Adex .dxm-horizontal.dxmtb .dxm-image-r .dxm-hasText .dxm-image
+{
+	margin-left: 5px;
+}
+.dxmLite_Adex .dxm-image-t .dxm-image
+{
+	margin-bottom: 5px;
+}
+.dxmLite_Adex .dxm-image-b .dxm-image
+{
+	margin-top: 5px;
+}
+.dxmLite_Adex .dxm-vertical .dxm-image-l .dxm-image,
+.dxm-ltr.dxmLite_Adex .dxm-popup .dxm-image
+{
+	margin-right: 8px;
+}
+.dxmLite_Adex .dxm-vertical .dxm-image-r .dxm-image,
+.dxm-rtl.dxmLite_Adex .dxm-popup .dxm-image
+{
+	margin-left: 8px;
+}
+
+/* Image replacement */
+.dxmLite_Adex .dxm-vertical .dxm-image-l .dxm-noImage,
+.dxm-ltr.dxmLite_Adex .dxm-popup .dxm-noImage
+{
+	padding-left: 22px;
+}
+.dxmLite_Adex .dxm-vertical .dxm-image-r .dxm-noImage,
+.dxm-rtl.dxmLite_Adex .dxm-popup .dxm-noImage
+{
+	padding-right: 22px;
+}
+.dxm-ltr.dxmLite_Adex .dxm-vertical .dxm-image-t .dxm-noImage,
+.dxm-ltr.dxmLite_Adex .dxm-vertical .dxm-image-b .dxm-noImage
+{
+	padding-left: 3px;
+}
+.dxm-rtl.dxmLite_Adex .dxm-vertical .dxm-image-t .dxm-noImage,
+.dxm-rtl.dxmLite_Adex .dxm-vertical .dxm-image-b .dxm-noImage
+{
+	padding-right: 3px;
+}
+
+/* PopOut */
+.dxmLite_Adex .dxm-horizontal .dxm-image-l .dxm-popOut,
+.dxmLite_Adex .dxm-horizontal .dxm-image-r .dxm-popOut,
+.dxmLite_Adex .dxm-horizontal .dxm-image-t.dxm-noImages .dxm-popOut,
+.dxmLite_Adex .dxm-horizontal .dxm-image-b.dxm-noImages .dxm-popOut
+{
+	padding-top: 11px;
+	padding-bottom: 15px;
+}
+.dxmLite_Adex .dxm-horizontal .dxm-image-t .dxm-popOut,
+.dxmLite_Adex .dxm-horizontal .dxm-image-b .dxm-popOut
+{
+	padding-top: 29px;
+	padding-bottom: 34px;
+}
+.dxmLite_Adex .dxm-horizontal .dxm-image-l .dxm-subMenu .dxm-popOut,
+.dxm-ltr.dxmLite_Adex .dxm-horizontal .dxm-image-t .dxm-subMenu .dxm-popOut,
+.dxm-ltr.dxmLite_Adex .dxm-horizontal .dxm-image-b .dxm-subMenu .dxm-popOut
+{
+	padding-right: 12px;
+	margin-left: -9px;
+}
+.dxmLite_Adex .dxm-horizontal .dxm-image-r .dxm-subMenu .dxm-popOut,
+.dxm-rtl.dxmLite_Adex .dxm-horizontal .dxm-image-t .dxm-subMenu .dxm-popOut,
+.dxm-rtl.dxmLite_Adex .dxm-horizontal .dxm-image-b .dxm-subMenu .dxm-popOut
+{
+	padding-left: 12px;
+	margin-right: -9px;
+}
+.dxm-ltr.dxmLite_Adex .dxm-horizontal .dxm-image-l .dxm-dropDownMode .dxm-popOut,
+.dxm-ltr.dxmLite_Adex .dxm-horizontal .dxm-image-t .dxm-dropDownMode .dxm-popOut,
+.dxm-ltr.dxmLite_Adex .dxm-horizontal .dxm-image-b .dxm-dropDownMode .dxm-popOut
+{
+	padding-left: 10px;
+	padding-right: 13px;
+}
+.dxm-rtl.dxmLite_Adex .dxm-horizontal .dxm-image-r .dxm-dropDownMode .dxm-popOut,
+.dxm-rtl.dxmLite_Adex .dxm-horizontal .dxm-image-t .dxm-dropDownMode .dxm-popOut,
+.dxm-rtl.dxmLite_Adex .dxm-horizontal .dxm-image-b .dxm-dropDownMode .dxm-popOut
+{
+	padding-left: 10px;
+	padding-right: 13px;
+}
+.dxm-ltr.dxmLite_Adex .dxm-horizontal .dxm-image-r .dxm-dropDownMode .dxm-popOut
+{
+	padding-left: 11px;
+	padding-right: 12px;
+}
+.dxm-rtl.dxmLite_Adex .dxm-horizontal .dxm-image-l .dxm-dropDownMode .dxm-popOut
+{
+	padding-right: 11px;
+	padding-left: 12px;
+}
+
+.dxmLite_Adex .dxm-vertical .dxm-image-l .dxm-popOut,
+.dxmLite_Adex .dxm-vertical .dxm-image-r .dxm-popOut,
+.dxmLite_Adex .dxm-popup .dxm-popOut
+{
+	padding-top: 8px;
+	padding-bottom: 7px;
+}
+.dxmLite_Adex .dxm-vertical .dxm-image-t.dxm-noImages .dxm-popOut,
+.dxmLite_Adex .dxm-vertical .dxm-image-t .dxm-noImage .dxm-popOut,
+.dxmLite_Adex .dxm-vertical .dxm-image-b.dxm-noImages .dxm-popOut,
+.dxmLite_Adex .dxm-vertical .dxm-image-b .dxm-noImage .dxm-popOut
+{
+	padding-top: 8px;
+	padding-bottom: 7px;
+}
+.dxmLite_Adex .dxm-vertical .dxm-image-t .dxm-popOut,
+.dxmLite_Adex .dxm-vertical .dxm-image-b .dxm-popOut
+{
+	padding-top: 26px;
+	padding-bottom: 26px;
+}
+.dxm-ltr.dxmLite_Adex .dxm-vertical .dxm-image-l .dxm-popOut,
+.dxm-ltr.dxmLite_Adex .dxm-vertical .dxm-image-t .dxm-popOut,
+.dxm-ltr.dxmLite_Adex .dxm-vertical .dxm-image-b .dxm-popOut,
+.dxm-ltr.dxmLite_Adex .dxm-popup .dxm-popOut
+{
+	padding-right: 11px;
+	margin-left: 6px;
+}
+.dxm-rtl.dxmLite_Adex .dxm-vertical .dxm-image-r .dxm-popOut,
+.dxm-rtl.dxmLite_Adex .dxm-vertical .dxm-image-t .dxm-popOut,
+.dxm-rtl.dxmLite_Adex .dxm-vertical .dxm-image-b .dxm-popOut,
+.dxm-rtl.dxmLite_Adex .dxm-popup .dxm-popOut
+{
+	padding-left: 11px;
+	margin-right: 6px;
+}
+.dxm-ltr.dxmLite_Adex .dxm-vertical .dxm-image-l .dxm-dropDownMode .dxm-popOut,
+.dxm-ltr.dxmLite_Adex .dxm-vertical .dxm-image-t .dxm-dropDownMode .dxm-popOut,
+.dxm-ltr.dxmLite_Adex .dxm-vertical .dxm-image-b .dxm-dropDownMode .dxm-popOut,
+.dxm-ltr.dxmLite_Adex .dxm-popup .dxm-dropDownMode .dxm-popOut
+{
+	padding-right: 4px;
+	padding-left: 5px;
+	margin-left: 8px;
+}
+.dxm-rtl.dxmLite_Adex .dxm-vertical .dxm-image-r .dxm-dropDownMode .dxm-popOut,
+.dxm-rtl.dxmLite_Adex .dxm-vertical .dxm-image-t .dxm-dropDownMode .dxm-popOut,
+.dxm-rtl.dxmLite_Adex .dxm-vertical .dxm-image-b .dxm-dropDownMode .dxm-popOut,
+.dxm-rtl.dxmLite_Adex .dxm-popup .dxm-dropDownMode .dxm-popOut
+{
+	padding-left: 4px;
+	padding-right: 5px;
+	margin-right: 8px;
+}
+.dxm-ltr.dxmLite_Adex .dxm-vertical .dxm-image-r .dxm-popOut
+{
+	padding-left: 11px;
+	margin-right: 6px;
+}
+.dxm-rtl.dxmLite_Adex .dxm-vertical .dxm-image-l .dxm-popOut
+{
+	padding-right: 11px;
+	margin-left: 6px;
+}
+.dxm-ltr.dxmLite_Adex .dxm-vertical .dxm-image-r .dxm-dropDownMode .dxm-popOut
+{
+	padding-right: 4px;
+	padding-left: 5px;
+	margin-right: 8px;
+}
+.dxm-rtl.dxmLite_Adex .dxm-vertical .dxm-image-l .dxm-dropDownMode .dxm-popOut
+{
+	padding-left: 4px;
+	padding-right: 5px;
+	margin-left: 8px;
+}
+
+/* PopOut replacement */
+.dxm-ltr.dxmLite_Adex .dxm-vertical .dxm-noSubMenu,
+.dxm-ltr.dxmLite_Adex .dxm-popup .dxm-noSubMenu,
+.dxm-rtl.dxmLite_Adex .dxm-vertical .dxm-image-l .dxm-noSubMenu
+{
+	padding-right: 23px;
+}
+.dxm-rtl.dxmLite_Adex .dxm-vertical .dxm-noSubMenu,
+.dxm-rtl.dxmLite_Adex .dxm-popup .dxm-noSubMenu,
+.dxm-ltr.dxmLite_Adex .dxm-vertical .dxm-image-r .dxm-noSubMenu
+{
+	padding-left: 23px;
+}
+
+/* Spacings, Separator */
+.dxmLite_Adex .dxm-horizontal .dxm-spacing
+{
+	width: 0px;
+	height: 1px;
+}
+.dxmLite_Adex .dxm-vertical .dxm-spacing
+{
+	height: 0px;
+}
+.dxmLite_Adex .dxm-popup .dxm-spacing
+{
+	height: 1px;
+}
+
+.dxmLite_Adex .dxm-horizontal .dxm-separator b
+{
+	width: 1px;
+}
+.dxmLite_Adex .dxm-vertical .dxm-separator b,
+.dxmLite_Adex .dxm-popup .dxm-separator b
+{
+	height: 1px;
+}
+.dxmLite_Adex .dxm-horizontal .dxm-separator b,
+.dxmLite_Adex .dxm-popup .dxm-separator b
+{
+	background-color: White;
+}
+.dxmLite_Adex .dxm-horizontal .dxm-spacing,
+.dxmLite_Adex .dxm-horizontal .dxm-separator b,
+.dxmLite_Adex .dxm-horizontal .dxm-image-t.dxm-noImages .dxm-spacing,
+.dxmLite_Adex .dxm-horizontal .dxm-image-b.dxm-noImages .dxm-spacing,
+.dxmLite_Adex .dxm-horizontal .dxm-image-t.dxm-noImages .dxm-separator b,
+.dxmLite_Adex .dxm-horizontal .dxm-image-b.dxm-noImages .dxm-separator b
+{
+	height: 33px;
+}
+.dxmLite_Adex .dxm-horizontal .dxm-image-t .dxm-spacing,
+.dxmLite_Adex .dxm-horizontal .dxm-image-b .dxm-spacing,
+.dxmLite_Adex .dxm-horizontal .dxm-image-t .dxm-separator b,
+.dxmLite_Adex .dxm-horizontal .dxm-image-b .dxm-separator b
+{
+	height: 70px;
+}
+.dxmLite_Adex .dxm-popup .dxm-separator
+{
+	margin-top: 1px;
+	margin-bottom: 1px;
+}
+.dxm-ltr.dxmLite_Adex .dxm-popup .dxm-separator
+{
+	padding-left: 34px;
+}
+.dxm-rtl.dxmLite_Adex .dxm-popup .dxm-separator
+{
+	padding-right: 34px;
+}
+.dxm-ltr.dxmLite_Adex .dxm-popup .dxm-noImages .dxm-separator
+{
+	padding-left: 0;
+}
+.dxm-rtl.dxmLite_Adex .dxm-popup .dxm-noImages .dxm-separator
+{
+	padding-right: 0;
+}
+.dxm-ie7.dxmLite_Adex .dxm-vertical .dxm-separator
+{
+	margin-top: -3px;
+}
+.dxm-ie7.dxmLite_Adex .dxm-popup .dxm-separator
+{
+	margin-top: 0px;
+}
+/* Scroll elements */
+.dxmLite_Adex .dxm-scrollUpBtn, 
+.dxmLite_Adex .dxm-scrollDownBtn
+{
+	border-style: none;
+	background-color: #d3e4a6;
+	cursor: pointer;
+	font-size: 0px;
+	padding: 3px;
+	text-align: center;
+}
+.dxmLite_Adex .dxm-scrollUpBtn
+{
+	margin-bottom: 1px;
+	border-bottom: 1px solid White;
+}
+.dxmLite_Adex .dxm-scrollDownBtn
+{
+	margin-top: 1px;
+	border-top: 1px solid White;
+}
+.dxmLite_Adex .dxm-scrollBtnHovered
+{
+	background-color: #f4bd17;
+}
+.dxmLite_Adex .dxm-scrollBtnPressed
+{
+	background-color: #f4921b;
+}
+.dxmLite_Adex .dxm-scrollBtnDisabled
+{
+	cursor: default;
+}
+.dxmLite_Adex .dxm-scrollArea
+{
+	overflow: hidden;
+	position: relative;
+}
+/*                             */
+/* -- ASPxMenu Lite Toolbar mode -- */
+/*                             */
+.dxmLite_Adex .dxm-main.dxmtb 
+{
+	padding: 1px 4px;
+	background: #D3E4A6 none;
+}
+
+/* has image */
+.dxmLite_Adex .dxm-horizontal.dxmtb .dxm-image-l .dxm-content,
+.dxmLite_Adex .dxm-horizontal.dxmtb .dxm-image-r .dxm-content,
+.dxmLite_Adex .dxm-horizontal.dxmtb .dxm-image-l .dxm-subMenu .dxm-content,
+.dxmLite_Adex .dxm-horizontal.dxmtb .dxm-image-r .dxm-subMenu .dxm-content 
+{
+	padding: 5px 5px 4px;
+}
+/* image */
+.dxm-ltr.dxmLite_Adex .dxm-horizontal.dxmtb .dxm-image-l .dxm-image,
+.dxm-rtl.dxmLite_Adex .dxm-horizontal.dxmtb .dxm-image-r .dxm-image 
+{
+	margin-top: 0px;
+}
+
+/* noimage */
+.dxmLite_Adex .dxm-horizontal.dxmtb .dxm-image-l.dxm-noImages .dxm-item .dxm-content,
+.dxmLite_Adex .dxm-horizontal.dxmtb .dxm-image-r.dxm-noImages .dxm-item .dxm-content,
+.dxmLite_Adex .dxm-horizontal.dxmtb .dxm-image-l .dxm-noImage .dxm-content,
+.dxmLite_Adex .dxm-horizontal.dxmtb .dxm-image-r .dxm-noImage .dxm-content
+{
+	padding: 5px;
+}
+
+
+/* ddmode has image */
+.dxmLite_Adex .dxm-horizontal.dxmtb .dxm-image-l .dxm-dropDownMode .dxm-content,
+.dxmLite_Adex .dxm-horizontal.dxmtb .dxm-image-r .dxm-dropDownMode .dxm-content 
+{
+	padding: 5px 5px 4px;
+}
+/* ddmode noimage */
+.dxmLite_Adex .dxm-horizontal.dxmtb .dxm-image-l .dxm-subMenu.dxm-noImage .dxm-content,
+.dxmLite_Adex .dxm-horizontal.dxmtb .dxm-image-r .dxm-subMenu.dxm-noImage .dxm-content,
+.dxmLite_Adex .dxm-horizontal.dxmtb .dxm-image-l .dxm-dropDownMode.dxm-noImage .dxm-content,
+.dxmLite_Adex .dxm-horizontal.dxmtb .dxm-image-r .dxm-dropDownMode.dxm-noImage .dxm-content 
+{
+	padding: 5px;
+}
+
+.dxmLite_Adex .dxmtb.dxm-popup .dxm-content
+{
+	padding-top: 5px;
+}
+.dxm-ltr.dxmLite_Adex .dxm-horizontal.dxmtb .dxm-image-l .dxm-image 
+{
+	margin-right: 0;
+}
+.dxm-rtl.dxmLite_Adex .dxm-horizontal.dxmtb .dxm-image-r .dxm-image 
+{
+	margin-left: 0;
+}
+.dxm-ltr.dxmLite_Adex .dxmtb.dxm-popup .dxm-image 
+{
+	margin-right: 8px;
+}
+.dxm-rtl.dxmLite_Adex .dxmtb.dxm-popup .dxm-image 
+{
+	margin-left: 8px;
+}
+.dxm-ltr.dxmLite_Adex .dxmtb.dxm-popup .dxm-noImage
+{
+	padding-left: 24px;
+}
+.dxm-rtl.dxmLite_Adex .dxmtb.dxm-popup .dxm-noImage
+{
+	padding-right: 24px;
+}
+.dxmLite_Adex .dxmtb.dxm-popup .dxm-image 
+{
+	margin-top: -1px;
+}
+
+.dxm-ltr.dxmLite_Adex .dxm-horizontal.dxmtb .dxm-image-l .dxm-subMenu .dxm-popOut,
+.dxm-ltr.dxmLite_Adex .dxm-horizontal.dxmtb .dxm-image-l .dxm-dropDownMode .dxm-popOut 
+{
+	padding: 9px 5px 9px 3px;
+	margin-left: 0;
+}
+.dxm-rtl.dxmLite_Adex .dxm-horizontal.dxmtb .dxm-image-r .dxm-subMenu .dxm-popOut,
+.dxm-rtl.dxmLite_Adex .dxm-horizontal.dxmtb .dxm-image-r .dxm-dropDownMode .dxm-popOut 
+{
+	padding: 9px 3px 9px 5px;
+	margin-right: 0;
+}
+.dxmLite_Adex .dxm-horizontal.dxmtb .dxm-dropDownMode.dxm-hovered .dxm-popOut,
+.dxmLite_Adex .dxm-horizontal.dxmtb .dxm-dropDownMode.dxm-selected .dxm-popOut,
+.dxmLite_Adex .dxm-horizontal.dxmtb .dxm-dropDownMode.dxm-checked .dxm-popOut
+{
+	border-color: #D3E4A6;
+}
+
+.dxmLite_Adex .dxm-horizontal.dxmtb .dxm-spacing 
+{
+	width: 4px;
+}
+.dxmLite_Adex .dxm-horizontal.dxmtb .dxm-separator 
+{
+	margin: 0px 4px;
+}
+.dxmLite_Adex .dxm-horizontal.dxmtb .dxm-spacing,
+.dxmLite_Adex .dxm-horizontal.dxmtb .dxm-separator b 
+{
+	height: 25px;
+}
+.dxmLite_Adex .dxm-horizontal.dxmtb .dxm-checked,
+.dxmLite_Adex .dxm-horizontal.dxmtb .dxm-hovered,
+.dxmLite_Adex .dxm-horizontal.dxmtb .dxm-selected
+{
+	background-image: none;
+}
+.dxmLite_Adex .dxm-horizontal.dxmtb .dxm-checked,
+.dxmLite_Adex .dxm-horizontal.dxmtb .dxm-selected
+{
+	background-color: #F4921B;
+}
+.dxmLite_Adex .dxm-horizontal.dxmtb .dxm-hovered 
+{
+	background-color: #F4BD17;
+}
+
+/* -- ASPxNavBar -- */
+.dxnbControl_Adex 
+{
+	background-color: White;
+	font: 12px Tahoma;
+	color: Black;
+}
+.dxnbControl_Adex td.dxnbCtrl
+{
+	padding: 1px;
+}
+.dxnbControl_Adex a 
+{
+	color: Black;
+	text-decoration: none;
+}
+.dxnbLoadingPanel_Adex 
+{
+	font: 12px Tahoma;
+	color: Black;
+}
+.dxnbLoadingPanel_Adex td.dx 
+{
+	white-space: nowrap;
+	text-align: center;
+	padding: 12px;
+}
+.dxnbGroupHeader_Adex 
+{
+	background-color: #8ed8f8;
+	font-weight: normal;
+	padding: 10px 7px 11px 16px;
+	border-width: 0px;
+}
+.dxnbGroupHeader_Adex td.dxnb 
+{
+	white-space: nowrap;
+}
+.dxnbGroupHeader_Adex a,
+.dxnbGroupHeaderCollapsed_Adex a
+{
+    text-decoration: underline;	
+}
+.dxnbGroupHeaderCollapsed_Adex 
+{
+	background-color: #8ed8f8;
+	font-weight: normal;
+	color: Black;
+	padding: 10px 7px 11px 16px;
+	border-width: 0px;
+}
+.dxnbGroupHeaderCollapsed_Adex td.dxnb 
+{
+	white-space: nowrap;
+}
+.dxnbGroupHeaderHover_Adex 
+{
+}
+.dxnbGroupHeaderCollapsedHover_Adex 
+{
+}
+.dxnbGroupContent_Adex 
+{
+	background-color: #E5EECF;
+	border-right-width: 0px;
+	border-bottom-width: 0px;
+	border-left-width: 0px;
+	padding: 0 0 0 6px;
+	border-top: 1px solid White!important;
+}
+.dxnbItem_Adex,
+.dxnbLargeItem_Adex, dxnbBulletItem_Adex
+{
+	color: Black;
+	text-align: left;
+	background-color: #C7EAFB;
+}
+.dxnbItem_Adex 
+{
+	padding: 5px 10px;
+}
+.dxnbLargeItem_Adex 
+{
+	padding: 6px 12px;
+}
+.dxnbBulletItem_Adex
+{
+	margin-bottom: 9px;
+}
+.dxnbItemSelected_Adex,
+.dxnbLargeItemSelected_Adex,
+.dxnbBulletItemSelected_Adex 
+{
+	background-color: #DCE6C3;
+	border: 1px solid #C4D3A0;
+}
+.dxnbItemSelected_Adex 
+{
+	padding: 4px 9px;
+}
+.dxnbLargeItemSelected_Adex 
+{
+	padding: 5px 11px;
+}
+.dxnbItemHover_Adex,
+.dxnbLargeItemHover_Adex,
+.dxnbBulletItemHover_Adex 
+{
+	background-color: #F8FCF1;
+	border: 1px Solid #C4D3A0;
+}
+.dxnbItemHover_Adex 
+{
+	padding: 4px 9px;
+}
+.dxnbLargeItemHover_Adex 
+{
+	padding: 5px 11px;
+}
+.dxnbGroupHeader_Adex,
+.dxnbGroupHeaderCollapsed_Adex
+{
+	text-align: left;
+}
+.dxnbItem_Adex,
+.dxnbItemHover_Adex,
+.dxnbItemSelected_Adex,
+.dxnbBulletItem_Adex,
+.dxnbBulletItemHover_Adex,
+.dxnbBulletItemSelected_Adex
+{
+	text-align: left;
+}
+.dxnbLargeItem_Adex,
+.dxnbLargeItemHover_Adex,
+.dxnbLargeItemSelected_Adex
+{
+	text-align: center;
+}
+/* Spacings */
+.dxnbGroupSpacing_Adex,
+.dxnbItemSpacing_Adex
+{
+	width: 100%;
+	height: 1px;
+}
+.dxnbImgCellLeft_Adex 
+{
+	padding-right: 10px;
+}
+.dxnbImgCellRight_Adex
+{
+	padding-left: 10px;
+}
+.dxnbLargeItemImgTop_Adex
+{
+	margin-bottom: 10px;
+}
+.dxnbLargeItemImgBottom_Adex
+{
+	margin-top: 10px;
+}
+/* Disabled */
+.dxnbDisabled_Adex,
+td.dxnbDisabled_Adex a
+{
+	color: #abb590;
+	cursor: default;
+}
+.dxnbDisabled_Adex td.dxnb
+{
+	color: #a5af8b;
+}
+
+/* -- ASPxNavBar Lite -- */
+.dxnbLite_Adex 
+{
+	color: Black;
+	background-color: White;
+	font: 12px Tahoma;
+	list-style: none none outside;
+	margin: 0;
+	padding: 1px;
+	float: left;
+	width: 200px;
+}
+.dxnbLite_Adex a
+{
+	color: Black;
+	text-decoration: none;	
+}
+.dxnbLite_Adex .dxnb-gr 
+{
+	margin-bottom: 1px;
+}
+.dxnbLite_Adex .dxnb-header,
+.dxnbLite_Adex .dxnb-headerCollapsed 
+{
+	background-color: #D3E4A6;
+	overflow: hidden;
+	margin: 0;
+	padding: 10px 7px 11px 16px;
+	cursor: pointer;
+	white-space: nowrap;
+	clear: both;
+}
+.dxnbLite_Adex .dxnb-header a,
+.dxnbLite_Adex .dxnb-headerCollapsed a
+{
+    text-decoration: underline;	
+}
+.dxnbLite_Adex .dxnb-content 
+{
+	background-color: #E5EECF;
+	border-top: 1px solid White;
+	list-style: none none outside;
+	margin: 0;
+	padding: 0 0 0 6px;
+	overflow: hidden;
+}
+.dxnb-noHeads .dxnb-content
+{
+	border-top-width: 1px;
+}
+.dxnbLite_Adex .dxnb-item,
+.dxnbLite_Adex .dxnb-large,
+.dxnbLite_Adex .dxnb-bullet
+{
+	color: Black;
+	clear: both;
+	overflow: hidden;
+	cursor: default;
+}
+.dxnbLite_Adex .dxnb-item,
+.dxnbLite_Adex .dxnb-large,
+.dxnbLite_Adex .dxnb-tmpl
+{
+	margin-bottom: 1px;
+}
+.dxnbLite_Adex .dxnb-item
+{
+	padding: 5px 10px;
+}
+.dxnbLite_Adex .dxnb-large
+{
+	padding: 6px 12px;
+}
+.dxnbLite_Adex .dxnb-bullet,
+.dxnbLite_Adex .dxnb-bulletHover,
+.dxnbLite_Adex .dxnb-bulletSelected 
+{
+	padding: 0 5px;
+	overflow: visible;
+	margin-bottom: 9px;
+}
+.dxnbLite_Adex .dxnb-itemSelected,
+.dxnbLite_Adex .dxnb-itemHover
+{
+	padding: 4px 9px;
+}
+.dxnbLite_Adex .dxnb-largeSelected,
+.dxnbLite_Adex .dxnb-largeHover
+{
+	padding: 5px 11px;
+}
+.dxnbLite_Adex .dxnb-itemSelected,
+.dxnbLite_Adex .dxnb-largeSelected
+{
+	background-color: #DCE6C3;
+	border: 1px solid #C4D3A0;
+}
+.dxnbLite_Adex .dxnb-itemHover,
+.dxnbLite_Adex .dxnb-largeHover
+{
+	background-color: #F8FCF1;
+	border: 1px Solid #C4D3A0;
+}
+.dxnbLite_Adex .dxnb-header,
+.dxnbLite_Adex .dxnb-headerCollapsed, 
+.dxnbLite_Adex .dxnb-item,
+.dxnbLite_Adex .dxnb-itemHover,
+.dxnbLite_Adex .dxnb-itemSelected,
+.dxnbLite_Adex .dxnb-bullet,
+.dxnbLite_Adex .dxnb-bulletHover,
+.dxnbLite_Adex .dxnb-bulletSelected
+{
+	text-align: left;
+}
+.dxnbLite_Adex .dxnb-large,
+.dxnbLite_Adex .dxnb-largeHover,
+.dxnbLite_Adex .dxnb-largeSelected
+{
+	text-align: center;
+}
+.dxnbLite_Adex .dxnb-headerHover
+{
+}
+.dxnbLite_Adex .dxnb-headerCollapsedHover
+{
+}
+.dxnbLite_Adex .dxnb-last
+{
+	margin-bottom: 0;
+}
+.dxnbLite_Adex .dxnb-btn,
+.dxnbLite_Adex .dxnb-btnLeft,
+.dxnbLite_Adex .dxnb-img
+{
+	border-width: 0;
+}
+
+.dxnbLite_Adex .dxnb-btn
+{
+	float: right;
+	margin-left: 10px;
+}
+.dxnbLite_Adex .dxnb-btnLeft 
+{
+	float: left;
+	margin-right: 10px;
+}
+.dxnbLite_Adex .dxnb-img
+{
+	margin: 0 10px 0 0;
+	float: left;
+}
+.dxnbLite_Adex .dxnb-right .dxnb-item .dxnb-img,
+.dxnbLite_Adex .dxnb-rtlHeader .dxnb-img
+{
+	float: right;
+	margin: 0 0 0 10px;
+}
+.dxnbLite_Adex .dxnb-top .dxnb-large .dxnb-img
+{
+	margin-bottom: 10px;
+}
+.dxnbLite_Adex .dxnb-bottom .dxnb-large .dxnb-img
+{
+	margin-top: 10px;
+}
+.dxnbLite_Adex .dxnb-large .dxnb-img
+{
+	display: block;
+	float: none;
+	margin-left: auto;
+	margin-right: auto;
+}
+.dxnbLiteDisabled_Adex,
+.dxnbLite_Adex .dxnbLiteDisabled_Adex,
+.dxnbLiteDisabled_Adex a,
+.dxnbLiteDisabled_Adex .dxnb-item,
+.dxnbLiteDisabled_Adex .dxnb-large,
+.dxnbLiteDisabled_Adex .dxnb-bullet,
+.dxnbLiteDisabled_Adex .dxnb-header,
+.dxnbLiteDisabled_Adex .dxnb-headerCollapsed 
+{
+	color: #abb590;
+	cursor: default;
+}
+.dxnbLiteDisabled_Adex .dxnb-header,
+.dxnbLiteDisabled_Adex .dxnb-headerCollapsed
+{
+	color: #a5af8b;
+}
+
+/* -- ASPxNewsControl -- */
+.dxncControl_Adex 
+{
+	font: 11px Tahoma;
+	color: Black;
+	background-color: White;
+}
+.dxncControl_Adex a
+{
+	text-decoration: none;
+	color: #7A9F0E;
+}
+.dxncControl_Adex a:hover
+{
+	text-decoration: underline;
+}
+.dxncControl_Adex td.dxncCtrl
+{
+	padding: 18px;
+}
+.dxncLoadingPanel_Adex 
+{
+	font: 12px Tahoma;
+	color: #303030;
+	border: 1px solid #9BC424;
+	background-color: White;
+}
+.dxncLoadingPanel_Adex td.dx 
+{
+	white-space: nowrap;
+	text-align: center;
+	padding: 12px;
+}
+.dxncContent_Adex 
+{
+}
+.dxncPagerPanel_Adex 
+{
+	padding-left: 0px;
+	border-top: 5px Solid #E5EECF;
+}
+.dxncItem_Adex 
+{
+	padding-left: 0px;
+	border-bottom-width: 0px;
+	padding-top: 12px;
+	padding-bottom: 12px;
+}
+.dxncEmptyItem_Adex 
+{
+	padding-left: 0px;
+	border-bottom-width: 0px;
+	padding-top: 12px;
+	padding-bottom: 12px;
+}
+/* - Headline - */
+.dxncItemContent_Adex 
+{
+	line-height: 120%;
+	padding-left: 12px;
+}
+.dxncItemDate_Adex,
+.dxncItemDateLeftPanel_Adex,
+.dxncItemDateRightPanel_Adex 
+{
+	color: #80A70E;
+	white-space: nowrap;
+	font: 12px Verdana;
+}
+.dxncItemDateLeftPanel_Adex,
+.dxncItemDateRightPanel_Adex 
+{
+	line-height: 121%;
+}
+.dxncItemHeader_Adex 
+{
+	line-height: 121%;
+	font-size: 1.5em;
+	font-weight: normal;
+	color: #80A70E;
+	padding-bottom: 2px;
+	padding-left: 7px;
+	border-left: 5px Solid #F4921B;
+}
+.dxncItemLeftPanel_Adex 
+{
+	text-align: right;
+	font-size: 11px;
+	padding-top: 4px;
+}
+.dxncItemRightPanel_Adex 
+{
+	font-size: 11px;
+	padding-top: 4px;
+}
+.dxncEmptyData_Adex
+{
+	color: #9CC525;
+}
+/* Disabled */
+.dxncDisabled_Adex,
+.dxncDisabled_Adex span.dxhl,
+.dxncDisabled_Adex a,
+.dxncDisabled_Adex a:hover
+{
+	color: #b5c58f;
+	cursor: default;
+}
+
+/* -- ASPxPager -- */
+.dxpControl_Adex 
+{
+	color: #7A9F0E;
+	font: 12px Tahoma;
+}
+.dxpControl_Adex a
+{
+    color: #7A9F0E;
+	text-decoration: none;
+}
+.dxpControl_Adex a:hover
+{
+	text-decoration: underline;
+}
+.dxpControl_Adex td.dxpCtrl
+{
+	padding: 5px 2px;
+}
+.dxpButton_Adex 
+{
+	text-decoration: underline;
+	cursor: pointer;
+}
+.dxpDisabledButton_Adex 
+{
+	color: #A1AE7E!important;
+	text-decoration: none;
+}
+.dxpPageNumber_Adex
+{
+	padding: 0px 5px;
+	text-decoration: none;
+	cursor: pointer;
+	color: #494342;
+}
+.dxpCurrentPageNumber_Adex
+{
+	font-weight: bold;
+	text-decoration: none;
+	padding: 2px 3px 3px;
+	white-space: nowrap;
+	background-color: #44C8F5;
+	color: #494342;
+}
+.dxpPageSizeItem_Adex
+{
+    padding: 0 4px;
+	text-align: center;
+	vertical-align: middle;
+}
+.dxpPageSizeItem_Adex > table
+{
+    margin: -2px 0px;
+}
+.dxpPageSizeItem_Adex .dx
+{
+	white-space: nowrap;
+	color: #494342;
+}
+.dxpComboBox_Adex
+{
+    background-color: White;
+    border: 1px solid #494342;
+    padding: 1px;
+}
+.dxpComboBox_Adex input
+{
+    padding: 0px;
+    margin: 0px 2px;
+    border-width: 0px;
+    background-color: transparent;
+    width: 25px;
+}
+.dxpHoverComboBox_Adex
+{
+}
+.dxpPressedComboBox_Adex
+{
+}
+.dxpDropDownButton_Adex
+{
+    cursor: pointer;
+    padding: 6px 2px;
+    background: #8AB216 url('pDropDownButtonBack.jpg') repeat-x top;
+}
+.dxpHoverDropDownButton_Adex
+{
+    background: #F4BD17 none;
+}
+.dxpPressedDropDownButton_Adex
+{
+    background: #F4921B none;
+}
+.dxpSummary_Adex
+{
+	padding: 0px 4px;
+	color: #494342;
+}
+.dxpSeparator_Adex 
+{
+	background-color: #7A9F0E;
+}
+/* Disabled */
+.dxpDisabled_Adex
+{
+	color: #9eb273!important;
+	border-color: #abb590;
+	cursor: default;
+}
+.dxpDisabledComboBox_Adex
+{
+    border-color: #abb590;
+}
+.dxpDisabledComboBox_Adex input
+{
+    color: #9eb273;
+}
+.dxpDisabledDropDownButton_Adex
+{
+    cursor: default;
+    color: #B5C58F;
+	background: #e5eecf url('pDropDownButtonDisabledBack.jpg');
+}
+
+/* -- ASPxPager Lite -- */
+.dxpLite_Adex
+{
+	font: 12px Tahoma;
+	color: #7A9F0E;
+	padding: 5px 2px;
+	float: left;
+}
+
+.dxpLite_Adex .dxp-summary,
+.dxpLite_Adex .dxp-sep,
+.dxpLite_Adex .dxp-button,
+.dxpLite_Adex .dxp-pageSizeItem,
+.dxpLite_Adex .dxp-num,
+.dxpLite_Adex .dxp-current,
+.dxpLite_Adex .dxp-ellip
+{
+	display: block;
+	float: left;
+	margin-left: 4px;
+	font-weight: normal;
+	color: #494342;
+}
+.dxpLite_Adex .dxp-lead
+{
+	margin-left: 0!important;
+}
+
+.dxpLite_Adex a
+{
+    color: #7A9F0E;
+	text-decoration: none;
+}
+.dxpLite_Adex a:hover
+{
+	text-decoration: underline;
+}
+
+.dxpLite_Adex .dxp-button
+{
+	color: #7A9F0E;
+	white-space: nowrap;
+	text-align: center;
+	cursor: pointer;
+	text-decoration: underline;
+	padding-top: 2px;
+}
+.dxpLite_Adex .dxp-button img
+{
+	border: 0;
+	vertical-align: middle;
+	text-decoration: none;
+}
+.dxpLite_Adex .dxp-wideButton
+{
+	padding: 2px 5px 0;
+}
+.dxpLite_Adex .dxp-disabledButton
+{
+	color: #9eb273;
+	cursor: default;
+	text-decoration: none;
+}
+
+.dxpLite_Adex .dxp-pageSizeItem
+{
+    padding: 0 4px;
+    white-space: nowrap;
+}
+.dxpLite_Adex .dxp-pageSizeItem .dx
+{
+	display: block;
+	float: left;
+	margin-top: 2px;
+	white-space: nowrap;
+	color: #494342;
+}
+.dxpLite_Adex .dxp-comboBox
+{
+    background-color: White;
+    display: block;
+    float: left;
+    border: 1px solid #aaa;
+    margin: -2px 0px;
+    padding: 1px;
+}
+.dxpLite_Adex .dxp-comboBox input
+{
+    display: block;
+    float: left;
+    background-color: transparent;
+    border-width: 0px;
+    padding: 0px;
+    margin: 2px 2px 0px;
+    width: 25px;
+}
+.dxpLite_Adex .dxp-hoverComboBox
+{
+}
+.dxpLite_Adex .dxp-pressedComboBox
+{
+}
+.dxpLite_Adex .dxp-dropDownButton
+{
+    font-size: 0px;
+    display: block;
+    float: left;
+    cursor: pointer;
+    padding: 6px 2px;
+    background: #8AB216 url('pDropDownButtonBack.jpg') repeat-x top;
+}
+.dxpLite_Adex .dxp-dropDownButton img
+{
+    border: none;
+	text-decoration: none;
+	vertical-align: middle;
+}
+.dxpLite_Adex .dxp-hoverDropDownButton
+{
+    background: #F4BD17 none;
+}
+.dxpLite_Adex .dxp-pressedDropDownButton
+{
+    background: #F4921B none;
+}
+
+.dxpLite_Adex .dxp-num
+{
+	color: #494342;
+	padding: 2px 5px 1px;
+	cursor: pointer;
+}
+
+.dxpLite_Adex .dxp-current
+{
+	color: #494342;
+	background-color: #6dcff6;
+	font-weight: bold;
+	padding: 2px 3px 3px;
+	cursor: text;
+}
+
+.dxpLite_Adex .dxp-summary,
+.dxpLite_Adex .dxp-ellip
+{
+	white-space: nowrap;
+	padding: 2px 4px 1px;
+}
+
+.dxpLite_Adex .dxp-sep
+{
+	background-color: #7A9F0E;
+	width: 1px;
+	height: 11px;
+	margin-top: 5px;
+}
+
+.dxpLiteDisabled_Adex,
+.dxpLiteDisabled_Adex a,
+.dxpLiteDisabled_Adex .dxp-summary,
+.dxpLiteDisabled_Adex .dxp-sep,
+.dxpLiteDisabled_Adex .dxp-button,
+.dxpLiteDisabled_Adex .dxp-pageSizeItem,
+.dxpLiteDisabled_Adex .dxp-num,
+.dxpLiteDisabled_Adex .dxp-current,
+.dxpLiteDisabled_Adex .dxp-ellip
+{
+	color: #9eb273;
+	border-color: #abb590;
+	cursor: default;
+}
+.dxpLite_Adex .dxp-disabledComboBox
+{
+    border-color: #abb590;
+}
+.dxpLite_Adex .dxp-disabledComboBox input
+{
+    color: #9eb273;
+}
+.dxpLite_Adex .dxp-disabledDropDownButton
+{
+    cursor: default;
+    color: #B5C58F;
+	background: #e5eecf url('pDropDownButtonDisabledBack.jpg');
+}
+
+/* -- ASPxPopupControl -- */
+.dxpcControl_Adex 
+{
+	cursor: default;
+	border: 0px Solid #8B8B8B;
+	font: 12px Tahoma;
+	background-color: White;
+	color: Black;
+	width: 200px;
+}
+.dxpcControl_Adex a
+{
+	text-decoration: none;
+	color: black;
+}
+.dxpcControl_Adex a:hover
+{
+	text-decoration: underline;
+}
+.dxpcCloseButton_Adex 
+{
+	cursor: pointer;
+	padding: 0px 7px 0px 4px;
+}
+.dxpcCloseButtonHover_Adex 
+{
+}
+.dxpcContent_Adex 
+{
+	background-color: #E5EECF;
+	border-width: 0px;
+	vertical-align: top;
+}
+.dxpcContentPaddings_Adex 
+{
+	padding: 12px 15px 22px;
+}
+.dxpcFooter_Adex 
+{
+	background-color: #9CC525;
+	color: White;
+	text-align: center;
+	border-right-width: 0px;
+	border-bottom-width: 0px;
+	border-left-width: 0px;
+	border-top: 1px Solid White;
+}
+.dxpcFooter_Adex td.dxpc 
+{
+	color: White;
+	white-space: nowrap;
+	padding: 6px 0px 9px 14px;
+}
+.dxpcHeader_Adex 
+{
+	background-color: #D3E4A6;
+	font-weight: normal;
+	border-left-width: 0px;
+	border-right-width: 0px;
+	border-top: 5px Solid #9CC525;
+	border-bottom: 1px Solid White;
+}
+.dxpcHeader_Adex td.dxpc 
+{
+	white-space: nowrap;
+	font-weight: normal;
+	padding: 4px 0px 6px 3px;
+}
+.dxpcLoadingPanel_Adex,
+.dxdpLoadingPanel_Adex
+{
+	font: 12px Tahoma;
+	color: #303030;
+	border: 1px solid #9BC424;
+	background-color: White;
+}
+.dxpcLoadingPanel_Adex td.dx,
+.dxdpLoadingPanel_Adex td.dx
+{
+	white-space: nowrap;
+	text-align: center;
+	padding: 12px;
+}
+.dxpcLoadingDiv_Adex
+{
+	background-color: Gray;
+	opacity: 0.01;
+	filter: progid:DXImageTransform.Microsoft.Alpha(Style=0, Opacity=1);
+}
+/* Disabled */
+.dxpcDisabled_Adex
+{
+	color: #808080;
+	cursor: default;
+}
+
+/* -- ASPxPopupControl Lite -- */ 
+.dxpcLite_Adex,
+.dxdpLite_Adex 
+{
+	width: 200px;
+	left: 0;
+	top: 0;
+	display: none;
+	position: absolute;
+	visibility: hidden;
+	border-spacing: 0;
+}
+
+.dxpcLite_Adex .dxpc-mainDiv,
+.dxdpLite_Adex .dxpc-mainDiv
+{
+	position: relative;
+}
+
+.dxpcLite_Adex .dxpc-mainDiv,
+.dxpcLite_Adex.dxpc-mainDiv,
+.dxdpLite_Adex .dxpc-mainDiv,
+.dxdpLite_Adex.dxpc-mainDiv 
+{
+	top: 0;
+	left: 0;
+	font: 12px Tahoma;
+	color: black;
+	background-color: white;
+}
+
+.dxpcLite_Adex a,
+.dxdpLite_Adex a 
+{
+	text-decoration: none;
+	color: black;
+}
+.dxpcLite_Adex a:hover,
+.dxdpLite_Adex a:hover 
+{
+	text-decoration: underline;
+}
+
+.dxpcLite_Adex .dxpc-link,
+.dxdpLite_Adex .dxpc-link
+{
+	float: left;
+}
+
+.dxpcLite_Adex.dxRtl .dxpc-link,
+.dxdpLite_Adex.dxRtl .dxpc-link
+{
+	float: right;
+}
+
+.dxpcLite_Adex a .dxpc-headerText,
+.dxpcLite_Adex a .dxpc-footerText,
+.dxdpLite_Adex a .dxpc-headerText,
+.dxdpLite_Adex a .dxpc-footerText
+{
+	text-decoration: underline;
+	cursor: pointer;
+}
+
+.dxpcLite_Adex .dxpc-closeBtn,
+.dxdpLite_Adex .dxpc-closeBtn  
+{
+	padding: 3px 7px 0px 4px;
+	float: right;
+}
+
+.dxpcLite_Adex.dxRtl  .dxpc-closeBtn,
+.dxdpLite_Adex.dxRtl  .dxpc-closeBtn  
+{
+	padding-right: 4px;
+	padding-left: 7px;
+	float: left;
+}
+
+.dxpcLite_Adex .dxpc-closeBtnHover,
+.dxdpLite_Adex .dxpc-closeBtnHover
+{
+}
+
+.dxpcLite_Adex .dxpc-header,
+.dxdpLite_Adex .dxpc-header  
+{
+	background-color: #D3E4A6;
+	border-top: 5px Solid #9CC525;
+	border-bottom: 1px Solid White;
+	padding: 5px 2px 8px 15px;
+}
+
+.dxpcLite_Adex.dxRtl .dxpc-header,
+.dxdpLite_Adex.dxRtl .dxpc-header  
+{
+	padding-right: 15px;
+	padding-left: 2px;
+}
+
+.dxpcLite_Adex .dxpc-header.dxpc-withBtn,
+.dxdpLite_Adex .dxpc-header.dxpc-withBtn
+{
+	padding-bottom: 7px;
+	background-color: #44C8F5;
+} 
+
+.dxpcLite_Adex .dxpc-headerText,
+.dxdpLite_Adex .dxpc-headerText
+{
+	white-space: nowrap;
+	float: left;
+	margin-top: 1px;
+}
+
+.dxpcLite_Adex.dxRtl .dxpc-headerText,
+.dxdpLite_Adex.dxRtl .dxpc-headerText
+{
+	float: right;
+	*float: left;
+}
+
+.dxpcLite_Adex .dxpc-headerImg,
+.dxdpLite_Adex .dxpc-headerImg
+{
+	float: left;
+	margin: 1px 7px 0 0;
+}
+
+.dxpcLite_Adex.dxRtl .dxpc-headerImg,
+.dxdpLite_Adex.dxRtl .dxpc-headerImg
+{
+	float: right;
+	margin: 1px 0 0 7px;
+}
+
+.dxpcLite_Adex .dxpc-contentWrapper,
+.dxdpLite_Adex .dxpc-contentWrapper  
+{
+	background-color: #E5EECF;
+}
+
+.dxpcLite_Adex .dxpc-content,
+.dxdpLite_Adex .dxpc-content
+{
+	white-space: normal;
+	padding: 12px 15px 22px;
+	background-color: #C7EAFB;
+}
+
+.dxpcLite_Adex .dxpc-footer,
+.dxdpLite_Adex .dxpc-footer
+{
+	color: White;
+	background-color: #44c8f5;
+	border-top: 1px Solid White;
+	text-align: center;
+}
+
+.dxpcLite_Adex .dxpc-footerContent,
+.dxdpLite_Adex .dxpc-footerContent,
+.dxpcLite_Adex .dxpc-headerContent,
+.dxdpLite_Adex .dxpc-headerContent
+{
+    float: left;
+}
+
+.dxpcLite_Adex.dxRtl .dxpc-footerContent,
+.dxdpLite_Adex.dxRtl .dxpc-footerContent,
+.dxpcLite_Adex.dxRtl .dxpc-headerContent,
+.dxdpLite_Adex.dxRtl .dxpc-headerContent
+{
+	float: right;
+}
+
+.dxpcLite_Adex .dxpc-footerContent,
+.dxdpLite_Adex .dxpc-footerContent
+{
+	margin: 0;
+	padding: 6px 0px 9px 14px;
+}
+
+.dxpcLite_Adex.dxRtl .dxpc-footerContent,
+.dxdpLite_Adex.dxRtl .dxpc-footerContent
+{
+	padding-right: 14px;
+	padding-left: 0px;
+}
+
+.dxpcLite_Adex .dxpc-footerText,
+.dxdpLite_Adex .dxpc-footerText
+{
+	white-space: nowrap;
+	float: left;
+}
+
+.dxpcLite_Adex.dxRtl .dxpc-footerText,
+.dxdpLite_Adex.dxRtl .dxpc-footerText
+{
+	float: right;
+}
+
+.dxpcLite_Adex .dxpc-footerImg,
+.dxdpLite_Adex .dxpc-footerImg
+{
+	float: left;
+	margin: -1px 4px 0 0;
+}
+
+.dxpcLite_Adex.dxRtl .dxpc-footerImg,
+.dxdpLite_Adex.dxRtl .dxpc-footerImg
+{
+	float: right;
+	margin: -1px 0 0 4px;
+}
+
+.dxpcLite_Adex .dxpc-sizeGrip,
+.dxdpLite_Adex .dxpc-sizeGrip
+{
+	float: right;
+}
+
+.dxpcLite_Adex.dxRtl .dxpc-sizeGrip,
+.dxdpLite_Adex.dxRtl .dxpc-sizeGrip
+{
+	float: left;
+}
+
+.dxpcModalBackLite_Adex,
+.dxdpModalBackLite_Adex
+{
+	background-color: Gray;
+	opacity: 0.7;
+	filter: progid:DXImageTransform.Microsoft.Alpha(Style=0, Opacity=1);
+	position: fixed;
+	left: 0;
+	top: 0;
+	visibility: hidden;
+}
+
+.dxpcLiteDisabled_Adex,
+.dxdpLiteDisabled_Adex
+{
+	color: #808080;
+	cursor: default;
+}
+
+/* -- ASPxRoundPanel -- */
+.dxrpControl_Adex td.dxrp,
+.dxrpControlGB_Adex td.dxrp
+{
+	color: Black;
+	padding: 10px 6px 0px;
+	font: 12px Tahoma;
+}
+.dxrpControl_Adex .dxrpCI
+{
+	display:block;
+}
+/* - Header - */
+.dxrpControl_Adex .dxrpHeader_Adex td.dxrp,
+.dxrpControlGB_Adex span.dxrpHeader_Adex
+{
+	text-align: Center;
+	padding-top: 0px;
+}
+.dxrpControl_Adex .dxrpHeader_Adex td.dxrp a,
+.dxrpControlGB_Adex span.dxrpHeader_Adex a
+{
+    color: Black;
+}
+.dxrpControl_Adex .dxrpHI,
+.dxrpControl_Adex .dxrpHeader_Adex,
+.dxrpControl_Adex .dxrpHeader_Adex td.dxrp
+{
+	vertical-align: top;
+	white-space: nowrap;
+}
+/* Header image */
+.dxrpControl_Adex .dxrpHI
+{
+	padding-right: 4px;
+}
+.dxrpControl_Adex .dxrpHIR
+{
+	padding-left: 4px;
+}
+/* Content */
+.dxrpControl_Adex .dxrpcontent,
+.dxrpControlGB_Adex .dxrpcontent
+{   
+    background-image: none;
+	vertical-align: top;
+}
+/* Edges */
+.dxrpControl_Adex .dxrpHeader_Adex,
+.dxrpControl_Adex .dxrpTE,
+.dxrpControl_Adex .dxrpHLE,
+.dxrpControl_Adex .dxrpHRE
+{
+    background-image: none;
+	background-color: #D3E4A6;
+}
+.dxrpControl_Adex .dxrpcontent,
+.dxrpControl_Adex .dxrpNHTE,
+.dxrpControl_Adex .dxrpLE,
+.dxrpControl_Adex .dxrpRE,
+.dxrpControl_Adex .dxrpBE,
+.dxrpControlGB_Adex .dxrpcontent,
+.dxrpControlGB_Adex .dxrpNHTE,
+.dxrpControlGB_Adex .dxrpLE,
+.dxrpControlGB_Adex .dxrpRE,
+.dxrpControlGB_Adex .dxrpBE,
+.dxrpControlGB_Adex span.dxrpHeader_Adex
+{
+    background-image: none;
+	background-color: #E5EECF;
+}
+.dxrpControl_Adex .dxrpHeader_Adex
+{
+	background: #D3E4A6 url('rpHeaderSeparator.gif') repeat-x left bottom;
+}
+.dxrpControl_Adex .dxrpHLE,
+.dxrpControl_Adex .dxrpHRE
+{
+	background: #D3E4A6 url('rpHeaderLeftEdge.gif') left bottom;
+}
+/* Disabled */
+.dxrpDisabled_Adex,
+.dxrpDisabled_Adex td.dxrp
+{
+	color: #abb590;
+	cursor: default;
+}
+
+/* -- ASPxSiteMapControl -- */
+.dxsmControl_Adex 
+{
+	border-width: 0px;
+	color: Black;
+	font: 12px Tahoma;
+	text-decoration: none;
+}
+.dxsmControl_Adex a:hover 
+{
+	color: #F4921B!important;
+	text-decoration: none!important;
+}
+.dxsmControl_Adex a:visited 
+{
+	color: #9AA481!important;
+}
+/* - Category Level - */
+.dxsmCategoryLevel_Adex,
+.dxsmCategoryLevel_Adex a 
+{
+	color: #9CC525;
+	font: normal 18px Verdana;
+	text-decoration: none;
+}
+.dxsmCategoryLevel_Adex 
+{
+	white-space: nowrap;
+	padding: 0px 0px 5px;
+}
+.dxsmCategoryLevel_Adex 
+{
+	border-bottom: 1px Solid #B8B8B8;
+}
+ /*flow layout*/
+.dxsmLevelCategoryFlow_Adex,
+.dxsmLevelCategoryFlow_Adex a 
+{
+	color: #9CC525;
+	font-weight: normal;
+	font-size: 18px;
+	text-decoration: underline;
+}
+/* - Level 0 - */
+.dxsmLevel0_Adex,
+.dxsmLevel0_Adex a,
+.dxsmLevel0Categorized_Adex a,
+.dxsmLevel0Categorized_Adex 
+{
+	color: #9CC525;
+	font-weight: normal;
+	font-size: 11px;
+	text-decoration: none;
+}
+.dxsmLevel0_Adex,
+.dxsmLevel0Categorized_Adex 
+{
+	white-space: nowrap;
+	padding: 0px 0px 1px;
+}
+.dxsmLevel0_Adex 
+{
+	border-bottom: 5px Solid #F4921B;
+	padding: 0px 0px 1px;
+}
+ /*flow layout*/
+.dxsmLevel0Flow_Adex,
+.dxsmLevel0Flow_Adex a,
+.dxsmLevel0CategorizedFlow_Adex a,
+.dxsmLevel0CategorizedFlow_Adex 
+{
+	color: #9CC525;
+	font-weight: normal;
+	font-size: 11px;
+	text-decoration: underline;
+}
+.dxsmLevel0Flow_Adex 
+{
+	padding: 0px;
+}
+.dxsmLevel0Flow_Adex 
+{
+	text-decoration: none;
+}
+
+/* - Level 1 - */
+.dxsmLevel1_Adex,
+.dxsmLevel1_Adex a,
+.dxsmLevel1Categorized_Adex a,
+.dxsmLevel1Categorized_Adex 
+{
+	color: Black;
+	text-decoration: none;
+}
+.dxsmLevel1_Adex,
+.dxsmLevel1Categorized_Adex 
+{
+	white-space: nowrap;
+	padding: 0px;
+}
+
+/*flow layout*/
+.dxsmLevel1Flow_Adex,
+.dxsmLevel1Flow_Adex a,
+.dxsmLevel1CategorizedFlow_Adex,
+.dxsmLevel1CategorizedFlow_Adex a 
+{
+	color: Black;
+	text-decoration: underline;
+}
+.dxsmLevel1Flow_Adex 
+{
+	text-decoration: none;
+	padding: 0px;
+}
+
+/* - Level 2 - */
+.dxsmLevel2_Adex,
+.dxsmLevel2_Adex a,
+.dxsmLevel2Categorized_Adex a,
+.dxsmLevel2Categorized_Adex 
+{
+	color: Black;
+	text-decoration: none;
+}
+.dxsmLevel2_Adex,
+.dxsmLevel2Categorized_Adex 
+{
+	white-space: nowrap;
+	padding: 0px;
+}
+/*flow layout*/
+.dxsmLevel2Flow_Adex,
+.dxsmLevel2Flow_Adex a 
+{
+	color: Black;
+	text-decoration: underline;
+}
+.dxsmLevel2Flow_Adex 
+{
+	padding: 0px;
+}
+/* - Level 3 - */
+.dxsmLevel3_Adex,
+.dxsmLevel3_Adex a 
+{
+	color: Black;
+	text-decoration: none;
+}
+.dxsmLevel3_Adex 
+{
+	white-space: nowrap;
+	padding: 0px;
+}
+/*flow layout*/
+.dxsmLevel3Flow_Adex,
+.dxsmLevel3Flow_Adex a 
+{
+	color: Black;
+	text-decoration: underline;
+}
+/* - Level 4 - */
+.dxsmLevel4_Adex,
+.dxsmLevel4_Adex a 
+{
+	color: Black;
+	text-decoration: none;
+}
+.dxsmLevel4_Adex 
+{
+	white-space: nowrap;
+	padding: 0px;
+}
+/*flow layout*/
+.dxsmLevel4Flow_Adex,
+.dxsmLevel4Flow_Adex a 
+{
+	color: Black;
+	text-decoration: underline;
+}
+.dxsmLevel4Flow_Adex 
+{
+	padding: 0px;
+}
+/* - Other Levels - */
+.dxsmLevelOther_Adex 
+{
+	color: Black;
+	text-decoration: none;
+}
+.dxsmLevelOther_Adex 
+{
+	white-space: nowrap;
+	padding: 0px;
+}
+/*flow layout*/
+.dxsmLevelOtherFlow_Adex,
+.dxsmLevelOtherFlow_Adex a 
+{
+	color: Black;
+	text-decoration: underline;
+}
+/* Disabled */
+.dxsmDisabled_Adex
+{
+	color: #abb590;
+	cursor: default;
+}
+
+/* -- ASPxTabControl, ASPxPageControl -- */
+.dxtcControl_Adex 
+{
+	color: Black;
+	font: 12px Tahoma;
+}
+.dxtcLoadingPanel_Adex 
+{
+	color: Black;
+	font: 12px Tahoma;
+}
+.dxtcLoadingPanel_Adex td.dx 
+{
+	white-space: nowrap;
+	text-align: center;
+	padding: 12px;
+}
+/* Tab hyperlink */
+.dxtcTab_Adex a,
+.dxtcTabWithTabPositionLeft_Adex a,
+.dxtcTabWithTabPositionBottom_Adex a,
+.dxtcTabWithTabPositionRight_Adex a,
+.dxtcActiveTab_Adex a,
+.dxtcActiveTabWithTabPositionBottom_Adex a,
+.dxtcActiveTabWithTabPositionLeft_Adex a,
+.dxtcActiveTabWithTabPositionRight_Adex a,
+.dxtcTabHover_Adex a,
+.dxtcTabHoverWithTabPositionBottom_Adex a,
+.dxtcTabHoverWithTabPositionLeft_Adex a,
+.dxtcTabHoverWithTabPositionRight_Adex a
+{
+	text-decoration: none;
+	color: black;
+}
+/* Active Tab */
+.dxtcActiveTab_Adex,
+.dxtcActiveTabWithTabPositionBottom_Adex,
+.dxtcActiveTabWithTabPositionLeft_Adex,
+.dxtcActiveTabWithTabPositionRight_Adex 
+{
+	background: #c7eafb url('tcTabABack_new.jpg') repeat-x left top;
+	text-align: center;
+}
+.dxtcActiveTab_Adex,
+.dxtcActiveTabWithTabPositionLeft_Adex
+{
+	padding: 10px 15px 6px;
+}
+.dxtcActiveTabWithTabPositionBottom_Adex,
+.dxtcActiveTabWithTabPositionRight_Adex 
+{
+	padding: 6px 15px 10px;
+}
+.dxtcActiveTabWithTabPositionBottom_Adex
+{
+	background: url('tcTabBottomABack.gif') repeat-x left bottom;
+}
+.dxtcActiveTabWithTabPositionLeft_Adex
+{
+	background: url('tcTabLeftABack_new.jpg') repeat-y left top;
+}
+.dxtcActiveTabWithTabPositionRight_Adex
+{
+	background: url('tcTabRightABack.gif') repeat-y right top;
+}
+.dxtcActiveTab_Adex td.dxtc,
+.dxtcActiveTabWithTabPositionBottom_Adex td.dxtc,
+.dxtcActiveTabWithTabPositionLeft_Adex td.dxtc,
+.dxtcActiveTabWithTabPositionRight_Adex td.dxtc 
+{
+	white-space: nowrap;
+	background: transparent none!important;
+	border-width: 0px!important;
+	padding: 0px!important;
+}
+.dxtcActiveTabHover_Adex 
+{
+	background-color: #E5EECF;
+}
+/* Tab */
+.dxtcTab_Adex,
+.dxtcTabWithTabPositionLeft_Adex, 
+.dxtcTabWithTabPositionBottom_Adex,
+.dxtcTabWithTabPositionRight_Adex
+{
+	border-width: 0px;
+	background: #8ed8f8 url('tcTabBack_new.jpg') repeat-x left top;
+	text-align: center;
+}
+.dxtcTab_Adex,
+.dxtcTabWithTabPositionLeft_Adex
+{
+	padding: 10px 15px 6px;
+}
+.dxtcTabWithTabPositionBottom_Adex,
+.dxtcTabWithTabPositionRight_Adex 
+{
+	padding: 6px 15px 10px;
+}
+.dxtcTab_Adex td.dxtc,
+.dxtcTabWithTabPositionBottom_Adex td.dxtc, 
+.dxtcTabWithTabPositionLeft_Adex td.dxtc,
+.dxtcTabWithTabPositionRight_Adex td.dxtc 
+{
+	white-space: nowrap;
+	background: transparent none!important;
+	border-width: 0px!important;
+	padding: 0px!important;
+}
+.dxtcTabWithTabPositionBottom_Adex
+{
+	background: url('tcTabBottomBack.gif') repeat-x left bottom;
+}
+.dxtcTabWithTabPositionLeft_Adex
+{
+	background: url('tcTabLeftBack.gif') repeat-y left bottom;
+}
+.dxtcTabWithTabPositionRight_Adex
+{
+	background: url('tcTabRightBack.gif') repeat-y right top;
+}
+/* Hover */
+.dxtcTabHover_Adex,
+.dxtcTabHoverWithTabPositionBottom_Adex,
+.dxtcTabHoverWithTabPositionLeft_Adex,
+.dxtcTabHoverWithTabPositionRight_Adex
+{
+	background: #D3E4A6 url('tcTabHBack.gif') repeat-x left top;
+	text-align: center;
+}
+.dxtcTabHoverWithTabPositionBottom_Adex,
+.dxtcActiveTabHoverWithTabPositionBottom_Adex
+{
+	background: url('tcTabBottomHBack.gif') repeat-x right bottom;
+}
+.dxtcTabHoverWithTabPositionLeft_Adex,
+.dxtcActiveTabHoverWithTabPositionLeft_Adex
+{
+	background: url('tcTabLeftHBack.gif') repeat-y left bottom;
+}
+.dxtcTabHoverWithTabPositionRight_Adex,
+.dxtcActiveTabHoverWithTabPositionRight_Adex
+{
+	background: url('tcTabRightHBack.gif') repeat-y right top;
+}
+.dxtcTabHover_Adex td.dxtc,
+.dxtcTabHoverWithTabPositionBottom_Adex td.dxtc,
+.dxtcTabHoverWithTabPositionLeft_Adex td.dxtc,
+.dxtcTabHoverWithTabPositionRight_Adex td.dxtc
+{
+	white-space: nowrap;
+	background: transparent none!important;
+	border-width: 0px!important;
+	padding: 0px!important;
+}
+
+/*Content*/
+.dxtcPageContent_Adex,
+.dxtcPageContentWithTabPositionBottom_Adex, 
+.dxtcPageContentWithTabPositionLeft_Adex,
+.dxtcPageContentWithTabPositionRight_Adex,
+.dxtcPageContentWithoutTabs_Adex
+{
+	background-color: #E5EECF;
+	vertical-align: top;
+}
+.dxtcContent_Adex,
+.dxtcContentWithTabPositionBottom_Adex,
+.dxtcContentWithTabPositionLeft_Adex,
+.dxtcContentWithTabPositionRight_Adex
+{
+	border: 1px Solid White;
+	background-color: #E5EECF;
+	vertical-align: top;
+}
+/* Scrolling */
+.dxtcScrollButtonCell_Adex 
+{
+	border-style: none;
+	width: 1px;
+}
+.dxtcScrollButtonSeparator_Adex,
+.dxtcScrollButtonSeparator_Adex div 
+{
+	height: 1px;
+	width: 1px;
+}
+.dxtcScrollButtonIndent_Adex, 
+.dxtcScrollButtonIndent_Adex div 
+{
+	height: 1px;
+	width: 5px;
+}
+.dxtcScrollButton_Adex 
+{
+	cursor: pointer;
+}
+.dxtcScrollButtonDisabled_Adex 
+{
+	cursor: default;
+}
+/* Misc */
+.dxtcLeftAlignCell_Adex,
+.dxtcTabsCellWithTabPositionBottom_Adex .dxtcLeftAlignCell_Adex 
+{
+	text-align: left;
+}
+.dxtcRightAlignCell_Adex,
+.dxtcTabsCellWithTabPositionBottom_Adex .dxtcRightAlignCell_Adex 
+{
+	text-align: right;
+}
+/* Disabled */
+.dxtcDisabled_Adex,
+.dxtcDisabled_Adex table
+{
+	color: #abb590;
+	cursor: default;
+}
+
+/* -- ASPxTabControl Lite -- */
+.dxtcLite_Adex 
+{
+	overflow: hidden;
+	float: left;
+}
+.dxtcLite_Adex .dxtc-strip,
+.dxtcLite_Adex .dxtc-wrapper 
+{
+	list-style: none outside none;
+	float: left;
+	padding: 0;
+	margin: 0;
+	_overflow: hidden;
+}
+.dxtcLite_Adex .dxtc-tab,
+.dxtcLite_Adex .dxtc-activeTab,
+.dxtcLite_Adex .dxtc-leftIndent,
+.dxtcLite_Adex .dxtc-spacer,
+.dxtcLite_Adex .dxtc-rightIndent,
+.dxtcLite_Adex .dxtc-sbWrapper,
+.dxtcLite_Adex .dxtc-sbIndent,
+.dxtcLite_Adex .dxtc-sbSpacer
+{
+	display: block;
+	height: 30px;
+	margin: 0;
+	float: left;
+	overflow: hidden;
+}
+.dxtcLite_Adex .dxtc-lineBreak
+{
+	float: none;
+	display: block;
+	clear: both;
+	height: 0;
+	width: 0;
+	font-size: 0;
+	line-height: 0;
+	overflow: hidden;
+	visibility: hidden;
+}
+.dxtcLite_Adex .dxtc-tab,
+.dxtcLite_Adex .dxtc-activeTab
+{
+	background: #D3E4A6 url('tcTabBack.gif') repeat-x left top;
+	overflow: hidden;
+	text-align: center;
+	white-space: nowrap;
+}
+.dxtcLite_Adex .dxtc-activeTab
+{
+	border-style: none;
+	height: 31px;
+	background: #E5EECF url('tcTabABack.gif') repeat-x left top;
+}
+.dxtcLite_Adex .dxtc-tab a 
+{
+	text-decoration: none;
+	color: black;
+}
+.dxtcLite_Adex .dxtc-tabHover
+{
+	background: #D3E4A6 url('tcTabHBack.gif') repeat-x left top;
+}
+.dxtcLite_Adex .dxtc-leftIndent,
+.dxtcLite_Adex .dxtc-spacer,
+.dxtcLite_Adex .dxtc-rightIndent,
+.dxtcLite_Adex .dxtc-sbWrapper,
+.dxtcLite_Adex .dxtc-sbIndent,
+.dxtcLite_Adex .dxtc-sbSpacer,
+.dxtcLite_Adex .dxtc-tab
+{
+	border-top-style: none;
+	border-right-style: none;
+	border-left-style: none;
+	border-bottom: 1px solid white;
+}
+.dxtcLite_Adex .dxtc-spacer
+{
+	width: 1px;
+}
+.dxtcLite_Adex .dxtc-leftIndent,
+.dxtcLite_Adex .dxtc-rightIndent
+{
+	width: 5px;
+}
+.dxtcLite_Adex .dxtc-link
+{
+	padding: 10px 15px 6px;
+	display: block;
+	font-size: 0;
+	text-decoration: none;
+	height: 100%;
+	_float: left;
+}
+.dxtcLite_Adex .dxtc-text,
+.dxtcLite_Adex .dxtc-leftIndent,
+.dxtcLite_Adex .dxtc-rightIndent
+{
+	color: Black;
+	font: normal 12px Tahoma;
+	text-decoration: none;
+	white-space: nowrap;
+}
+.dxtcLite_Adex .dxtc-img
+{
+	border-style: none;
+	margin: 0 3px -4px 0;
+	width: 16px;
+	height: 16px;
+} 
+.dxtcLite_Adex.dxtc-rtl .dxtc-img
+{
+	margin: 0 0 -4px 3px;
+} 
+.dxtcLite_Adex .dxtc-content 
+{
+	color: black;
+	background-color: #E5EECF;
+	font: 12px Tahoma;
+	float: left;
+	clear: left;
+	overflow: hidden;
+	padding: 11px;
+}
+.dxtcLite_Adex.dxtc-top .dxtc-content 
+{
+	border-top-style: none!important;
+} 
+/* Rtl */
+.dxtcLite_Adex.dxtc-rtl,
+.dxtcLite_Adex.dxtc-rtl .dxtc-content,
+.dxtcLite_Adex.dxtc-rtl .dxtc-strip,
+.dxtcLite_Adex.dxtc-rtl .dxtc-wrapper,
+.dxtcLite_Adex.dxtc-rtl .dxtc-leftIndent,
+.dxtcLite_Adex.dxtc-rtl .dxtc-spacer,
+.dxtcLite_Adex.dxtc-rtl .dxtc-rightIndent,
+.dxtcLite_Adex.dxtc-rtl .dxtc-sbWrapper,
+.dxtcLite_Adex.dxtc-rtl .dxtc-sbIndent,
+.dxtcLite_Adex.dxtc-rtl .dxtc-sbSpacer,
+.dxtcLite_Adex.dxtc-rtl .dxtc-tab,
+.dxtcLite_Adex.dxtc-rtl .dxtc-activeTab
+{
+	float: right;
+}
+.dxtc-top.dxtc-rtl .dxtc-content,
+.dxtc-bottom.dxtc-rtl .dxtc-strip,
+.dxtc-bottom.dxtc-rtl .dxtc-wrapper
+{
+	clear: right!important;
+}
+.dxtc-left.dxtc-rtl .dxtc-strip 
+{
+	float: left;
+}
+.dxtcLite_Adex.dxtc-rtl .dxtc-content,
+.dxtcLite_Adex.dxtc-rtl .dxtc-strip,
+.dxtcLite_Adex.dxtc-rtl .dxtc-wrapper
+{
+	*float: left;
+}
+.dxtcLite_Adex.dxtc-rtl .dxtc-content
+{
+	*clear: left!important;
+}
+/* Scrolling */
+.dxtcLite_Adex .dxtc-sb          
+{
+	margin: 7px 0 0;
+	cursor: pointer;
+	font-size: 0;
+}
+.dxtcLite_Adex .dxtc-sb img 
+{
+	border: 0;
+	border-style: none;
+}
+.dxtcLite_Adex .dxtc-sbIndent
+{
+	width: 5px;
+}
+.dxtcLite_Adex .dxtc-sbSpacer
+{
+	width: 1px;
+}
+/* Multi-row */
+.dxtcLite_Adex .dxtc-n
+{
+	_display: inline;
+}
+.dxtcLiteDisabled_Adex,
+.dxtcLiteDisabled_Adex .dxtc-text,
+.dxtcLiteDisabled_Adex .dxtc-activeTab .dxtc-text,
+.dxtcLiteDisabled_Adex .dxtc-content
+{
+	color: #abb590;
+	cursor: default;
+}
+/* bottom  */
+.dxtcLite_Adex.dxtc-bottom .dxtc-strip,
+.dxtcLite_Adex.dxtc-bottom .dxtc-wrapper
+{
+	clear: left;
+	*float: none;
+}
+.dxtcLite_Adex.dxtc-bottom .dxtc-leftIndent,
+.dxtcLite_Adex.dxtc-bottom .dxtc-spacer,
+.dxtcLite_Adex.dxtc-bottom .dxtc-rightIndent,
+.dxtcLite_Adex.dxtc-bottom .dxtc-sbWrapper,
+.dxtcLite_Adex.dxtc-bottom .dxtc-sbIndent,
+.dxtcLite_Adex.dxtc-bottom .dxtc-sbSpacer,
+.dxtcLite_Adex.dxtc-bottom .dxtc-tab
+{
+	border-right-style: none;
+	border-bottom-style: none;
+	border-left-style: none;
+	border-top: 1px solid white;
+}
+.dxtcLite_Adex.dxtc-bottom .dxtc-tab
+{
+	background: #D3E4A6 url('tcTabBottomBack.gif') repeat-x left bottom;
+}
+.dxtcLite_Adex.dxtc-bottom .dxtc-activeTab
+{
+	height: 31px;
+	border-style: none;
+	background: #E5EECF url('tcTabBottomABack.gif') repeat-x left bottom;
+}
+.dxtcLite_Adex.dxtc-bottom .dxtc-tabHover
+{
+	background: #D3E4A6 url('tcTabBottomHBack.gif') repeat-x right bottom;
+}
+.dxtcLite_Adex.dxtc-bottom .dxtc-link
+{
+	padding: 6px 15px 10px;
+}
+.dxtcLite_Adex.dxtc-bottom .dxtc-activeTab .dxtc-link
+{
+	padding: 7px 15px 10px;
+}
+.dxtcLite_Adex.dxtc-bottom .dxtc-content
+{
+	border-top: 1px solid #A8A8A8;
+	border-right: 1px solid #A8A8A8;
+	border-bottom-color: #A8A8A8;
+	border-left: 1px solid #A8A8A8;
+	border-bottom-width: 1px;
+	border-bottom-style: none!important;
+}
+/* left */
+.dxtcLite_Adex.dxtc-left .dxtc-tab,
+.dxtcLite_Adex.dxtc-left .dxtc-activeTab,
+.dxtcLite_Adex.dxtc-left .dxtc-leftIndent,
+.dxtcLite_Adex.dxtc-left .dxtc-spacer,
+.dxtcLite_Adex.dxtc-left .dxtc-rightIndent
+{
+	border-top-style: none;
+	border-bottom-style: none;
+	border-left-style: none;
+	border-right: 1px solid white;
+	float: none;
+	*float: left;
+	clear: none;
+	*clear: both;
+	width: auto;
+	height: auto;
+}
+.dxtcLite_Adex.dxtc-left .dxtc-tab
+{
+	background: #D3E4A6 url('tcTabLeftBack.gif') repeat-y left bottom;
+}
+.dxtcLite_Adex.dxtc-left .dxtc-activeTab
+{
+	border-right: 1px solid #E5EECF;
+	background: #E5EECF url('tcTabLeftABack_new.jpg') repeat-y left top;
+}
+.dxtcLite_Adex.dxtc-left .dxtc-tabHover
+{
+	background: #D3E4A6 url('tcTabLeftHBack.gif') repeat-y left bottom;
+}
+.dxtcLite_Adex.dxtc-left .dxtc-leftIndent,
+.dxtcLite_Adex.dxtc-left .dxtc-spacer,
+.dxtcLite_Adex.dxtc-left .dxtc-rightIndent
+{
+	width: auto;
+}
+.dxtcLite_Adex.dxtc-left .dxtc-leftIndent,
+.dxtcLite_Adex.dxtc-left .dxtc-rightIndent
+{
+	height: 3px;
+}
+.dxtcLite_Adex.dxtc-left .dxtc-spacer
+{
+	height: 1px;
+}
+.dxtcLite_Adex.dxtc-left .dxtc-content
+{
+	border-left-style: none!important;
+	float: left;
+	clear: none;
+}
+/* right */
+.dxtcLite_Adex.dxtc-right .dxtc-tab,
+.dxtcLite_Adex.dxtc-right .dxtc-activeTab,
+.dxtcLite_Adex.dxtc-right .dxtc-leftIndent,
+.dxtcLite_Adex.dxtc-right .dxtc-spacer,
+.dxtcLite_Adex.dxtc-right .dxtc-rightIndent
+{
+	border-top-style: none;
+	border-right-style: none;
+	border-bottom-style: none;
+	border-left: 1px solid white;
+	float: none;
+	*float: left;
+	clear: none;
+	*clear: both;
+	width: auto;
+	height: auto;
+}
+.dxtcLite_Adex.dxtc-right .dxtc-tab
+{
+	background: #D3E4A6 url('tcTabRightBack.gif') repeat-y right top;
+}
+.dxtcLite_Adex.dxtc-right .dxtc-activeTab
+{
+	border-left: 1px solid #E5EECF;
+	background: #E5EECF url('tcTabRightABack.gif') repeat-y right top;
+}
+.dxtcLite_Adex.dxtc-right .dxtc-tabHover
+{
+	background: #D3E4A6 url('tcTabRightHBack.gif') repeat-y right top;
+}
+.dxtcLite_Adex.dxtc-right .dxtc-link
+{
+	padding: 6px 15px 10px;
+}
+.dxtcLite_Adex.dxtc-right .dxtc-leftIndent,
+.dxtcLite_Adex.dxtc-right .dxtc-rightIndent
+{
+	height: 3px;
+}
+.dxtcLite_Adex.dxtc-right .dxtc-spacer
+{
+	height: 1px;
+}
+.dxtcLite_Adex.dxtc-right .dxtc-content
+{
+	border-top: 1px solid #A8A8A8;
+	border-right-color: #A8A8A8;
+	border-bottom: 1px solid #A8A8A8;
+	border-left: 1px solid #A8A8A8;
+	border-right-width: 1px;
+	border-right-style: none!important;
+	float: left;
+	clear: none;
+}
+/* Services rules */
+.dxtcLite_Adex.dxtc-noTabs .dxtc-content
+{
+}
+
+/* -- ASPxTitleIndex -- */
+.dxtiControl_Adex 
+{
+	font: 11px Tahoma;
+	color: #7A9F0E;
+	border-width: 0px;
+	background: url('tiBottomBorder.gif') repeat-x bottom;
+}
+.dxtiControl_Adex a
+{
+	text-decoration: none;
+	color: #7A9F0E;
+}
+.dxtiControl_Adex a:hover
+{
+	text-decoration: underline;
+}
+.dxtiLoadingPanel_Adex
+{
+	font: 12px Tahoma;
+	color: #303030;
+	border: 1px solid #9BC424;
+	background-color: White;
+}
+.dxtiLoadingPanel_Adex td.dx
+{
+	white-space: nowrap;
+	text-align: center;
+	padding: 12px;
+}
+.dxtiItem_Adex 
+{
+	white-space: nowrap;
+}
+.dxtiGroupHeader_Adex,
+.dxtiGroupHeaderCategorized_Adex {
+	font: 16pt Verdana;
+
+	width: 1%; 
+}
+/* - GroupHeaderText - */
+.dxtiGroupHeaderText_Adex {
+    white-space: nowrap;
+	color: #FFFFFF; 
+    text-decoration: none;
+    font-weight: normal;
+    padding-left: 1px;
+    color: #FFFFFF; 
+	height: 1%; 
+	background-color: #F4921B;
+    padding: 2px 9px 1px;
+}
+.dxtiGroupHeaderText_Adex 
+{
+}
+.dxtiGroupHeaderTextCategorized_Adex
+{
+	color: #FFFFFF;
+	text-decoration: none;
+	font-weight: normal;
+}
+.dxtiGroupHeaderTextCategorized_Adex 
+{
+}
+/* - FilterBox - */
+.dxtiFilterBoxInfoText_Adex 
+{
+	text-decoration: none;
+	font: normal 9px Verdana;
+}
+.dxtiFilterBoxEdit_Adex 
+{
+	font: normal 12px Tahoma;
+	color: Black;
+	width: 158px;
+	padding-left: 3px;
+	border: 1px Solid #AFC185;
+}
+.dxtiFilterBox_Adex,
+.dxtiFilterBox_Adex table 
+{
+	color: Black;
+	font-size: 11px;
+	font-weight: normal;
+	text-decoration: none;
+}
+.dxtiFilterBox_Adex 
+{
+	font-size: 11px;
+	background-color: #DCE6C3;
+	color: Black;
+	padding: 11px 15px;
+	border-top: 1px Solid #FFFFFF;
+}
+/* - IndexPanel - */
+.dxtiIndexPanel_Adex 
+{
+	background-color: #D3E4A6;
+	text-decoration: none;
+	padding: 14px 15px 15px;
+	border-bottom: 1px Solid #FFFFFF;
+	color: #A9B885;
+}
+.dxtiIndexPanelItem_Adex,
+.dxtiIndexPanelItem_Adex a,
+.dxtiCurrentIndexPanelItem_Adex 
+{
+	color: #7A9F0E;
+	font-size: 17px;
+	text-decoration: none!important;
+	font-weight: normal;
+}
+.dxtiIndexPanelItem_Adex,
+.dxtiCurrentIndexPanelItem_Adex 
+{
+	padding: 3px 6px;
+}
+.dxtiCurrentIndexPanelItem_Adex 
+{
+	color: #FF840B;
+	background: transparent none;
+	text-decoration: none;
+	font-weight: normal;
+	border-width: 0px;
+}
+/* - BackToTop - */
+.dxtiBackToTop_Adex
+{
+	text-decoration: none;
+	font-weight: normal;
+	font-size: 9px;
+}
+.dxtiBackToTop_Adex 
+{
+	padding-left: 10px;
+}
+.dxtiBackToTopRtl_Adex 
+{
+	padding-right: 10px;
+}
+/* Disabled */
+.dxtiDisabled_Adex
+{
+	color: #abb590;
+	cursor: default;
+}
+/* -- ASPxUploadControl -- */
+.dxucControl_Adex,
+.dxucEditArea_Adex
+{
+	font: 12px Tahoma;
+}
+.dxucControl_Adex .dxucInputs_Adex
+{
+}
+.dxucTextBox_Adex
+{
+	background-color: white;
+	border: 1px solid #AFC185;
+	padding: 1px 2px;
+}
+.dxucTextBox_Adex .dxucEditArea_Adex
+{
+	margin: 0px;
+	background-color: white;
+}
+.dxucTextBox_Adex .dxucEditArea_Adex
+{
+    color: #ababab;
+}
+.dxucErrorCell_Adex
+{
+	color: Red;
+	text-align: left;
+}
+.dxucButton_Adex,
+.dxucButton_Adex a
+{
+	color: #7A9F0E;
+	white-space: nowrap;
+}
+.dxucButton_Adex a:hover
+{
+	color: #F4921B;
+}
+.dxucBrowseButton_Adex,
+.dxucBrowseButton_Adex a
+{
+	color: Black;
+	cursor: pointer;
+	white-space: nowrap;
+	text-decoration: none;
+}
+.dxucControl_Adex .dxucBrowseButton_Adex a
+{
+	color: Black;
+}
+.dxucControl_Adex a[unselectable=on]
+{
+    user-select: none;
+	-moz-user-select: -moz-none;
+	-khtml-user-select: none;
+	-webkit-user-select: none;
+}
+.dxucBrowseButton_Adex
+{
+	padding: 3px 11px 4px;
+	border: 1px solid #AFC185;
+	background-color: #E5EECF;
+}
+.dxucBrowseButton_Adex.dxbf
+{
+    padding: 3px 10px 4px;
+}
+.dxucBrowseButton_Adex.dxbf a
+{
+    border: 1px dotted black;
+}
+.dxucBrowseButtonHover_Adex
+{
+	border: 1px solid #AFC185;
+	background-color: #F8FCF1;
+}
+.dxucBrowseButtonPressed_Adex
+{
+	border: 1px solid #AFC185;
+	background-color: #CCD7B1;
+}
+/* UploadControl - ProgressBar */
+.dxucProgressBar_Adex,
+.dxucProgressBar_Adex td
+{
+	font: 12px Tahoma;
+	color: Black;
+}
+.dxucProgressBar_Adex .dxucPBMainCell,
+.dxucProgressBar_Adex td
+{
+	padding: 0;
+}
+.dxucProgressBar_Adex
+{
+	border-style: none;
+	background-color: #D3E4A6;
+}
+.dxucProgressBarIndicator_Adex
+{
+	background-color: #F4BD17;
+}
+/* Silverlight Plugin Link */
+.dxucSilverlightPluginLinkPanel_Adex 
+{
+	font: 9px Verdana;
+	color: #7d7d7d;
+	text-align: left;
+}
+.dxucSilverlightPluginLinkPanel_Adex td
+{
+	padding: 0px 3px;
+	vertical-align: middle;
+}
+.dxucSilverlightPluginLinkPanel_Adex a 
+{
+	color: #7A9F0E;
+}
+/* Disabled */
+.dxucDisabled_Adex,
+.dxucDisabled_Adex a
+{
+	color: #CBDCA2;
+	cursor: default;
+}
+.dxucTextBoxDisabled_Adex
+{
+	border-color: #CBD7B0;
+}
+.dxucButtonDisabled_Adex a,
+.dxucButtonDisabled_Adex a:hover
+{
+	color: #CBDCA2;
+}
+.dxucBrowseButtonDisabled_Adex
+{
+	border-color: #CBD7B0;
+	background-color: #E5EECF;
+}
+.dxucControl_Adex .dxucBrowseButtonDisabled_Adex a
+{
+	color: #B5C58F;
+}
+
+/* -- ASPxSplitter -- */
+.dxsplControl_Adex,
+.dxsplVSeparator_Adex,
+.dxsplHSeparator_Adex
+{
+	background-color: White;
+}
+.dxsplVSeparator_Adex,
+.dxsplHSeparator_Adex
+{
+	font-size: 0;
+}
+.dxsplControl_Adex,
+.dxsplVSeparator_Adex,
+.dxsplHSeparator_Adex,
+.dxsplPane_Adex,
+.dxsplPaneCollapsed_Adex,
+.dxsplVSeparator_Adex,
+.dxsplHSeparator_Adex,
+.dxsplVSeparatorCollapsed_Adex,
+.dxsplHSeparatorCollapsed_Adex
+{
+	border: 0px solid #E5EECF;
+}
+.dxsplPane_Adex,
+.dxsplPaneCollapsed_Adex
+{
+	background-color: #E5EECF;
+}
+.dxsplPaneCollapsed_Adex
+{
+	border-width: 1px;
+}
+.dxsplVSeparatorHover_Adex
+{
+	cursor: w-resize;
+}
+.dxsplHSeparatorHover_Adex
+{
+	cursor: n-resize;
+}
+.dxsplVSeparatorCollapsed_Adex,
+.dxsplHSeparatorCollapsed_Adex
+{
+	cursor: default!important;
+}
+.dxsplVSeparatorButton_Adex
+{
+	cursor: pointer;
+	padding: 5px 0px;
+}
+.dxsplHSeparatorButton_Adex
+{
+	cursor: pointer;
+	padding: 0px 5px;
+}
+.dxsplResizingPointer_Adex
+{
+	background: url('splResizingPointer.gif') repeat;
+	font-size: 0px;
+	line-height: 0px;
+}
+.dxsplLCC
+{
+	padding: 8px;
+}
+
+/* menuButtons_ThemeName and menuLinks_ThemeName uses in XAF */
+.menuButtons_Adex 
+{
+	font: 12px Tahoma;
+	color: #000000;
+	background-color: transparent!important;
+	background-repeat: repeat!important;
+}
+
+.menuButtons_Adex .dxmMenuSeparator_Adex .dx,
+.menuButtons_Adex .dxmMenuFullHeightSeparator_Adex .dx 
+{
+	font-size: 0;
+	line-height: 0;
+	overflow: hidden;
+	width: 1px;
+	height: 1px;
+}
+.menuButtons_Adex .dxmMenuSeparator_Adex,
+.menuButtons_Adex .dxmMenuFullHeightSeparator_Adex
+{
+	width: 1px;
+}
+
+.menuButtons_Adex .dxmMenuSeparator_Adex .dx,
+.menuButtons_Adex .dxmMenuFullHeightSeparator_Adex .dx,
+.menuButtons_Adex .dxmMenuVerticalSeparator_Adex
+{
+	background-color: Transparent;
+	width: 5px;
+}
+.menuButtons_Adex .dxmMenuSeparator_Adex
+{
+	display: none;
+}
+.menuButtons_Adex .dxmMenuVerticalSeparator_Adex
+{
+	width: 100%;
+	height: 1px;
+}
+
+.menuButtons_Adex .dxmMenuItem_Adex,
+.menuButtons_Adex .dxmMenuItemWithImage_Adex,
+.menuButtons_Adex .dxmMenuItemWithPopOutImage_Adex,
+.menuButtons_Adex .dxmMenuItemWithImageWithPopOutImage_Adex,
+.menuButtons_Adex .dxmVerticalMenuItem_Adex,
+.menuButtons_Adex .dxmVerticalMenuItemWithImage_Adex,
+.menuButtons_Adex .dxmVerticalMenuItemWithPopOutImage_Adex,
+.menuButtons_Adex .dxmVerticalMenuItemWithImageWithPopOutImage_Adex, 
+.menuButtons_Adex .dxmMenuLargeItem_Adex,
+.menuButtons_Adex .dxmMenuLargeItemWithImage_Adex,
+.menuButtons_Adex .dxmMenuLargeItemWithPopOutImage_Adex,
+.menuButtons_Adex .dxmMenuLargeItemWithImageWithPopOutImage_Adex,
+.menuButtons_Adex .dxmVerticalMenuLargeItem_Adex,
+.menuButtons_Adex .dxmVerticalMenuLargeItemWithImage_Adex,
+.menuButtons_Adex .dxmVerticalMenuLargeItemWithPopOutImage_Adex,
+.menuButtons_Adex .dxmVerticalMenuLargeItemWithImageWithPopOutImage_Adex
+{
+	font-weight: normal;
+	vertical-align: middle;
+	background: #E5EECF;
+	padding: 2px 10px 3px 11px;
+	cursor: pointer;
+	color: #000000;
+	border: 1px solid #AFC185;
+}
+.menuButtons_Adex .dxmMenuItemHover_Adex,
+.menuButtons_Adex .dxmMenuItemHoverWithImage_Adex,
+.menuButtons_Adex .dxmMenuItemHoverWithPopOutImage_Adex,
+.menuButtons_Adex .dxmMenuItemHoverWithImageWithPopOutImage_Adex, 
+.menuButtons_Adex .dxmVerticalMenuItemHover_Adex,
+.menuButtons_Adex .dxmVerticalMenuItemHoverWithImage_Adex,
+.menuButtons_Adex .dxmVerticalMenuItemHoverWithPopOutImage_Adex,
+.menuButtons_Adex .dxmVerticalMenuItemHoverWithImageWithPopOutImage_Adex, 
+.menuButtons_Adex .dxmMenuLargeItemHover_Adex,
+.menuButtons_Adex .dxmMenuLargeItemHoverWithImage_Adex,
+.menuButtons_Adex .dxmMenuLargeItemHoverWithPopOutImage_Adex,
+.menuButtons_Adex .dxmMenuLargeItemHoverWithImageWithPopOutImage_Adex, 
+.menuButtons_Adex .dxmVerticalMenuLargeItemHover_Adex,
+.menuButtons_Adex  .dxmVerticalMenuLargeItemHoverWithImage_Adex,
+.menuButtons_Adex .dxmVerticalMenuLargeItemHoverWithPopOutImage_Adex,
+.menuButtons_Adex .dxmVerticalMenuLargeItemHoverWithImageWithPopOutImage_Adex
+{
+	color: #000000;
+	background-color: #F8FCF1;
+	padding: 2px 10px 3px 11px;
+	font-weight: normal;
+	vertical-align: middle;
+	border: 1px solid #AFC185;
+	cursor: pointer;
+}
+.menuButtons_Adex .dxmMenuItemWithImage_Adex,
+.menuButtons_Adex .dxmMenuItemWithImageWithPopOutImage_Adex,
+.menuButtons_Adex .dxmVerticalMenuItemWithImage_Adex,
+.menuButtons_Adex .dxmVerticalMenuItemWithImageWithPopOutImage_Adex, 
+.menuButtons_Adex .dxmMenuLargeItemWithImage_Adex,
+.menuButtons_Adex .dxmMenuLargeItemWithImageWithPopOutImage_Adex,
+.menuButtons_Adex .dxmVerticalMenuLargeItemWithImage_Adex,
+.menuButtons_Adex .dxmVerticalMenuLargeItemWithImageWithPopOutImage_Adex,
+.menuButtons_Adex .dxmMenuItemHoverWithImage_Adex,
+.menuButtons_Adex .dxmMenuItemHoverWithImageWithPopOutImage_Adex, 
+.menuButtons_Adex .dxmVerticalMenuItemHoverWithImage_Adex,
+.menuButtons_Adex .dxmVerticalMenuItemHoverWithImageWithPopOutImage_Adex, 
+.menuButtons_Adex .dxmMenuLargeItemHoverWithImage_Adex,
+.menuButtons_Adex .dxmMenuLargeItemHoverWithImageWithPopOutImage_Adex, 
+.menuButtons_Adex .dxmVerticalMenuLargeItemHover_Adex,
+.menuButtons_Adex .dxmVerticalMenuLargeItemHoverWithImageWithPopOutImage_Adex
+{
+	padding-top: 2px!important;
+	padding-bottom: 1px!important;
+}
+
+.menuLinks_Adex
+{
+	font: 12px Tahoma;
+	background: none!important;
+	border-width: 0px!important;
+}
+
+.menuLinks_Adex .dxmMenuItemHover_Adex a,
+.menuLinks_Adex .dxmMenuItemHoverWithImage_Adex a,
+.menuLinks_Adex .dxmMenuItemHoverWithPopOutImage_Adex a,
+.menuLinks_Adex .dxmMenuItemHoverWithImageWithPopOutImage_Adex a,
+.menuLinks_Adex .dxmVerticalMenuItemHover_Adex a,
+.menuLinks_Adex .dxmVerticalMenuItemHoverWithImage_Adex a,
+.menuLinks_Adex .dxmVerticalMenuItemHoverWithPopOutImage_Adex a,
+.menuLinks_Adex .dxmVerticalMenuItemHoverWithImageWithPopOutImage_Adex a,
+.menuLinks_Adex .dxmMenuLargeItemHover_Adex a,
+.menuLinks_Adex .dxmMenuLargeItemHoverWithImage_Adex a,
+.menuLinks_Adex .dxmMenuLargeItemHoverWithPopOutImage_Adex a,
+.menuLinks_Adex .dxmMenuLargeItemHoverWithImageWithPopOutImage_Adex a,
+.menuLinks_Adex .dxmVerticalMenuLargeItemHover_Adex a,
+.menuLinks_Adex .dxmVerticalMenuLargeItemHoverWithImage_Adex a,
+.menuLinks_Adex .dxmVerticalMenuLargeItemHoverWithPopOutImage_Adex a,
+.menuLinks_Adex .dxmVerticalMenuLargeItemHoverWithImageWithPopOutImage_Adex a
+{
+	color: #F4921B!important;
+	text-decoration: underline;
+}
+
+.menuLinks_Adex .dxmMenuItemHover_Adex,
+.menuLinks_Adex .dxmMenuItemHoverWithImage_Adex,
+.menuLinks_Adex .dxmMenuItemHoverWithPopOutImage_Adex,
+.menuLinks_Adex .dxmMenuItemHoverWithImageWithPopOutImage_Adex, 
+.menuLinks_Adex .dxmVerticalMenuItemHover_Adex,
+.menuLinks_Adex .dxmVerticalMenuItemHoverWithImage_Adex,
+.menuLinks_Adex .dxmVerticalMenuItemHoverWithPopOutImage_Adex,
+.menuLinks_Adex .dxmVerticalMenuItemHoverWithImageWithPopOutImage_Adex, 
+.menuLinks_Adex .dxmMenuLargeItemHover_Adex,
+.menuLinks_Adex .dxmMenuLargeItemHoverWithImage_Adex,
+.menuLinks_Adex .dxmMenuLargeItemHoverWithPopOutImage_Adex,
+.menuLinks_Adex .dxmMenuLargeItemHoverWithImageWithPopOutImage_Adex, 
+.menuLinks_Adex .dxmVerticalMenuLargeItemHover_Adex,
+.menuLinks_Adex .dxmVerticalMenuLargeItemHoverWithImage_Adex,
+.menuLinks_Adex .dxmVerticalMenuLargeItemHoverWithPopOutImage_Adex,
+.menuLinks_Adex .dxmVerticalMenuLargeItemHoverWithImageWithPopOutImage_Adex
+{
+	background: none repeat scroll 0 0 transparent;
+	padding-right: 5px;
+	padding-left: 11px;
+	font-weight: normal;
+	vertical-align: middle;
+	cursor: pointer;
+	border-width: 0px;
+}
+
+.menuLinks_Adex .dxmMenuItem_Adex a,
+.menuLinks_Adex .dxmMenuItem_Adex a:visited,
+.menuLinks_Adex .dxmMenuItemWithImage_Adex a,
+.menuLinks_Adex .dxmMenuItemWithImage_Adex a:visited,
+.menuLinks_Adex .dxmMenuItemWithPopOutImage_Adex a,
+.menuLinks_Adex .dxmMenuItemWithPopOutImage_Adex a:visited,
+.menuLinks_Adex .dxmMenuItemWithImageWithPopOutImage_Adex a,
+.menuLinks_Adex .dxmMenuItemWithImageWithPopOutImage_Adex a:visited,
+.menuLinks_Adex .dxmVerticalMenuItem_Adex a,
+.menuLinks_Adex .dxmVerticalMenuItem_Adex a:visited,
+.menuLinks_Adex .dxmVerticalMenuItemWithImage_Adex a,
+.menuLinks_Adex .dxmVerticalMenuItemWithImage_Adex a:visited,
+.menuLinks_Adex .dxmVerticalMenuItemWithPopOutImage_Adex a,
+.menuLinks_Adex .dxmVerticalMenuItemWithPopOutImage_Adex a:visited,
+.menuLinks_Adex .dxmVerticalMenuItemWithImageWithPopOutImage_Adex a,
+.menuLinks_Adex .dxmVerticalMenuItemWithImageWithPopOutImage_Adex a:visited,
+.menuLinks_Adex .dxmMenuLargeItem_Adex a,
+.menuLinks_Adex .dxmMenuLargeItem_Adex a:visited,
+.menuLinks_Adex .dxmMenuLargeItemWithImage_Adex a,
+.menuLinks_Adex .dxmMenuLargeItemWithImage_Adex a:visited,
+.menuLinks_Adex .dxmMenuLargeItemWithPopOutImage_Adex a,
+.menuLinks_Adex .dxmMenuLargeItemWithPopOutImage_Adex a:visited,
+.menuLinks_Adex .dxmMenuLargeItemWithImageWithPopOutImage_Adex a,
+.menuLinks_Adex .dxmMenuLargeItemWithImageWithPopOutImage_Adex a:visited,
+.menuLinks_Adex .dxmVerticalMenuLargeItem_Adex a,
+.menuLinks_Adex .dxmVerticalMenuLargeItem_Adex a:visited,
+.menuLinks_Adex .dxmVerticalMenuLargeItemWithImage_Adex a,
+.menuLinks_Adex .dxmVerticalMenuLargeItemWithImage_Adex a:visited,
+.menuLinks_Adex .dxmVerticalMenuLargeItemWithPopOutImage_Adex a,
+.menuLinks_Adex .dxmVerticalMenuLargeItemWithPopOutImage_Adex a:visited,
+.menuLinks_Adex .dxmVerticalMenuLargeItemWithImageWithPopOutImage_Adex a,
+.menuLinks_Adex .dxmVerticalMenuLargeItemWithImageWithPopOutImage_Adex a:visited
+{
+	color: #7A9F0E;
+	text-decoration: underline;
+}
+
+.menuLinks_Adex .dxmMenuItem_Adex,
+.menuLinks_Adex .dxmMenuItemWithImage_Adex,
+.menuLinks_Adex .dxmMenuItemWithPopOutImage_Adex,
+.menuLinks_Adex .dxmMenuItemWithImageWithPopOutImage_Adex,
+.menuLinks_Adex .dxmVerticalMenuItem_Adex,
+.menuLinks_Adex .dxmVerticalMenuItemWithImage_Adex,
+.menuLinks_Adex .dxmVerticalMenuItemWithPopOutImage_Adex,
+.menuLinks_Adex .dxmVerticalMenuItemWithImageWithPopOutImage_Adex, 
+.menuLinks_Adex .dxmMenuLargeItem_Adex,
+.menuLinks_Adex .dxmMenuLargeItemWithImage_Adex,
+.menuLinks_Adex .dxmMenuLargeItemWithPopOutImage_Adex,
+.menuLinks_Adex .dxmMenuLargeItemWithImageWithPopOutImage_Adex,
+.menuLinks_Adex .dxmVerticalMenuLargeItem_Adex,
+.menuLinks_Adex .dxmVerticalMenuLargeItemWithImage_Adex,
+.menuLinks_Adex .dxmVerticalMenuLargeItemWithPopOutImage_Adex,
+.menuLinks_Adex .dxmVerticalMenuLargeItemWithImageWithPopOutImage_Adex
+{
+	font-weight: normal;
+	vertical-align: middle;
+	background: none;
+	padding: 0px 5px 0px 11px;
+	cursor: pointer;
+}
+/* --- ASPxMenu Lite skins for XAF --- */
+.dxmtb.menuLinks_Adex .dxm-item,
+.dxmtb.menuLinks_Adex .dxm-hovered,
+.dxmtb.menuLinks_Adex .dxm-disabled,
+.menuLinks_Adex.dxm-vertical .dxm-item,
+.menuLinks_Adex.dxm-vertical .dxm-hovered,
+.menuLinks_Adex.dxm-vertical .dxm-disabled
+{
+	border-style: none!important;
+	background: none!important;
+	padding: 1px!important;
+}
+.menuLinks_Adex .dxm-content,
+.menuLinks_Adex .dxm-hovered .dxm-content,
+.menuLinks_Adex .dxm-disabled .dxm-content
+{
+	padding-top: 4px!important;
+	padding-bottom: 0px!important;
+}
+.menuLinks_Adex .dxm-popOut,
+.menuLinks_Adex .dxm-hovered .dxm-popOut,
+.menuLinks_Adex .dxm-disabled .dxm-popOut
+{
+	padding: 7px 5px 3px 3px!important;
+	border-left-style: none!important;
+}
+.menuLinks_Adex.dxm-vertical .dxm-dropDownMode .dxm-popOut
+{
+	padding-top: 5px!important;
+	padding-right: 4px!important;
+}
+.menuLinks_Adex .dxm-image,
+.menuLinks_Adex .dxm-hovered .dxm-image,
+.menuLinks_Adex .dxm-disabled .dxm-image
+{
+	vertical-align: text-top;
+	display: block;
+	border-style: none;
+	float: left;
+}
+.dxmLite_Adex .menuLinks_Adex .dxm-content a.dx 
+{
+	color: #7A9F0E;
+	text-decoration: underline;
+}
+.dxmLite_Adex .menuLinks_Adex .dxm-hovered .dxm-content a.dx 
+{
+	color: #F4921B;
+}
+.menuLinks_Adex .dxm-hasText .dxm-image
+{
+	margin-right: 5px!important;
+}
+.menuLinks_Adex .dxm-content
+{
+	padding-left: 5px!important;
+}
+.menuLinks_Adex .dxm-hasText.dxm-content
+{
+	padding-left: 5px!important;
+}
+.menuLinks_Adex .dxm-noImage .dxm-content,
+.menuLinks_Adex .dxm-noImages .dxm-content
+{
+	padding-left: 5px!important;
+}
+.menuLinks_Adex .dxm-dropDownMode .dxm-content 
+{
+	padding-left: 5px!important;
+	padding-right: 12px!important;
+}
+.menuLinks_Adex .dxm-dropDownMode.dxm-noImage .dxm-content,
+.menuLinks_Adex .dxm-noImages .dxm-dropDownMode .dxm-content
+{
+	padding-left: 6px!important;
+}
+.menuLinks_Adex.dxm-vertical .dxm-content,
+.menuLinks_Adex.dxm-vertical .dxm-dropDownMode .dxm-content 
+{
+	padding-left: 10px!important;
+}
+.menuLinks_Adex.dxm-vertical .dxm-noImage .dxm-content,
+.menuLinks_Adex.dxm-vertical .dxm-noImages .dxm-content
+{
+	padding-left: 34px!important;
+}
+.dxmLite_Adex .menuLinks_Adex .dxm-disabled .dxm-content a.dx
+{
+	color: #cbdca2;
+	cursor: default!important;
+}
+
+
+.menuButtons_Adex .dxm-content,
+.menuButtons_Adex .dxm-hovered .dxm-content,
+.menuButtons_Adex .dxm-disabled .dxm-content
+{
+	padding-top: 2px!important;
+	padding-bottom: 1px!important;
+}
+.menuButtons_Adex .dxm-noImages .dxm-content,
+.menuButtons_Adex .dxm-noImage .dxm-content,
+.menuButtons_Adex .dxm-noImage .dxm-hovered .dxm-content,
+.menuButtons_Adex .dxm-noImage .dxm-disabled .dxm-content
+{
+	padding-top: 2px!important;
+	padding-bottom: 3px!important;
+}
+.menuButtons_Adex .dxm-content
+{
+	padding-left: 11px!important;
+}
+.menuButtons_Adex.dxm-vertical .dxm-noImage .dxm-content,
+.menuButtons_Adex.dxm-vertical .dxm-noImages .dxm-content
+{
+	padding-left: 13px!important;
+}
+.dxm-horizontal.menuButtons_Adex .dxm-content
+{
+	padding-right: 10px!important;
+}
+.dxm-horizontal.menuButtons_Adex .dxm-dropDownMode .dxm-content
+{
+	padding-right: 3px!important;
+}
+.dxm-horizontal.menuButtons_Adex .dxm-content.dxm-hasText .dxm-image 
+{
+	margin-right: 10px!important;
+}
+.dxm-horizontal.menuButtons_Adex .dxm-content .dxm-image 
+{
+	margin-right: 0px!important;
+}
+.menuButtons_Adex.dxm-vertical .dxm-content .dxm-image 
+{
+	margin-right: 8px!important;
+}
+.dxm-horizontal.menuButtons_Adex .dxm-popOut,
+.dxm-horizontal.menuButtons_Adex .dxm-disabled .dxm-popOut
+{
+	padding: 5px 10px 7px 12px!important;
+}
+.dxm-horizontal.menuButtons_Adex .dxm-hovered .dxm-popOut
+{
+	padding-left: 11px!important;
+}
+.menuButtons_Adex.dxm-vertical .dxm-popOut,
+.menuButtons_Adex.dxm-vertical .dxm-hovered .dxm-popOut,
+.menuButtons_Adex.dxm-vertical .dxm-disabled .dxm-popOut
+{
+	padding-left: 11px!important;
+	padding-right: 10px!important;
+}
+.dxm-horizontal.menuButtons_Adex,
+.dxm-horizontal.menuButtons_Adex .dxm-item,
+.dxm-horizontal.menuButtons_Adex .dxm-hovered,
+.dxm-horizontal.menuButtons_Adex li.dxm-disabled
+{
+	padding: 0px 5px 0px 0px!important;
+	border-style: none!important;
+	background: none!important;
+}
+.dxm-horizontal.menuButtons_Adex .dxm-item .dxm-content,
+.dxm-horizontal.menuButtons_Adex .dxm-item .dxm-popOut,
+.menuButtons_Adex.dxm-vertical .dxm-item
+{
+	color: #000000;
+	border: 1px solid #AFC185;
+	background-color: #E5EECF;
+}
+.dxmLite_Adex .dxm-horizontal.menuButtons_Adex .dxm-hovered.dxm-dropDownMode .dxm-popOut,
+.dxm-horizontal.menuButtons_Adex .dxm-hovered .dxm-content,
+.dxm-horizontal.menuButtons_Adex .dxm-hovered .dxm-popOut,
+.menuButtons_Adex.dxm-vertical .dxm-hovered
+{
+	color: #000000!important;
+	border: 1px solid #AFC185;
+	background-color: #F8FCF1!important;
+}
+.menuButtons_Adex .dxm-hovered .dxm-popOut
+{
+	border-left: 1px solid #AFC185!important;
+}
+.dxm-horizontal.menuButtons_Adex .dxm-disabled .dxm-content,
+.dxm-horizontal.menuButtons_Adex .dxm-disabled .dxm-popOut,
+.menuButtons_Adex.dxm-vertical .dxm-disabled
+{
+	border-color: #cbd7b0!important;
+	background-color: #e5eecf!important;
+	color: #b5c58f!important;
+	cursor: default!important;
+}
+.menuButtons_Adex .dxm-disabled a.dx
+{
+	color: #b5c58f!important;
+}
+.dxm-horizontal.menuButtons_Adex .dxm-item .dxm-popOut,
+.dxm-horizontal.menuButtons_Adex .dxm-disabled .dxm-popOut
+{
+	border-left-width: 0px;
+}
+.dxm-horizontal.menuButtons_Adex .dxm-dropDownMode.dxm-item .dxm-content,
+.dxm-horizontal.menuButtons_Adex .dxm-dropDownMode.dxm-hovered .dxm-content,
+.dxm-horizontal.menuButtons_Adex .dxm-dropDownMode.dxm-disabled .dxm-content,
+.dxm-horizontal.menuButtons_Adex .dxm-subMenu.dxm-item .dxm-content,
+.dxm-horizontal.menuButtons_Adex .dxm-subMenu.dxm-hovered .dxm-content,
+.dxm-horizontal.menuButtons_Adex .dxm-subMenu.dxm-disabled .dxm-content
+{
+	border-right-width: 0px!important;
+	padding-right: 4px!important;
+}
+.menuButtons_Adex .dxm-subMenu .dxm-popOut,
+.menuButtons_Adex .dxm-subMenu.dxm-hovered .dxm-popOut
+{
+	border-left-width: 0px!important;
+}
+.dxm-horizontal.menuButtons_Adex .dxm-subMenu .dxm-popOut,
+.dxm-horizontal.menuButtons_Adex .dxm-subMenu.dxm-hovered .dxm-popOut
+{
+	padding-left: 0px!important;
+}
+
+/* -- ASPxTreeView -- */
+.dxtvControl_Adex
+{
+	float: left;
+}
+.dxtvControl_Adex li 
+{
+	font: 12px Tahoma;
+	overflow-y: hidden;
+}
+
+.dxtvControl_Adex ul 
+{
+	list-style-type: none;
+	margin: 0;
+	padding: 0;
+	overflow-y: hidden;
+}
+
+.dxtvControl_Adex a 
+{
+	text-decoration: none;
+	color: Black;
+}
+
+.dxtvControl_Adex .dxtv-ln
+{
+	background: url('tvLine_new.png') repeat-y;
+	vertical-align: top;
+}
+
+.dxtvControl_Adex .dxtv-nd
+{
+	margin-top: 1px;
+	float: left;
+	padding: 1px;
+	cursor: pointer;
+	display: block;
+	text-decoration: none;
+	color: Black;
+	outline: 0 none;
+	background-color: transparent;
+}
+
+.dxtvControl_Adex .dxtv-elbNoLn,
+.dxtvControl_Adex .dxtv-elb
+{
+	width: 26px;
+	height: 21px;
+	vertical-align: top;
+	float: left;
+}
+
+.dxtvControl_Adex .dxtv-elb
+{
+	background: url('tvElbow_new.png') no-repeat;
+}
+
+.dxtvControl_Adex .dxtv-btn 
+{
+	margin-left: 10px;
+	margin-top: 5px;
+	cursor: pointer;
+}
+
+.dxtvControl_Adex .dxtv-subnd 
+{
+	margin-left: 22px;
+}
+
+.dxtvControl_Adex .dxtv-ndImg 
+{
+	padding: 4px 0px 3px 5px;
+	float: left;
+	vertical-align: middle;
+	cursor: pointer;
+}
+
+.dxtvControl_Adex .dxtv-ndTxt 
+{
+	padding: 4px;
+	float: left;
+	white-space: nowrap;
+	vertical-align: middle;
+	cursor: pointer;
+}
+
+.dxtvControl_Adex .dxtv-ndChk
+{
+	padding: 0;
+	float: left;
+	vertical-align: middle;
+	cursor: default;
+	margin: 4px 3px 3px 6px;
+	*margin: 4px 0 0 6px;
+}
+  
+.dxtvControl_Adex .dxtv-ndTmpl
+{
+	float: left;
+	white-space: nowrap;
+}
+
+.dxtvControl_Adex .dxtv-ndSel,
+.dxtvControl_Adex .dxtv-ndHov
+{
+	border: 1px solid #C4D3A0;
+	padding: 0;
+}
+
+.dxtvControl_Adex .dxtv-ndSel
+{
+	background-color: #DCE6C3;
+	cursor: default;
+}
+
+.dxtv-ndSel .dxtv-ndTxt,
+.dxtv-ndSel .dxtv-ndImg
+{
+	cursor: default;
+}
+
+.dxtvControl_Adex .dxtv-ndHov 
+{
+	background-color: #F8FCF1;
+	cursor: pointer;
+}
+
+.dxtv-ndHov .dxtv-ndTxt,
+.dxtv-ndHov .dxtv-ndImg
+{
+	cursor: pointer;
+}
+
+.dxtvControl_Adex .dxtv-clr,
+.dxtvControl_Adex .dxtv-clrIE7
+{
+	clear: both;
+	font-size: 0;
+	height: 0;
+	display: block;
+	visibility: hidden;
+	width: 0;
+} 
+
+.dxtvControl_Adex .dxtv-clr
+{
+	line-height: 0;
+}
+
+.dxtvControl_Adex.dxtvRtl,
+.dxtvControl_Adex.dxtvRtl .dxtv-nd, 
+.dxtvControl_Adex.dxtvRtl .dxtv-elbNoLn,
+.dxtvControl_Adex.dxtvRtl .dxtv-elb,
+.dxtvControl_Adex.dxtvRtl .dxtv-ndTxt, 
+.dxtvControl_Adex.dxtvRtl .dxtv-ndImg, 
+.dxtvControl_Adex.dxtvRtl .dxtv-ndChk,
+.dxtvControl_Adex.dxtvRtl .dxtv-ndTmpl
+{
+	float: right;
+}
+
+.dxtvControl_Adex.dxtvRtl .dxtv-elb,
+.dxtvControl_Adex.dxtvRtl .dxtv-ln 
+{
+	background-position: right top;
+}
+
+.dxtvControl_Adex.dxtvRtl .dxtv-elb
+{
+	background-image: url('tvElbowRtl.gif');
+}
+
+.dxtvControl_Adex.dxtvRtl .dxtv-btn 
+{
+	margin: 5px 10px 0 0;
+}
+
+.dxtvControl_Adex.dxtvRtl .dxtv-subnd 
+{
+	margin: 0 22px 0 0;
+}
+
+.dxtvControl_Adex.dxtvRtl .dxtv-ndImg 
+{
+	padding: 4px 5px 3px 0px;
+}
+
+.dxtvControl_Adex.dxtvRtl .dxtv-ndChk
+{
+	margin: 4px 6px 3px 3px;
+	*margin: 4px 6px 0 0;
+}
+
+.dxtvControl_Adex.dxtvRtl.OperaRtlFix .dxtv-btn
+{
+	margin: 5px 10px 0 0;
+}
+
+.dxtvControl_Adex.dxtvRtl.OperaRtlFix .dxtv-subnd 
+{
+	overflow-x: hidden;
+}
+
+
+.dxtvDisabled_Adex,
+.dxtvControl_Adex .dxtvDisabled_Adex,
+.dxtvDisabled_Adex a,
+.dxtvDisabled_Adex .dxtv-ndTxt,
+.dxtvDisabled_Adex .dxtv-ndImg,
+.dxtvDisabled_Adex .dxtv-btn,
+.dxtvDisabled_Adex .dxtv-nd
+{
+	color: #CBDCA2;
+	cursor: default;
+} 
+
+.dxtvLoadingPanelWithContent_Adex
+{
+	font: 12px Tahoma;
+	color: #303030;
+	border: 1px solid #9BC424;
+	background-color: White;
+}
+.dxtvLoadingPanelWithContent_Adex td.dx
+{
+	white-space: nowrap;
+	text-align: center;
+	padding: 12px;
+}
+
+/* ASPxFileManager */
+.dxfmControl_Adex 
+{
+	font: 12px Tahoma;
+	outline: 0px;
+}
+.dxfmDisabled_Adex
+{
+	color: #ACACAC;
+}
+
+/* FileManager - Splitter */
+.dxfmControl_Adex .dxsplControl_Adex
+{
+	border-width: 1px;
+	border-color: #D3E4A6;
+}
+.dxfmControl_Adex .dxsplPane_Adex
+{
+	border-width: 0px;
+	background-color: White;
+}
+.dxfmControl_Adex .dxsplLCC 
+{
+	outline-width: 0px;
+	padding: 4px;
+}
+.dxfmControl_Adex.dxfm-dst .dxsplVSeparator_Adex
+{
+	width: 3px;
+	background: url('fmSplitterSeparator.gif') repeat-y right;
+	border-width: 0px;
+}
+.dxfmControl_Adex.dxfm-dst.dxfm-rtl .dxsplVSeparator_Adex
+{
+	background-position-x: left;
+}
+.dxfmControl_Adex.dxfm-tch .dxsplVSeparator_Adex
+{
+	border-width: 0 1px;
+	border-color: #D3E4A6;
+}
+.dxfmControl_Adex .dxsplHSeparator_Adex
+{
+	border-width: 0px;
+	background: #D3E4A6 none;
+}
+
+/* FileManager - TreeView */
+.dxfmControl_Adex .dxtvControl_Adex 
+{
+	margin-left: -5px;
+}
+.dxfmControl_Adex .dxtvControl_Adex .dxtv-nd .dxtv-ndTxt 
+{
+	padding-left: 1px;
+}
+.dxfmControl_Adex .dxtvControl_Adex .dxtv-nd 
+{
+	padding-left: 3px;
+	margin-bottom: 0px;
+}
+.dxfmControl_Adex .dxtvControl_Adex .dxfm-folderSI
+{
+	border: 1px dotted #888888;
+	padding: 0px 0px 0px 2px;
+}
+.dxfmControl_Adex .dxtvControl_Adex .dxtv-ndHov
+{
+	padding-left: 2px;
+}
+.dxfmControl_Adex .dxtvControl_Adex .dxtv-ndSel
+{
+	padding-left: 2px;
+}
+.dxfmControl_Adex .dxtvControl_Adex .dxtv-ndImg
+{
+	padding: 0px;
+	margin-right: 3px;
+	margin-top: 2px;
+}
+
+/* FileManager - File */
+.dxfmControl_Adex .dxfm-file 
+{
+	float: left;
+	text-align: center;
+	cursor: pointer;
+	white-space: nowrap;
+	padding: 5px;
+	margin: 5px;
+}
+.dxfmControl_Adex.dxfm-rtl .dxfm-file 
+{
+	float: right;
+}
+.dxfmDisabled_Adex .dxfm-file
+{
+	cursor: default;
+}
+.dxfmControl_Adex .dxfm-fileSI
+{
+	border: 1px dotted #888888;
+}
+.dxfmControl_Adex .dxfm-fileSA
+{
+	border: 1px solid #888888;
+}
+.dxfmControl_Adex .dxfm-fileH
+{
+	border: 1px solid #C4D3A0;
+}
+.dxfmControl_Adex .dxfm-fileSA
+{
+	background-color: #DCE6C3;
+	border: 1px solid #C4D3A0;
+}
+.dxfmControl_Adex .dxfm-fileH
+{
+	background-color: #F8FCF1;
+}
+.dxfmControl_Adex .dxfm-content
+{
+	overflow: hidden;
+}
+.dxfmControl_Adex .dxfm-content div
+{
+	overflow: hidden;
+	width: 100%;
+	white-space: nowrap;
+	text-overflow: ellipsis;
+	-o-text-overflow: ellipsis;
+}
+.dxfmControl_Adex .dxfm-content div
+{
+	height: 18px;
+}
+.dxfmControl_Adex .dxfm-content .dxfm-highlight
+{
+	background-color: #F4BD17;
+	background-repeat: repeat;
+	color: #333333;
+	font-weight: bold;
+}
+
+/* FileManager - Toolbar */
+.dxfmControl_Adex .dxfm-toolbar
+{
+	background-color: #D3E4A6;
+	background-repeat: repeat-x;
+	background-position: top left;
+}
+.dxfmControl_Adex .dxfm-toolbar.dxsplPane_Adex table.dxfm
+{
+	width: 100%;
+}
+.dxfmControl_Adex .dxfm-toolbar.dxsplPane_Adex .dxfm-filter
+{
+	text-align: right;
+	vertical-align: top;
+	white-space: nowrap;
+}
+.dxfmControl_Adex.dxfm-rtl .dxfm-toolbar.dxsplPane_Adex .dxfm-filter
+{
+	text-align: left;
+}
+.dxfmControl_Adex .dxfm-toolbar.dxsplPane_Adex .dxfm-filter input
+{
+	border: 1px solid #AFC185;
+	margin: 4px 4px 0px 3px;
+	width: 130px;
+	height: 16px;
+	font: 12px Tahoma;
+}
+.dxfmControl_Adex .dxfm-toolbar.dxsplPane_Adex .dxfm-path input
+{
+	border: 1px solid #AFC185;
+	width: 230px;
+	height: 16px;
+	font: 12px Tahoma;
+}
+
+/* FileManager - Toolbar - Light */
+.dxfmControl_Adex .dxfm-toolbar .dxsplLCC 
+{
+	padding: 5px;
+}
+.dxfmControl_Adex .dxfm-toolbar .dxmLite_Adex .dxm-main
+{
+	margin-top: 1px;
+	border-width: 0px;
+	background: transparent none;
+}
+.dxfmControl_Adex .dxfm-toolbar .dxmLite_Adex .dxm-horizontal.dxmtb .dxm-separator 
+{
+	margin: 0px 11px;
+}
+.dxfmControl_Adex .dxfm-toolbar .dxmLite_Adex .dxfm-path 
+{
+	padding-left: 0px;
+}
+.dxfmControl_Adex .dxfm-toolbar .dxmLite_Adex .dxfm-path input
+{
+	margin: 1px 8px 0px 4px;
+}
+.dxfmControl_Adex.dxfm-rtl .dxfm-toolbar .dxmLite_Adex .dxfm-path input
+{
+	margin: 1px 4px 0px 8px;
+}
+.dxfmControl_Adex .dxfm-toolbar .dxmLite_Adex .dxm-item .dxm-content 
+{
+	padding-top: 4px;
+}
+.dxfmControl_Adex .dxfm-toolbar .dxmLite_Adex .dxm-item .dxm-content .dxm-image 
+{
+	margin: 0px;
+}
+
+/* FileManager - Toolbar - Classic */
+.dxfmControl_Adex .dxfm-toolbar .dxmMenu_Adex
+{
+	border-width: 0px;
+	background: transparent none;
+	padding-top: 2px;
+	padding-left: 3px;
+	display: inline-block;
+}
+.dxfmControl_Adex .dxfm-toolbar .dxmMenu_Adex .dxmMenuSeparator_Adex 
+{
+	padding: 0px 11px;
+}
+.dxfmControl_Adex .dxfm-toolbar .dxmMenu_Adex .dxmMenuItemSeparatorSpacing_Adex 
+{
+	width: 11px;
+}
+.dxfmControl_Adex .dxfm-toolbar .dxmMenu_Adex .dxmMenuItemSpacing_Adex 
+{
+	width: 4px;
+	display: block;
+}
+.dxfmControl_Adex .dxfm-toolbar .dxmMenu_Adex .dxmMenuItem_Adex.dxfm-path 
+{
+	padding-right: 0px;
+	padding-left: 1px;
+	padding-top: 2px;
+}
+.dxfmControl_Adex .dxfm-toolbar .dxmMenu_Adex .dxmMenuItem_Adex
+{
+	padding-top: 1px;
+	padding-left: 3px;
+	background: transparent none;
+}
+.dxfmControl_Adex .dxfm-toolbar .dxmMenu_Adex .dxmMenuItemWithImage_Adex
+{
+	background: transparent none;
+	padding-top: 4px;
+}
+.dxfmControl_Adex .dxfm-toolbar .dxmMenu_Adex .dxmMenuItemHoverWithImage_Adex
+{
+	background-color: #F4BD17;
+}
+.dxfmControl_Adex .dxfm-toolbar .dxmMenu_Adex .dxfm-path input
+{
+	margin: 0px 8px 0px 4px;
+}
+.dxfmControl_Adex.dxfm-rtl .dxfm-toolbar .dxmMenu_Adex .dxfm-path input
+{
+	margin: 0px 4px 0px 8px;
+}
+
+/* FileManager - UploadPanel */
+.dxfmControl_Adex .dxfm-uploadPanel 
+{
+	background-color: #9CC525;
+	text-align: right;
+}
+.dxfmControl_Adex.dxfm-rtl .dxfm-uploadPanel 
+{
+	text-align: left;
+}
+.dxfmControl_Adex .dxfm-uploadPanel.dxsplPane_Adex table.dxfm-uploadPanelTable
+{
+	display: inline-block;
+	margin-right: 5px;
+	margin-top: 1px;
+}
+.dxfmControl_Adex .dxfm-uploadPanel.dxsplPane_Adex table.dxfm-uploadPanelTable .dxucControl_Adex 
+{
+	margin-right: 10px;
+	margin-top: 4px;
+}
+.dxfmControl_Adex.dxfm-rtl .dxfm-uploadPanel.dxsplPane_Adex table.dxfm-uploadPanelTable .dxucControl_Adex
+{
+	margin-right: 0px;
+	margin-left: 10px;
+}
+.dxfmControl_Adex .dxfm-uploadPanel.dxsplPane_Adex table.dxfm-uploadPanelTable td.dxfm-uploadPanelTableBCell a 
+{
+	color: black;
+}
+.dxfmControl_Adex .dxfm-uploadPanel.dxsplPane_Adex table.dxfm-uploadPanelTable td.dxfm-uploadPanelTableBCell a.dxfm-uploadDisable 
+{
+	color: #777777;
+	text-decoration: none;
+	cursor: default;
+}
+.dxfmControl_Adex .dxfm-uploadPanel.dxsplPane_Adex .dxucTextBox_Adex 
+{
+	padding: 0px 2px;
+}
+.dxfmControl_Adex .dxfm-uploadPanel.dxsplPane_Adex .dxucBrowseButton_Adex 
+{
+	padding: 2px 8px 3px;
+}
+.dxfmControl_Adex .dxfm-uploadPanel.dxsplPane_Adex .dxucBrowseButton_Adex.dxbf 
+{
+	padding: 2px 7px 3px;
+}
+.dxfmControl_Adex .dxfm-uploadPanel.dxsplPane_Adex .dxucSilverlightPluginLinkPanel_Adex 
+{
+	margin-top: -8px;
+}
+
+/* FileManager - Create, Rename input */
+.dxfmControl_Adex .dxfm-cInput,
+.dxfmControl_Adex .dxfm-rInput
+{
+	border: 1px solid #AFC185;
+	padding: 1px;
+	font: 12px Tahoma;
+	outline-width: 0px;
+	margin: 0px;
+}
+
+/* FileManager - LoadingPanel */
+.dxfmControl_Adex .dxfmLoadingPanel_Adex 
+{
+	background-color: white;
+	border: 1px solid #9F9F9F;
+	color: #303030;
+	font: 12px Tahoma;
+}
+.dxfmControl_Adex .dxfmLoadingPanel_Adex td.dx 
+{
+	padding: 7px 10px;
+	text-align: center;
+	white-space: nowrap;
+}
+
+/* FileManager - Move PopupControl */
+.dxfmControl_Adex .dxpcContentPaddings_Adex 
+{
+	padding: 5px 0px 0px;
+	background-color: White;
+}
+.dxfmControl_Adex .dxpcContent_Adex .dxfm-mpFoldersC 
+{
+	overflow: auto;
+	padding: 0px 0px 20px 5px;
+}
+.dxfmControl_Adex .dxpcContent_Adex .dxfm-mpButtonC
+{
+	margin-top: 20px;
+	border-top: 1px solid White;
+	text-align: right;
+	background-color: #9CC525;
+	padding: 10px 15px 10px 10px;
+}
+.dxfmControl_Adex .dxpcContent_Adex .dxfm-mpButtonC a 
+{
+	margin-left: 12px;
+	color: #1B3F91;
+}
+
+/* Removes flicking in iOS Safari*/
+.dxfmControl_Adex,
+.dxnbGroupHeader_Adex,
+.dxnbGroupHeaderCollapsed_Adex,
+.dxnbGroupContent_Adex > TABLE > TBODY > TR,
+.dxtcTab_Adex,
+.dxtcActiveTab_Adex,
+.dxtv-nd_Adex
+{
+	-webkit-tap-highlight-color: rgba(0,0,0,0);
+}

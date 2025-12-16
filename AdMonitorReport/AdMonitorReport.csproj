@@ -1,0 +1,925 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>
+    </ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{16B6388E-AAD8-47EF-98CE-35D172904EEF}</ProjectGuid>
+    <ProjectTypeGuids>{349c5851-65df-11da-9384-00065b846f21};{fae04ec0-301f-11d3-bf4b-00c04f79efbc}</ProjectTypeGuids>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>AdMonitorReport</RootNamespace>
+    <AssemblyName>AdMonitorReport</AssemblyName>
+    <TargetFrameworkVersion>v4.0</TargetFrameworkVersion>
+    <FileUpgradeFlags>
+    </FileUpgradeFlags>
+    <UpgradeBackupLocation>
+    </UpgradeBackupLocation>
+    <OldToolsVersion>4.0</OldToolsVersion>
+    <UseIISExpress>false</UseIISExpress>
+    <IISExpressSSLPort />
+    <IISExpressAnonymousAuthentication />
+    <IISExpressWindowsAuthentication />
+    <IISExpressUseClassicPipelineMode />
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Adex">
+      <HintPath>..\Theme\Adex.dll</HintPath>
+    </Reference>
+    <Reference Include="DevExpress.BonusSkins.v12.1, Version=12.1.6.0, Culture=neutral, PublicKeyToken=95fc6c5621878f0a, processorArchitecture=MSIL">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DevExpress.Charts.v12.1.Core, Version=12.1.6.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DevExpress.Data.v12.1, Version=12.1.6.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DevExpress.PivotGrid.v12.1.Core, Version=12.1.6.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DevExpress.Printing.v12.1.Core, Version=12.1.6.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DevExpress.SpellChecker.v12.1.Core, Version=12.1.6.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DevExpress.Utils.v12.1, Version=12.1.6.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DevExpress.Web.ASPxEditors.v12.1, Version=12.1.6.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DevExpress.Web.ASPxGauges.v12.1, Version=12.1.6.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DevExpress.Web.ASPxGridView.v12.1, Version=12.1.6.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DevExpress.Web.ASPxGridView.v12.1.Export, Version=12.1.6.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DevExpress.Web.ASPxHtmlEditor.v12.1, Version=12.1.6.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DevExpress.Web.ASPxPivotGrid.v12.1, Version=12.1.6.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DevExpress.Web.ASPxPivotGrid.v12.1.Export, Version=12.1.6.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DevExpress.Web.ASPxScheduler.v12.1, Version=12.1.6.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DevExpress.Web.ASPxSpellChecker.v12.1, Version=12.1.6.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DevExpress.Web.ASPxThemes.v12.1, Version=12.1.6.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DevExpress.Web.ASPxTreeList.v12.1, Version=12.1.6.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DevExpress.Web.ASPxTreeList.v12.1.Export, Version=12.1.6.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DevExpress.Web.v12.1, Version=12.1.6.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DevExpress.XtraCharts.v12.1, Version=12.1.6.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DevExpress.XtraCharts.v12.1.Design, Version=12.1.6.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DevExpress.XtraCharts.v12.1.Extensions, Version=12.1.6.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DevExpress.XtraCharts.v12.1.UI, Version=12.1.6.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DevExpress.XtraCharts.v12.1.Web, Version=12.1.6.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DevExpress.XtraCharts.v12.1.Web.Design, Version=12.1.6.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DevExpress.XtraEditors.v12.1, Version=12.1.6.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DevExpress.XtraPivotGrid.v12.1, Version=12.1.6.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DevExpress.XtraPrinting.v12.1, Version=12.1.6.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DevExpress.XtraReports.v12.1.Extensions, Version=12.1.6.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DevExpress.XtraReports.v12.1, Version=12.1.6.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DevExpress.XtraReports.v12.1.Web, Version=12.1.6.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DevExpress.XtraScheduler.v12.1.Core, Version=12.1.6.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="DevExpress.XtraTreeList.v12.1, Version=12.1.6.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a, processorArchitecture=MSIL">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="System.Data.Entity" />
+    <Reference Include="System.Data.Linq" />
+    <Reference Include="System.Runtime.Serialization" />
+    <Reference Include="System.Security" />
+    <Reference Include="System.Web.DataVisualization" />
+    <Reference Include="System.Web.Extensions" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Web.Services" />
+    <Reference Include="System.EnterpriseServices" />
+    <Reference Include="System.Web.DynamicData" />
+    <Reference Include="System.Web.Entity" />
+    <Reference Include="System.Web.ApplicationServices" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="Account\ChangePassword.aspx" />
+    <Content Include="Account\ChangePasswordSuccess.aspx" />
+    <Content Include="Account\Login.aspx" />
+    <Content Include="Account\Profile.aspx" />
+    <Content Include="Account\Register.aspx" />
+    <Content Include="App_Themes\Adex\Chart\Loading.gif" />
+    <Content Include="App_Themes\Adex\Chart\styles.css" />
+    <Content Include="App_Themes\Adex\Editors\edtCalendarBack.gif" />
+    <Content Include="App_Themes\Adex\Editors\edtCalendarButtonBack.gif" />
+    <Content Include="App_Themes\Adex\Editors\edtDropDownBack.gif" />
+    <Content Include="App_Themes\Adex\Editors\edtDropDownBack.jpg" />
+    <Content Include="App_Themes\Adex\Editors\edtDropDownBackDis.gif" />
+    <Content Include="App_Themes\Adex\Editors\edtDropDownButtonHoverBack.gif" />
+    <Content Include="App_Themes\Adex\Editors\edtTrackBarBarHighlightH.gif" />
+    <Content Include="App_Themes\Adex\Editors\edtTrackBarBarHighlightV.gif" />
+    <Content Include="App_Themes\Adex\Editors\edtTrackBarDoubleLargeTickH.gif" />
+    <Content Include="App_Themes\Adex\Editors\edtTrackBarDoubleLargeTickV.gif" />
+    <Content Include="App_Themes\Adex\Editors\edtTrackBarDoubleSmallTickH.gif" />
+    <Content Include="App_Themes\Adex\Editors\edtTrackBarDoubleSmallTickV.gif" />
+    <Content Include="App_Themes\Adex\Editors\edtTrackBarLargeTickH.gif" />
+    <Content Include="App_Themes\Adex\Editors\edtTrackBarLargeTickV.gif" />
+    <Content Include="App_Themes\Adex\Editors\edtTrackBarSmallTickH.gif" />
+    <Content Include="App_Themes\Adex\Editors\edtTrackBarSmallTickV.gif" />
+    <Content Include="App_Themes\Adex\Editors\edtTrackBarTrackH.gif" />
+    <Content Include="App_Themes\Adex\Editors\edtTrackBarTrackV.gif" />
+    <Content Include="App_Themes\Adex\Editors\Loading.gif" />
+    <Content Include="App_Themes\Adex\Editors\sprite.css" />
+    <Content Include="App_Themes\Adex\Editors\sprite.gif" />
+    <Content Include="App_Themes\Adex\Editors\sprite.png" />
+    <Content Include="App_Themes\Adex\Editors\styles.css" />
+    <Content Include="App_Themes\Adex\GridView\gvLoadingOnStatusBar.gif" />
+    <Content Include="App_Themes\Adex\GridView\Loading.gif" />
+    <Content Include="App_Themes\Adex\GridView\sprite.css" />
+    <Content Include="App_Themes\Adex\GridView\sprite.gif" />
+    <Content Include="App_Themes\Adex\GridView\sprite.png" />
+    <Content Include="App_Themes\Adex\GridView\styles.css" />
+    <Content Include="App_Themes\Adex\HtmlEditor\Loading.gif" />
+    <Content Include="App_Themes\Adex\HtmlEditor\sprite.css" />
+    <Content Include="App_Themes\Adex\HtmlEditor\sprite.gif" />
+    <Content Include="App_Themes\Adex\HtmlEditor\sprite.png" />
+    <Content Include="App_Themes\Adex\HtmlEditor\styles.css" />
+    <Content Include="App_Themes\Adex\PivotGrid\CustomizationTreeNodeImages.gif" />
+    <Content Include="App_Themes\Adex\PivotGrid\CustomizationTreeNodeImages.png" />
+    <Content Include="App_Themes\Adex\PivotGrid\FLsprite.gif" />
+    <Content Include="App_Themes\Adex\PivotGrid\FLsprite.png" />
+    <Content Include="App_Themes\Adex\PivotGrid\Loading.gif" />
+    <Content Include="App_Themes\Adex\PivotGrid\pcHeaderBack.gif" />
+    <Content Include="App_Themes\Adex\PivotGrid\sprite.css" />
+    <Content Include="App_Themes\Adex\PivotGrid\sprite.gif" />
+    <Content Include="App_Themes\Adex\PivotGrid\sprite.png" />
+    <Content Include="App_Themes\Adex\PivotGrid\sprite_new.png" />
+    <Content Include="App_Themes\Adex\PivotGrid\styles.css" />
+    <Content Include="App_Themes\Adex\PivotGrid\tvNodeLoading.gif" />
+    <Content Include="App_Themes\Adex\Scheduler\CssImages\ButtonBack.gif" />
+    <Content Include="App_Themes\Adex\Scheduler\CssImages\ButtonBackHover.gif" />
+    <Content Include="App_Themes\Adex\Scheduler\CssImages\ViewSelectorButtonBack.gif" />
+    <Content Include="App_Themes\Adex\Scheduler\CssImages\ViewSelectorButtonCheckedBack.gif" />
+    <Content Include="App_Themes\Adex\Scheduler\CssImages\ViewSelectorButtonHoverBack.gif" />
+    <Content Include="App_Themes\Adex\Scheduler\Loading.gif" />
+    <Content Include="App_Themes\Adex\Scheduler\sprite.css" />
+    <Content Include="App_Themes\Adex\Scheduler\sprite.gif" />
+    <Content Include="App_Themes\Adex\Scheduler\sprite.png" />
+    <Content Include="App_Themes\Adex\Scheduler\styles.css" />
+    <Content Include="App_Themes\Adex\SpellChecker\Loading.gif" />
+    <Content Include="App_Themes\Adex\SpellChecker\scErrorUnderline.gif" />
+    <Content Include="App_Themes\Adex\SpellChecker\styles.css" />
+    <Content Include="App_Themes\Adex\TreeList\CssImages\TreeLineFirst.gif" />
+    <Content Include="App_Themes\Adex\TreeList\CssImages\TreeLineFirstRtl.gif" />
+    <Content Include="App_Themes\Adex\TreeList\CssImages\TreeLineLast.gif" />
+    <Content Include="App_Themes\Adex\TreeList\CssImages\TreeLineLastRtl.gif" />
+    <Content Include="App_Themes\Adex\TreeList\CssImages\TreeLineMiddle.gif" />
+    <Content Include="App_Themes\Adex\TreeList\CssImages\TreeLineMiddleRtl.gif" />
+    <Content Include="App_Themes\Adex\TreeList\CssImages\TreeLineRoot.gif" />
+    <Content Include="App_Themes\Adex\TreeList\Loading.gif" />
+    <Content Include="App_Themes\Adex\TreeList\sprite.css" />
+    <Content Include="App_Themes\Adex\TreeList\sprite.gif" />
+    <Content Include="App_Themes\Adex\TreeList\sprite.png" />
+    <Content Include="App_Themes\Adex\TreeList\styles.css" />
+    <Content Include="App_Themes\Adex\Web\fmSplitterSeparator.gif" />
+    <Content Include="App_Themes\Adex\Web\Loading.gif" />
+    <Content Include="App_Themes\Adex\Web\mItemBack.gif" />
+    <Content Include="App_Themes\Adex\Web\mItemBack_new.jpg" />
+    <Content Include="App_Themes\Adex\Web\mItemHBack.gif" />
+    <Content Include="App_Themes\Adex\Web\mItemSBack.gif" />
+    <Content Include="App_Themes\Adex\Web\mSeparator.gif" />
+    <Content Include="App_Themes\Adex\Web\nbGroupBack.gif" />
+    <Content Include="App_Themes\Adex\Web\nbGroupHeaderBack.gif" />
+    <Content Include="App_Themes\Adex\Web\nbGroupHeaderCBack.gif" />
+    <Content Include="App_Themes\Adex\Web\nbGroupHeaderHBack.gif" />
+    <Content Include="App_Themes\Adex\Web\nbLoading.gif" />
+    <Content Include="App_Themes\Adex\Web\pcHeaderBack.gif" />
+    <Content Include="App_Themes\Adex\Web\pcModalBack.gif" />
+    <Content Include="App_Themes\Adex\Web\pDropDownButtonBack.gif" />
+    <Content Include="App_Themes\Adex\Web\pDropDownButtonBack.jpg" />
+    <Content Include="App_Themes\Adex\Web\pDropDownButtonDisabledBack.gif" />
+    <Content Include="App_Themes\Adex\Web\pDropDownButtonDisabledBack.jpg" />
+    <Content Include="App_Themes\Adex\Web\rcMapImage.png" />
+    <Content Include="App_Themes\Adex\Web\rpHeaderLeftEdge.gif" />
+    <Content Include="App_Themes\Adex\Web\rpHeaderSeparator.gif" />
+    <Content Include="App_Themes\Adex\Web\splResizingPointer.gif" />
+    <Content Include="App_Themes\Adex\Web\sprite.css" />
+    <Content Include="App_Themes\Adex\Web\sprite.gif" />
+    <Content Include="App_Themes\Adex\Web\sprite.png" />
+    <Content Include="App_Themes\Adex\Web\sprite_new.png" />
+    <Content Include="App_Themes\Adex\Web\styles.css" />
+    <Content Include="App_Themes\Adex\Web\tcLoading.gif" />
+    <Content Include="App_Themes\Adex\Web\tcTabABack.gif" />
+    <Content Include="App_Themes\Adex\Web\tcTabABack_new.jpg" />
+    <Content Include="App_Themes\Adex\Web\tcTabBack.gif" />
+    <Content Include="App_Themes\Adex\Web\tcTabBack_new.jpg" />
+    <Content Include="App_Themes\Adex\Web\tcTabBottomABack.gif" />
+    <Content Include="App_Themes\Adex\Web\tcTabBottomABack_new.jpg" />
+    <Content Include="App_Themes\Adex\Web\tcTabBottomBack.gif" />
+    <Content Include="App_Themes\Adex\Web\tcTabBottomBack_new.jpg" />
+    <Content Include="App_Themes\Adex\Web\tcTabBottomHBack.gif" />
+    <Content Include="App_Themes\Adex\Web\tcTabHBack.gif" />
+    <Content Include="App_Themes\Adex\Web\tcTabHBack_new.jpg" />
+    <Content Include="App_Themes\Adex\Web\tcTabLeftABack.gif" />
+    <Content Include="App_Themes\Adex\Web\tcTabLeftABack_new.jpg" />
+    <Content Include="App_Themes\Adex\Web\tcTabLeftBack.gif" />
+    <Content Include="App_Themes\Adex\Web\tcTabLeftHBack.gif" />
+    <Content Include="App_Themes\Adex\Web\tcTabRightABack.gif" />
+    <Content Include="App_Themes\Adex\Web\tcTabRightBack.gif" />
+    <Content Include="App_Themes\Adex\Web\tcTabRightHBack.gif" />
+    <Content Include="App_Themes\Adex\Web\tiBottomBorder.gif" />
+    <Content Include="App_Themes\Adex\Web\tvElbow.gif" />
+    <Content Include="App_Themes\Adex\Web\tvElbowRtl.gif" />
+    <Content Include="App_Themes\Adex\Web\tvElbowRtl_new.png" />
+    <Content Include="App_Themes\Adex\Web\tvElbow_new.png" />
+    <Content Include="App_Themes\Adex\Web\tvLine.gif" />
+    <Content Include="App_Themes\Adex\Web\tvLine_new.png" />
+    <Content Include="App_Themes\Adex\Web\tvNodeLoading.gif" />
+    <Content Include="App_Themes\Adex\XtraReports\sprite.css" />
+    <Content Include="App_Themes\Adex\XtraReports\sprite.gif" />
+    <Content Include="App_Themes\Adex\XtraReports\sprite.png" />
+    <Content Include="App_Themes\Youthful\Editors\edtCalendarBack.gif" />
+    <Content Include="App_Themes\Youthful\Editors\edtCalendarButtonBack.gif" />
+    <Content Include="App_Themes\Youthful\Editors\edtDropDownBack.gif" />
+    <Content Include="App_Themes\Youthful\Editors\edtDropDownBackDis.gif" />
+    <Content Include="App_Themes\Youthful\Editors\edtDropDownButtonHoverBack.gif" />
+    <Content Include="App_Themes\Youthful\Editors\edtTrackBarBarHighlightH.gif" />
+    <Content Include="App_Themes\Youthful\Editors\edtTrackBarBarHighlightV.gif" />
+    <Content Include="App_Themes\Youthful\Editors\edtTrackBarDoubleLargeTickH.gif" />
+    <Content Include="App_Themes\Youthful\Editors\edtTrackBarDoubleLargeTickV.gif" />
+    <Content Include="App_Themes\Youthful\Editors\edtTrackBarDoubleSmallTickH.gif" />
+    <Content Include="App_Themes\Youthful\Editors\edtTrackBarDoubleSmallTickV.gif" />
+    <Content Include="App_Themes\Youthful\Editors\edtTrackBarLargeTickH.gif" />
+    <Content Include="App_Themes\Youthful\Editors\edtTrackBarLargeTickV.gif" />
+    <Content Include="App_Themes\Youthful\Editors\edtTrackBarSmallTickH.gif" />
+    <Content Include="App_Themes\Youthful\Editors\edtTrackBarSmallTickV.gif" />
+    <Content Include="App_Themes\Youthful\Editors\edtTrackBarTrackH.gif" />
+    <Content Include="App_Themes\Youthful\Editors\edtTrackBarTrackV.gif" />
+    <Content Include="App_Themes\Youthful\Editors\Loading.gif" />
+    <Content Include="App_Themes\Youthful\Editors\sprite.css" />
+    <Content Include="App_Themes\Youthful\Editors\sprite.gif" />
+    <Content Include="App_Themes\Youthful\Editors\sprite.png" />
+    <Content Include="App_Themes\Youthful\Editors\styles.css" />
+    <Content Include="App_Themes\Youthful\GridView\gvLoadingOnStatusBar.gif" />
+    <Content Include="App_Themes\Youthful\GridView\Loading.gif" />
+    <Content Include="App_Themes\Youthful\GridView\sprite.css" />
+    <Content Include="App_Themes\Youthful\GridView\sprite.gif" />
+    <Content Include="App_Themes\Youthful\GridView\sprite.png" />
+    <Content Include="App_Themes\Youthful\GridView\styles.css" />
+    <Content Include="App_Themes\Youthful\HtmlEditor\Loading.gif" />
+    <Content Include="App_Themes\Youthful\HtmlEditor\sprite.css" />
+    <Content Include="App_Themes\Youthful\HtmlEditor\sprite.gif" />
+    <Content Include="App_Themes\Youthful\HtmlEditor\sprite.png" />
+    <Content Include="App_Themes\Youthful\HtmlEditor\styles.css" />
+    <Content Include="App_Themes\Youthful\PivotGrid\CustomizationTreeNodeImages.gif" />
+    <Content Include="App_Themes\Youthful\PivotGrid\CustomizationTreeNodeImages.png" />
+    <Content Include="App_Themes\Youthful\PivotGrid\FLsprite.gif" />
+    <Content Include="App_Themes\Youthful\PivotGrid\FLsprite.png" />
+    <Content Include="App_Themes\Youthful\PivotGrid\Loading.gif" />
+    <Content Include="App_Themes\Youthful\PivotGrid\pcHeaderBack.gif" />
+    <Content Include="App_Themes\Youthful\PivotGrid\sprite.css" />
+    <Content Include="App_Themes\Youthful\PivotGrid\sprite.gif" />
+    <Content Include="App_Themes\Youthful\PivotGrid\sprite.png" />
+    <Content Include="App_Themes\Youthful\PivotGrid\styles.css" />
+    <Content Include="App_Themes\Youthful\PivotGrid\tvNodeLoading.gif" />
+    <Content Include="App_Themes\Youthful\Scheduler\CssImages\ButtonBack.gif" />
+    <Content Include="App_Themes\Youthful\Scheduler\CssImages\ButtonBackHover.gif" />
+    <Content Include="App_Themes\Youthful\Scheduler\CssImages\ViewSelectorButtonBack.gif" />
+    <Content Include="App_Themes\Youthful\Scheduler\CssImages\ViewSelectorButtonCheckedBack.gif" />
+    <Content Include="App_Themes\Youthful\Scheduler\CssImages\ViewSelectorButtonHoverBack.gif" />
+    <Content Include="App_Themes\Youthful\Scheduler\Loading.gif" />
+    <Content Include="App_Themes\Youthful\Scheduler\sprite.css" />
+    <Content Include="App_Themes\Youthful\Scheduler\sprite.gif" />
+    <Content Include="App_Themes\Youthful\Scheduler\sprite.png" />
+    <Content Include="App_Themes\Youthful\Scheduler\styles.css" />
+    <Content Include="App_Themes\Youthful\SpellChecker\Loading.gif" />
+    <Content Include="App_Themes\Youthful\SpellChecker\scErrorUnderline.gif" />
+    <Content Include="App_Themes\Youthful\SpellChecker\styles.css" />
+    <Content Include="App_Themes\Youthful\TreeList\CssImages\TreeLineFirst.gif" />
+    <Content Include="App_Themes\Youthful\TreeList\CssImages\TreeLineFirstRtl.gif" />
+    <Content Include="App_Themes\Youthful\TreeList\CssImages\TreeLineLast.gif" />
+    <Content Include="App_Themes\Youthful\TreeList\CssImages\TreeLineLastRtl.gif" />
+    <Content Include="App_Themes\Youthful\TreeList\CssImages\TreeLineMiddle.gif" />
+    <Content Include="App_Themes\Youthful\TreeList\CssImages\TreeLineMiddleRtl.gif" />
+    <Content Include="App_Themes\Youthful\TreeList\CssImages\TreeLineRoot.gif" />
+    <Content Include="App_Themes\Youthful\TreeList\Loading.gif" />
+    <Content Include="App_Themes\Youthful\TreeList\sprite.css" />
+    <Content Include="App_Themes\Youthful\TreeList\sprite.gif" />
+    <Content Include="App_Themes\Youthful\TreeList\sprite.png" />
+    <Content Include="App_Themes\Youthful\TreeList\styles.css" />
+    <Content Include="App_Themes\Youthful\Web\fmSplitterSeparator.gif" />
+    <Content Include="App_Themes\Youthful\Web\Loading.gif" />
+    <Content Include="App_Themes\Youthful\Web\mItemBack.gif" />
+    <Content Include="App_Themes\Youthful\Web\mItemHBack.gif" />
+    <Content Include="App_Themes\Youthful\Web\mItemSBack.gif" />
+    <Content Include="App_Themes\Youthful\Web\mSeparator.gif" />
+    <Content Include="App_Themes\Youthful\Web\nbGroupBack.gif" />
+    <Content Include="App_Themes\Youthful\Web\nbGroupHeaderBack.gif" />
+    <Content Include="App_Themes\Youthful\Web\nbGroupHeaderCBack.gif" />
+    <Content Include="App_Themes\Youthful\Web\nbGroupHeaderHBack.gif" />
+    <Content Include="App_Themes\Youthful\Web\nbLoading.gif" />
+    <Content Include="App_Themes\Youthful\Web\pcHeaderBack.gif" />
+    <Content Include="App_Themes\Youthful\Web\pcModalBack.gif" />
+    <Content Include="App_Themes\Youthful\Web\pDropDownButtonBack.gif" />
+    <Content Include="App_Themes\Youthful\Web\pDropDownButtonDisabledBack.gif" />
+    <Content Include="App_Themes\Youthful\Web\rcMapImage.png" />
+    <Content Include="App_Themes\Youthful\Web\rpHeaderLeftEdge.gif" />
+    <Content Include="App_Themes\Youthful\Web\rpHeaderSeparator.gif" />
+    <Content Include="App_Themes\Youthful\Web\splResizingPointer.gif" />
+    <Content Include="App_Themes\Youthful\Web\sprite.css" />
+    <Content Include="App_Themes\Youthful\Web\sprite.gif" />
+    <Content Include="App_Themes\Youthful\Web\sprite.png" />
+    <Content Include="App_Themes\Youthful\Web\styles.css" />
+    <Content Include="App_Themes\Youthful\Web\tcLoading.gif" />
+    <Content Include="App_Themes\Youthful\Web\tcTabABack.gif" />
+    <Content Include="App_Themes\Youthful\Web\tcTabBack.gif" />
+    <Content Include="App_Themes\Youthful\Web\tcTabBottomABack.gif" />
+    <Content Include="App_Themes\Youthful\Web\tcTabBottomBack.gif" />
+    <Content Include="App_Themes\Youthful\Web\tcTabBottomHBack.gif" />
+    <Content Include="App_Themes\Youthful\Web\tcTabHBack.gif" />
+    <Content Include="App_Themes\Youthful\Web\tcTabLeftABack.gif" />
+    <Content Include="App_Themes\Youthful\Web\tcTabLeftBack.gif" />
+    <Content Include="App_Themes\Youthful\Web\tcTabLeftHBack.gif" />
+    <Content Include="App_Themes\Youthful\Web\tcTabRightABack.gif" />
+    <Content Include="App_Themes\Youthful\Web\tcTabRightBack.gif" />
+    <Content Include="App_Themes\Youthful\Web\tcTabRightHBack.gif" />
+    <Content Include="App_Themes\Youthful\Web\tiBottomBorder.gif" />
+    <Content Include="App_Themes\Youthful\Web\tvElbow.gif" />
+    <Content Include="App_Themes\Youthful\Web\tvElbowRtl.gif" />
+    <Content Include="App_Themes\Youthful\Web\tvLine.gif" />
+    <Content Include="App_Themes\Youthful\Web\tvNodeLoading.gif" />
+    <Content Include="App_Themes\Youthful\Xaf\Logo.png" />
+    <Content Include="App_Themes\Youthful\Xaf\opacity50.png" />
+    <Content Include="App_Themes\Youthful\Xaf\styles.css" />
+    <Content Include="App_Themes\Youthful\Xaf\styles_xaf.css" />
+    <Content Include="App_Themes\Youthful\Xaf\template.css" />
+    <Content Include="App_Themes\Youthful\Xaf\template_xaf.css" />
+    <Content Include="Content\icons\close.png" />
+    <Content Include="Content\icons\cpm.png" />
+    <Content Include="Content\icons\crosstab.png" />
+    <Content Include="Content\icons\daily.png" />
+    <Content Include="Content\icons\dashboard.png" />
+    <Content Include="Content\icons\delete.png" />
+    <Content Include="Content\icons\graph.png" />
+    <Content Include="Content\icons\logo.png" />
+    <Content Include="Content\icons\logo_small.png" />
+    <Content Include="Content\icons\performance.png" />
+    <Content Include="Content\icons\plan.png" />
+    <Content Include="Content\images\bg_checkbox.png" />
+    <Content Include="Content\images\bg_checkbox_checked.png" />
+    <Content Include="Content\images\bg_error.png" />
+    <Content Include="Content\images\bg_login.png" />
+    <Content Include="Content\images\bg_password.png" />
+    <Content Include="Content\images\bg_popup.png" />
+    <Content Include="Content\images\bg_success.png" />
+    <Content Include="Content\images\bg_username.png" />
+    <Content Include="Content\images\but_login.png" />
+    <Content Include="Content\images\report_footer.jpg" />
+    <Content Include="Content\images\report_header.jpg" />
+    <Content Include="Content\themes\base\images\ui-bg_flat_0_aaaaaa_40x100.png" />
+    <Content Include="Content\themes\base\images\ui-bg_flat_75_ffffff_40x100.png" />
+    <Content Include="Content\themes\base\images\ui-bg_glass_55_fbf9ee_1x400.png" />
+    <Content Include="Content\themes\base\images\ui-bg_glass_65_ffffff_1x400.png" />
+    <Content Include="Content\themes\base\images\ui-bg_glass_75_dadada_1x400.png" />
+    <Content Include="Content\themes\base\images\ui-bg_glass_75_e6e6e6_1x400.png" />
+    <Content Include="Content\themes\base\images\ui-bg_glass_95_fef1ec_1x400.png" />
+    <Content Include="Content\themes\base\images\ui-bg_highlight-soft_75_cccccc_1x100.png" />
+    <Content Include="Content\themes\base\images\ui-icons_222222_256x240.png" />
+    <Content Include="Content\themes\base\images\ui-icons_2e83ff_256x240.png" />
+    <Content Include="Content\themes\base\images\ui-icons_454545_256x240.png" />
+    <Content Include="Content\themes\base\images\ui-icons_888888_256x240.png" />
+    <Content Include="Content\themes\base\images\ui-icons_cd0a0a_256x240.png" />
+    <Content Include="Content\themes\base\jquery-ui.css" />
+    <Content Include="Content\themes\base\jquery.ui.accordion.css" />
+    <Content Include="Content\themes\base\jquery.ui.all.css" />
+    <Content Include="Content\themes\base\jquery.ui.autocomplete.css" />
+    <Content Include="Content\themes\base\jquery.ui.base.css" />
+    <Content Include="Content\themes\base\jquery.ui.button.css" />
+    <Content Include="Content\themes\base\jquery.ui.core.css" />
+    <Content Include="Content\themes\base\jquery.ui.datepicker.css" />
+    <Content Include="Content\themes\base\jquery.ui.dialog.css" />
+    <Content Include="Content\themes\base\jquery.ui.progressbar.css" />
+    <Content Include="Content\themes\base\jquery.ui.resizable.css" />
+    <Content Include="Content\themes\base\jquery.ui.selectable.css" />
+    <Content Include="Content\themes\base\jquery.ui.slider.css" />
+    <Content Include="Content\themes\base\jquery.ui.tabs.css" />
+    <Content Include="Content\themes\base\jquery.ui.theme.css" />
+    <Content Include="Content\themes\base\minified\images\ui-bg_flat_0_aaaaaa_40x100.png" />
+    <Content Include="Content\themes\base\minified\images\ui-bg_flat_75_ffffff_40x100.png" />
+    <Content Include="Content\themes\base\minified\images\ui-bg_glass_55_fbf9ee_1x400.png" />
+    <Content Include="Content\themes\base\minified\images\ui-bg_glass_65_ffffff_1x400.png" />
+    <Content Include="Content\themes\base\minified\images\ui-bg_glass_75_dadada_1x400.png" />
+    <Content Include="Content\themes\base\minified\images\ui-bg_glass_75_e6e6e6_1x400.png" />
+    <Content Include="Content\themes\base\minified\images\ui-bg_glass_95_fef1ec_1x400.png" />
+    <Content Include="Content\themes\base\minified\images\ui-bg_highlight-soft_75_cccccc_1x100.png" />
+    <Content Include="Content\themes\base\minified\images\ui-icons_222222_256x240.png" />
+    <Content Include="Content\themes\base\minified\images\ui-icons_2e83ff_256x240.png" />
+    <Content Include="Content\themes\base\minified\images\ui-icons_454545_256x240.png" />
+    <Content Include="Content\themes\base\minified\images\ui-icons_888888_256x240.png" />
+    <Content Include="Content\themes\base\minified\images\ui-icons_cd0a0a_256x240.png" />
+    <Content Include="Content\themes\base\minified\jquery-ui.min.css" />
+    <Content Include="Content\themes\base\minified\jquery.ui.accordion.min.css" />
+    <Content Include="Content\themes\base\minified\jquery.ui.autocomplete.min.css" />
+    <Content Include="Content\themes\base\minified\jquery.ui.button.min.css" />
+    <Content Include="Content\themes\base\minified\jquery.ui.core.min.css" />
+    <Content Include="Content\themes\base\minified\jquery.ui.datepicker.min.css" />
+    <Content Include="Content\themes\base\minified\jquery.ui.dialog.min.css" />
+    <Content Include="Content\themes\base\minified\jquery.ui.progressbar.min.css" />
+    <Content Include="Content\themes\base\minified\jquery.ui.resizable.min.css" />
+    <Content Include="Content\themes\base\minified\jquery.ui.selectable.min.css" />
+    <Content Include="Content\themes\base\minified\jquery.ui.slider.min.css" />
+    <Content Include="Content\themes\base\minified\jquery.ui.tabs.min.css" />
+    <Content Include="Content\themes\base\minified\jquery.ui.theme.min.css" />
+    <Content Include="Report\CPMReport.aspx" />
+    <Content Include="Report\Creatives.aspx" />
+    <Content Include="Report\CrosstabReport.aspx" />
+    <Content Include="Default.aspx" />
+    <Content Include="Content\images\high.png" />
+    <Content Include="Content\images\low.png" />
+    <Content Include="Content\images\normal.png" />
+    <Content Include="Account\Logout.aspx" />
+    <Content Include="Report\DailyReport.aspx" />
+    <Content Include="Report\Dashboard.aspx" />
+    <Content Include="Report\DownloadBanner.aspx" />
+    <Content Include="Report\GraphReport.aspx" />
+    <Content Include="Report\PerformanceReport.aspx" />
+    <Content Include="Report\PlanReport.aspx" />
+    <Content Include="Report\ReportAttributes.xml">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+      <SubType>Designer</SubType>
+    </Content>
+    <Content Include="Report\ReportFooter.ascx" />
+    <Content Include="Report\ReportHeader.ascx" />
+    <Content Include="Report\SelectAttributes.aspx" />
+    <Content Include="Scripts\conversion.js" />
+    <Content Include="packages.config" />
+    <Content Include="App_Themes\Youthful\ASPxButton.skin" />
+    <Content Include="App_Themes\Youthful\ASPxButtonEdit.skin" />
+    <Content Include="App_Themes\Youthful\ASPxCalendar.skin" />
+    <Content Include="App_Themes\Youthful\ASPxCallbackPanel.skin" />
+    <Content Include="App_Themes\Youthful\ASPxCaptcha.skin" />
+    <Content Include="App_Themes\Youthful\ASPxCheckBox.skin" />
+    <Content Include="App_Themes\Youthful\ASPxCheckBoxList.skin" />
+    <Content Include="App_Themes\Youthful\ASPxCloudControl.skin" />
+    <Content Include="App_Themes\Youthful\ASPxColorEdit.skin" />
+    <Content Include="App_Themes\Youthful\ASPxComboBox.skin" />
+    <Content Include="App_Themes\Youthful\ASPxDataView.skin" />
+    <Content Include="App_Themes\Youthful\ASPxDateEdit.skin" />
+    <Content Include="App_Themes\Youthful\ASPxDateNavigator.skin" />
+    <Content Include="App_Themes\Youthful\ASPxDockPanel.skin" />
+    <Content Include="App_Themes\Youthful\ASPxDropDownEdit.skin" />
+    <Content Include="App_Themes\Youthful\ASPxFileManager.skin" />
+    <Content Include="App_Themes\Youthful\ASPxFilterControl.skin" />
+    <Content Include="App_Themes\Youthful\ASPxGridLookup.skin" />
+    <Content Include="App_Themes\Youthful\ASPxGridView.skin" />
+    <Content Include="App_Themes\Youthful\ASPxHeadline.skin" />
+    <Content Include="App_Themes\Youthful\ASPxHtmlEditor.skin" />
+    <Content Include="App_Themes\Youthful\ASPxHyperLink.skin" />
+    <Content Include="App_Themes\Youthful\ASPxLabel.skin" />
+    <Content Include="App_Themes\Youthful\ASPxListBox.skin" />
+    <Content Include="App_Themes\Youthful\ASPxLoadingPanel.skin" />
+    <Content Include="App_Themes\Youthful\ASPxMemo.skin" />
+    <Content Include="App_Themes\Youthful\ASPxMenu.skin" />
+    <Content Include="App_Themes\Youthful\ASPxNavBar.skin" />
+    <Content Include="App_Themes\Youthful\ASPxNewsControl.skin" />
+    <Content Include="App_Themes\Youthful\ASPxPageControl.skin" />
+    <Content Include="App_Themes\Youthful\ASPxPager.skin" />
+    <Content Include="App_Themes\Youthful\ASPxPivotGrid.skin" />
+    <Content Include="App_Themes\Youthful\ASPxPopupControl.skin" />
+    <Content Include="App_Themes\Youthful\ASPxPopupMenu.skin" />
+    <Content Include="App_Themes\Youthful\ASPxProgressBar.skin" />
+    <Content Include="App_Themes\Youthful\ASPxRadioButton.skin" />
+    <Content Include="App_Themes\Youthful\ASPxRadioButtonList.skin" />
+    <Content Include="App_Themes\Youthful\ASPxRatingControl.skin" />
+    <Content Include="App_Themes\Youthful\ASPxRoundPanel.skin" />
+    <Content Include="App_Themes\Youthful\ASPxScheduler.skin" />
+    <Content Include="App_Themes\Youthful\ASPxSiteMapControl.skin" />
+    <Content Include="App_Themes\Youthful\ASPxSpellChecker.skin" />
+    <Content Include="App_Themes\Youthful\ASPxSpinEdit.skin" />
+    <Content Include="App_Themes\Youthful\ASPxSplitter.skin" />
+    <Content Include="App_Themes\Youthful\ASPxTabControl.skin" />
+    <Content Include="App_Themes\Youthful\ASPxTextBox.skin" />
+    <Content Include="App_Themes\Youthful\ASPxTimeEdit.skin" />
+    <Content Include="App_Themes\Youthful\ASPxTitleIndex.skin" />
+    <Content Include="App_Themes\Youthful\ASPxTrackBar.skin" />
+    <Content Include="App_Themes\Youthful\ASPxTreeList.skin" />
+    <Content Include="App_Themes\Youthful\ASPxTreeView.skin" />
+    <Content Include="App_Themes\Youthful\ASPxUploadControl.skin" />
+    <Content Include="App_Themes\Youthful\MonthEdit.skin" />
+    <Content Include="App_Themes\Youthful\RecurrenceTypeEdit.skin" />
+    <Content Include="App_Themes\Youthful\WeekDaysEdit.skin" />
+    <Content Include="App_Themes\Youthful\WeekOfMonthEdit.skin" />
+    <Content Include="App_Themes\Adex\ASPxButton.skin" />
+    <Content Include="App_Themes\Adex\ASPxButtonEdit.skin" />
+    <Content Include="App_Themes\Adex\ASPxCalendar.skin" />
+    <Content Include="App_Themes\Adex\ASPxCallbackPanel.skin" />
+    <Content Include="App_Themes\Adex\ASPxCaptcha.skin" />
+    <Content Include="App_Themes\Adex\ASPxCheckBox.skin" />
+    <Content Include="App_Themes\Adex\ASPxCheckBoxList.skin" />
+    <Content Include="App_Themes\Adex\ASPxCloudControl.skin" />
+    <Content Include="App_Themes\Adex\ASPxColorEdit.skin" />
+    <Content Include="App_Themes\Adex\ASPxComboBox.skin" />
+    <Content Include="App_Themes\Adex\ASPxDataView.skin" />
+    <Content Include="App_Themes\Adex\ASPxDateEdit.skin" />
+    <Content Include="App_Themes\Adex\ASPxDateNavigator.skin" />
+    <Content Include="App_Themes\Adex\ASPxDockPanel.skin" />
+    <Content Include="App_Themes\Adex\ASPxDropDownEdit.skin" />
+    <Content Include="App_Themes\Adex\ASPxFileManager.skin" />
+    <Content Include="App_Themes\Adex\ASPxFilterControl.skin" />
+    <Content Include="App_Themes\Adex\ASPxGridLookup.skin" />
+    <Content Include="App_Themes\Adex\ASPxGridView.skin" />
+    <Content Include="App_Themes\Adex\ASPxHeadline.skin" />
+    <Content Include="App_Themes\Adex\ASPxHtmlEditor.skin" />
+    <Content Include="App_Themes\Adex\ASPxHyperLink.skin" />
+    <Content Include="App_Themes\Adex\ASPxLabel.skin" />
+    <Content Include="App_Themes\Adex\ASPxListBox.skin" />
+    <Content Include="App_Themes\Adex\ASPxLoadingPanel.skin" />
+    <Content Include="App_Themes\Adex\ASPxMemo.skin" />
+    <Content Include="App_Themes\Adex\ASPxMenu.skin" />
+    <Content Include="App_Themes\Adex\ASPxNavBar.skin" />
+    <Content Include="App_Themes\Adex\ASPxNewsControl.skin" />
+    <Content Include="App_Themes\Adex\ASPxPageControl.skin" />
+    <Content Include="App_Themes\Adex\ASPxPager.skin" />
+    <Content Include="App_Themes\Adex\ASPxPivotGrid.skin" />
+    <Content Include="App_Themes\Adex\ASPxPopupControl.skin" />
+    <Content Include="App_Themes\Adex\ASPxPopupMenu.skin" />
+    <Content Include="App_Themes\Adex\ASPxProgressBar.skin" />
+    <Content Include="App_Themes\Adex\ASPxRadioButton.skin" />
+    <Content Include="App_Themes\Adex\ASPxRadioButtonList.skin" />
+    <Content Include="App_Themes\Adex\ASPxRatingControl.skin" />
+    <Content Include="App_Themes\Adex\ASPxRoundPanel.skin" />
+    <Content Include="App_Themes\Adex\ASPxScheduler.skin" />
+    <Content Include="App_Themes\Adex\ASPxSiteMapControl.skin" />
+    <Content Include="App_Themes\Adex\ASPxSpellChecker.skin" />
+    <Content Include="App_Themes\Adex\ASPxSpinEdit.skin" />
+    <Content Include="App_Themes\Adex\ASPxSplitter.skin" />
+    <Content Include="App_Themes\Adex\ASPxTabControl.skin" />
+    <Content Include="App_Themes\Adex\ASPxTextBox.skin" />
+    <Content Include="App_Themes\Adex\ASPxTimeEdit.skin" />
+    <Content Include="App_Themes\Adex\ASPxTitleIndex.skin" />
+    <Content Include="App_Themes\Adex\ASPxTrackBar.skin" />
+    <Content Include="App_Themes\Adex\ASPxTreeList.skin" />
+    <Content Include="App_Themes\Adex\ASPxTreeView.skin" />
+    <Content Include="App_Themes\Adex\ASPxUploadControl.skin" />
+    <Content Include="App_Themes\Adex\MonthEdit.skin" />
+    <Content Include="App_Themes\Adex\MVCxButton.skin" />
+    <Content Include="App_Themes\Adex\MVCxButtonEdit.skin" />
+    <Content Include="App_Themes\Adex\MVCxCalendar.skin" />
+    <Content Include="App_Themes\Adex\MVCxCallbackPanel.skin" />
+    <Content Include="App_Themes\Adex\MVCxChartControl.skin" />
+    <Content Include="App_Themes\Adex\MVCxCheckBox.skin" />
+    <Content Include="App_Themes\Adex\MVCxCheckBoxList.skin" />
+    <Content Include="App_Themes\Adex\MVCxColorEdit.skin" />
+    <Content Include="App_Themes\Adex\MVCxComboBox.skin" />
+    <Content Include="App_Themes\Adex\MVCxDateEdit.skin" />
+    <Content Include="App_Themes\Adex\MVCxDockPanel.skin" />
+    <Content Include="App_Themes\Adex\MVCxDropDownEdit.skin" />
+    <Content Include="App_Themes\Adex\MVCxGridView.skin" />
+    <Content Include="App_Themes\Adex\MVCxHtmlEditor.skin" />
+    <Content Include="App_Themes\Adex\MVCxHyperLink.skin" />
+    <Content Include="App_Themes\Adex\MVCxLabel.skin" />
+    <Content Include="App_Themes\Adex\MVCxListBox.skin" />
+    <Content Include="App_Themes\Adex\MVCxLoadingPanel.skin" />
+    <Content Include="App_Themes\Adex\MVCxMemo.skin" />
+    <Content Include="App_Themes\Adex\MVCxMenu.skin" />
+    <Content Include="App_Themes\Adex\MVCxNavBar.skin" />
+    <Content Include="App_Themes\Adex\MVCxPageControl.skin" />
+    <Content Include="App_Themes\Adex\MVCxPivotGrid.skin" />
+    <Content Include="App_Themes\Adex\MVCxPopupControl.skin" />
+    <Content Include="App_Themes\Adex\MVCxPopupMenu.skin" />
+    <Content Include="App_Themes\Adex\MVCxProgressBar.skin" />
+    <Content Include="App_Themes\Adex\MVCxRadioButton.skin" />
+    <Content Include="App_Themes\Adex\MVCxRadioButtonList.skin" />
+    <Content Include="App_Themes\Adex\MVCxReportToolbar.skin" />
+    <Content Include="App_Themes\Adex\MVCxReportViewer.skin" />
+    <Content Include="App_Themes\Adex\MVCxRoundPanel.skin" />
+    <Content Include="App_Themes\Adex\MVCxScheduler.skin" />
+    <Content Include="App_Themes\Adex\MVCxSpinEdit.skin" />
+    <Content Include="App_Themes\Adex\MVCxSplitter.skin" />
+    <Content Include="App_Themes\Adex\MVCxTabControl.skin" />
+    <Content Include="App_Themes\Adex\MVCxTextBox.skin" />
+    <Content Include="App_Themes\Adex\MVCxTimeEdit.skin" />
+    <Content Include="App_Themes\Adex\MVCxTrackBar.skin" />
+    <Content Include="App_Themes\Adex\MVCxTreeView.skin" />
+    <Content Include="App_Themes\Adex\MVCxUploadControl.skin" />
+    <Content Include="App_Themes\Adex\RecurrenceTypeEdit.skin" />
+    <Content Include="App_Themes\Adex\ReportDocumentMap.skin" />
+    <Content Include="App_Themes\Adex\ReportParametersPanel.skin" />
+    <Content Include="App_Themes\Adex\ReportToolbar.skin" />
+    <Content Include="App_Themes\Adex\ReportViewer.skin" />
+    <Content Include="App_Themes\Adex\WebChartControl.skin" />
+    <Content Include="App_Themes\Adex\WeekDaysEdit.skin" />
+    <Content Include="App_Themes\Adex\WeekOfMonthEdit.skin" />
+    <Content Include="Account\Account.Master" />
+    <Content Include="Report\Web.config" />
+    <None Include="Scripts\jquery-1.8.0.intellisense.js">
+      <DependentUpon>jquery-1.8.0.js</DependentUpon>
+    </None>
+    <Content Include="Scripts\htinyscrolling.js" />
+    <Content Include="Scripts\jquery-1.8.0.js" />
+    <Content Include="Scripts\jquery-1.8.0.min.js">
+      <DependentUpon>jquery-1.8.0.js</DependentUpon>
+    </Content>
+    <Content Include="Scripts\jquery-ui-1.8.23.js" />
+    <Content Include="Scripts\jquery-ui-1.8.23.min.js">
+      <DependentUpon>jquery-ui-1.8.23.js</DependentUpon>
+    </Content>
+    <Content Include="Scripts\jquery.easing-1.3.pack.js" />
+    <Content Include="Scripts\jquery.mousewheel-3.0.4.pack.js" />
+    <Content Include="Scripts\site.js" />
+    <Content Include="Scripts\tinyscrolling.js" />
+    <Content Include="Styles\Site.css" />
+    <Content Include="Global.asax" />
+    <Content Include="Web.config">
+      <SubType>Designer</SubType>
+    </Content>
+    <Content Include="Web.Debug.config">
+      <DependentUpon>Web.config</DependentUpon>
+    </Content>
+    <Content Include="Web.Release.config">
+      <DependentUpon>Web.config</DependentUpon>
+    </Content>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Account\Account.Master.cs">
+      <DependentUpon>Account.Master</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Account\Account.Master.designer.cs">
+      <DependentUpon>Account.Master</DependentUpon>
+    </Compile>
+    <Compile Include="Account\ChangePassword.aspx.cs">
+      <DependentUpon>ChangePassword.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Account\ChangePassword.aspx.designer.cs">
+      <DependentUpon>ChangePassword.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Account\ChangePasswordSuccess.aspx.cs">
+      <DependentUpon>ChangePasswordSuccess.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Account\ChangePasswordSuccess.aspx.designer.cs">
+      <DependentUpon>ChangePasswordSuccess.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Account\Login.aspx.cs">
+      <DependentUpon>Login.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Account\Login.aspx.designer.cs">
+      <DependentUpon>Login.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Account\Profile.aspx.cs">
+      <DependentUpon>Profile.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Account\Profile.aspx.designer.cs">
+      <DependentUpon>Profile.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Account\Register.aspx.cs">
+      <DependentUpon>Register.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Account\Register.aspx.designer.cs">
+      <DependentUpon>Register.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Model\ChartModel.cs" />
+    <Compile Include="Model\PlanBannerItem.cs" />
+    <Compile Include="Report\CPMReport.aspx.cs">
+      <DependentUpon>CPMReport.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Report\CPMReport.aspx.designer.cs">
+      <DependentUpon>CPMReport.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Report\Creatives.aspx.cs">
+      <DependentUpon>Creatives.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Report\Creatives.aspx.designer.cs">
+      <DependentUpon>Creatives.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Report\CrosstabReport.aspx.cs">
+      <DependentUpon>CrosstabReport.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Report\CrosstabReport.aspx.designer.cs">
+      <DependentUpon>CrosstabReport.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Default.aspx.cs">
+      <DependentUpon>Default.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Default.aspx.designer.cs">
+      <DependentUpon>Default.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Global.asax.cs">
+      <DependentUpon>Global.asax</DependentUpon>
+    </Compile>
+    <Compile Include="Account\Logout.aspx.cs">
+      <DependentUpon>Logout.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Account\Logout.aspx.designer.cs">
+      <DependentUpon>Logout.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Report\DailyReport.aspx.cs">
+      <DependentUpon>DailyReport.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Report\DailyReport.aspx.designer.cs">
+      <DependentUpon>DailyReport.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Report\Dashboard.aspx.cs">
+      <DependentUpon>Dashboard.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Report\Dashboard.aspx.designer.cs">
+      <DependentUpon>Dashboard.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Report\DownloadBanner.aspx.cs">
+      <DependentUpon>DownloadBanner.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Report\DownloadBanner.aspx.designer.cs">
+      <DependentUpon>DownloadBanner.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Report\GraphReport.aspx.cs">
+      <DependentUpon>GraphReport.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Report\GraphReport.aspx.designer.cs">
+      <DependentUpon>GraphReport.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Report\PerformanceReport.aspx.cs">
+      <DependentUpon>PerformanceReport.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Report\PerformanceReport.aspx.designer.cs">
+      <DependentUpon>PerformanceReport.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Report\PlanReport.aspx.cs">
+      <DependentUpon>PlanReport.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Report\PlanReport.aspx.designer.cs">
+      <DependentUpon>PlanReport.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Report\ReportFooter.ascx.cs">
+      <DependentUpon>ReportFooter.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Report\ReportFooter.ascx.designer.cs">
+      <DependentUpon>ReportFooter.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="Report\ReportHeader.ascx.cs">
+      <DependentUpon>ReportHeader.ascx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Report\ReportHeader.ascx.designer.cs">
+      <DependentUpon>ReportHeader.ascx</DependentUpon>
+    </Compile>
+    <Compile Include="Report\ReportProcessor.cs" />
+    <Compile Include="Report\ReportAttributes.cs" />
+    <Compile Include="Report\SelectAttributes.aspx.cs">
+      <DependentUpon>SelectAttributes.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Report\SelectAttributes.aspx.designer.cs">
+      <DependentUpon>SelectAttributes.aspx</DependentUpon>
+    </Compile>
+    <Compile Include="Site.Master.cs">
+      <DependentUpon>Site.Master</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="Site.Master.designer.cs">
+      <DependentUpon>Site.Master</DependentUpon>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="App_Data\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="Account\Web.config" />
+    <Content Include="Site.Master" />
+  </ItemGroup>
+  <ItemGroup>
+    <Service Include="{3259AA49-8AA1-44D3-9025-A0B520596A8C}" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Properties\PublishProfiles\Local.pubxml" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Properties\licenses.licx" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\AdMonitor.Data\AdMonitor.Data.csproj">
+      <Project>{bc906252-2f89-428d-997a-e6e388887235}</Project>
+      <Name>AdMonitor.Data</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <PropertyGroup>
+    <VisualStudioVersion Condition="'$(VisualStudioVersion)' == ''">10.0</VisualStudioVersion>
+    <VSToolsPath Condition="'$(VSToolsPath)' == ''">$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v$(VisualStudioVersion)</VSToolsPath>
+  </PropertyGroup>
+  <Import Project="$(MSBuildBinPath)\Microsoft.CSharp.targets" />
+  <Import Project="$(VSToolsPath)\WebApplications\Microsoft.WebApplication.targets" Condition="'$(VSToolsPath)' != ''" />
+  <Import Project="$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v10.0\WebApplications\Microsoft.WebApplication.targets" Condition="false" />
+  <ProjectExtensions>
+    <VisualStudio>
+      <FlavorProperties GUID="{349c5851-65df-11da-9384-00065b846f21}">
+        <WebProjectProperties>
+          <UseIIS>False</UseIIS>
+          <AutoAssignPort>True</AutoAssignPort>
+          <DevelopmentServerPort>2578</DevelopmentServerPort>
+          <DevelopmentServerVPath>/</DevelopmentServerVPath>
+          <IISUrl>
+          </IISUrl>
+          <NTLMAuthentication>False</NTLMAuthentication>
+          <UseCustomServer>False</UseCustomServer>
+          <CustomServerUrl>
+          </CustomServerUrl>
+          <SaveServerSettingsInUserFile>False</SaveServerSettingsInUserFile>
+        </WebProjectProperties>
+      </FlavorProperties>
+      <UserProperties UseJQuerySupport="False" UseAjaxifiedTemplates="False" />
+    </VisualStudio>
+  </ProjectExtensions>
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it.
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

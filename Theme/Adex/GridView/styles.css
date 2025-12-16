@@ -1,0 +1,483 @@
+.dxgvControl_Adex,
+.dxgvDisabled_Adex
+{
+	border-width: 0px;
+	font: 12px Tahoma;
+	background-color: #E5EECF;
+	color: Black;
+	cursor: default;
+}
+.dxgvDisabled_Adex
+{
+	color: #D3E4A6;
+}
+.dxgvControl_Adex a
+{
+	color: #7A9F0E;
+}
+.dxgvControl_Adex a:hover
+{
+	color: #F4921B;
+}
+.dxgvDisabled_Adex a
+{
+	color: #A1AE7E;
+}
+.dxgvLoadingPanel_Adex
+{
+	border: 1px Solid #9CC525;
+	background-color: White;
+	font: 12px Tahoma;
+	color: Black;
+}
+.dxgvLoadingPanel_Adex td
+{
+	white-space: nowrap;
+	text-align: center;
+	padding: 12px;
+}
+.dxgvLoadingPanelStatusBar_Adex
+{
+	background-color: transparent;
+	color: Black;
+}
+.dxgvLoadingPanelStatusBar_Adex td
+{
+	white-space: nowrap;
+	text-align: center;
+	padding: 0px 2px;
+}
+
+.dxgvFilterPopupWindow_Adex
+{
+	color: Black;
+	font: 12px Tahoma;
+	border: 1px solid #c3d29f;
+}
+.dxgvFilterPopupItemsArea_Adex
+{
+	color: Black;
+	background-color: White;
+}
+.dxgvFilterPopupButtonPanel_Adex
+{
+	background-color: #e4edce;
+	border: 1px solid #dcdcdc;
+	border-left: 0px solid #dcdcdc;
+	color: Black;
+}
+
+.dxgvFilterPopupItem_Adex td.dxgv,
+.dxgvFilterPopupActiveItem_Adex td.dxgv,
+.dxgvFilterPopupSelectedItem_Adex td.dxgv
+{
+	padding: 2px 2px 3px 3px;
+	border-bottom: 1px solid White;
+	cursor: default;
+	white-space: nowrap;
+}
+.dxgvFilterPopupActiveItem_Adex
+{
+	background: #f4bd17 none;
+	color: White;
+}
+.dxgvFilterPopupSelectedItem_Adex
+{
+	background-color: #F4921B;
+	color: white;
+}
+
+.dxgvTable_Adex
+{
+	background-color: #FFFFFF!important;
+	border-width: 0px;
+	border-collapse: separate!important;
+	overflow: hidden;
+	color: Black;
+} 
+.dxgvInlineEditRow_Adex,
+.dxgvDataRow_Adex
+{
+}
+.dxgvInlineEditRow_Adex td.dxgv
+{
+	border-bottom: 1px Solid #D3E4A6;
+	border-right: 1px Solid #D3E4A6;
+	background: #D3E4A6 none;
+}
+.dxgvDataRowAlt_Adex
+{
+	background-color: #EEF4E0;
+}
+.dxgvFilterRow_Adex
+{
+	background-color: #D3E4A6;
+}
+.dxgvEditForm_Adex
+{
+	background-color: White;
+}
+.dxgvEditForm_Adex td.dxgv
+{
+	border-bottom: 1px Solid #D3E4A6;
+	padding: 0px 0px 2px;
+}
+.dxgvEditForm_Adex td.dxgvIndentCell
+{
+	background: #d3e4a6 none;
+	border-right: 1px Solid White;
+	border-left: 1px Solid White;
+	border-top-width: 0px;
+}
+.dxgvSelectedRow_Adex
+{
+	background-color: #ffaf4d;
+	color: #Black;
+}
+.dxgvFocusedRow_Adex
+{
+	background-color: #F4921B;
+	color: #FFFFFF;
+}
+.dxgvSelectedRow_Adex td.dxgvCommandColumn_Adex a, 
+.dxgvFocusedRow_Adex td.dxgvCommandColumn_Adex a,
+.dxgvFocusedRow_Adex a.dxeHyperlink
+{
+	color: #FFFFFF;
+}
+
+.dxgvPreviewRow_Adex
+{
+	background-color: #E5EECF;
+	color: #899766;
+}
+.dxgvDetailCell_Adex,
+.dxgvPreviewRow_Adex td.dxgv
+{
+	border-bottom: 1px Solid #D3E4A6;
+	border-top-width: 0px;
+	border-left-width: 0px;
+	border-right-width: 0px;
+}
+.dxgvDetailCell_Adex,
+.dxgvPreviewRow_Adex td.dxgv,
+.dxgvEmptyDataRow_Adex td.dxgv
+{
+	padding: 2px 2px 4px 4px;
+}
+.dxgvEmptyDataRow_Adex
+{
+	color: #9CC525;
+}
+.dxgvEmptyDataRow_Adex td.dxgv
+{
+	text-align: center;
+}
+.dxgvPreviewRow_Adex td.dxgv
+{
+	padding: 15px 15px 15px 20px;
+}
+.dxgvDetailCell_Adex
+{
+	padding: 19px;
+}
+.dxgvDetailRow_Adex td.dxgvIndentCell
+{
+	padding-left: 0px;
+	padding-right: 0px;
+	border-bottom: 1px Solid #D3E4A6;
+}
+
+.dxgvEditFormDisplayRow_Adex td.dxgv,
+.dxgvDataRow_Adex td.dxgv,
+.dxgvDataRowAlt_Adex td.dxgv,
+.dxgvSelectedRow_Adex td.dxgv,
+.dxgvFocusedRow_Adex td.dxgv
+{
+	overflow: hidden;
+	border-bottom: 1px Solid #D3E4A6;
+	border-right: 1px Solid #D3E4A6;
+	border-top-width: 0px;
+	border-left-width: 0px;
+	padding: 3px 4px 4px;
+}
+.dxgvEditingErrorRow_Adex
+{
+	background-color: #F3D6D6;
+	color: #BA1717;
+}
+.dxgvEditingErrorRow_Adex td.dxgv
+{
+	white-space: pre-wrap;
+	border: 1px Solid #C77E7E!important;
+	padding: 6px 10px;
+}
+
+.dxgvEditFormDisplayRow_Adex td.dxgv
+{
+	background: #E5EECF none;
+}
+.dxgvEditFormDisplayRow_Adex td.dxgvIndentCell
+{
+	background: #d3e4a6 none;
+	border-right: 1px Solid White;
+	border-left: 1px Solid White;
+	border-top-width: 0px;
+}
+
+.dxgvFilterRow_Adex td.dxgv
+{
+	border-bottom: 1px Solid #FFFFFF;
+	border-right-width: 0px;
+	border-top-width: 0px;
+	border-left-width: 0px;
+	padding: 2px 1px;
+	overflow: hidden;
+}
+.dxgvGroupRow_Adex
+{
+	background-color: #D3E4A6;
+	color: #5D6F31;
+}
+.dxgvFocusedGroupRow_Adex
+{
+	background-color: #BCCF88;
+}
+.dxgvGroupRow_Adex td.dxgv,
+.dxgvFocusedGroupRow_Adex td.dxgv
+{
+	border-top-width: 0px;
+	border-right-width: 0px;
+	border-left-width: 0px;
+	vertical-align: middle;
+	white-space: nowrap;
+	border-bottom: 1px solid White;
+	padding: 4px;
+}
+.dxgvHeaderPanel_Adex
+{
+	background-color: #E5EECF;
+	color: #000000;
+	padding: 8px 4px 8px 3px;
+	border-bottom: 1px Solid #D3E4A6;
+}
+
+.dxgvHeader_Adex
+{
+	cursor: pointer;
+	white-space: nowrap;
+	padding: 4px;
+	border: 1px Solid White;
+	background-color: #44c8f5;
+	overflow: hidden;
+	font-weight: normal;
+	text-align: left;
+}
+
+.dxgvHeader_Adex a,
+.dxgvHeader_Adex a:hover
+{
+	color: White;
+}
+
+.dxgvHeader_Adex,
+.dxgvHeader_Adex table
+{
+	color: White;
+}
+.dxgvHeader_Adex td
+{
+	white-space: nowrap;
+}
+.dxgvCustomization_Adex,
+.dxgvPopupEditForm_Adex
+{
+	padding: 0px;
+	margin: 0px;
+}
+.dxgvGroupPanel_Adex
+{
+	color: #98AC5C;
+	white-space: nowrap;
+	border-bottom: 1px Solid White;
+	padding: 11px 8px;
+	background-color: AliceBlue;
+}
+.dxgvFooter_Adex
+{
+	background-color: #C2D491;
+	white-space: nowrap;
+}
+.dxgvFooter_Adex td.dxgv
+{
+	padding: 5px 4px 6px;
+	border-bottom: 1px Solid White;
+	border-right-width: 0px;
+}
+.dxgvGroupFooter_Adex
+{
+	background-color: #C2D491;
+	white-space: nowrap;
+}
+.dxgvGroupFooter_Adex td.dxgv
+{
+	padding: 5px 4px 6px;
+	border-bottom: 1px Solid White;
+	border-right-width: 0px;
+}
+.dxgvDataRow_Adex td.dxgvIndentCell,
+.dxgvGroupRow_Adex td.dxgvIndentCell,
+.dxgvGroupFooter_Adex td.dxgvIndentCell
+{
+	background-color: #D3E4A6;
+	border-right: 1px Solid #FFFFFF;
+	border-left: 1px Solid #FFFFFF;
+	border-top-width: 0px;
+}
+.dxgvFocusedRow_Adex td.dxgvIndentCell,
+.dxgvFocusedGroupRow_Adex td.dxgvIndentCell,
+.dxgvSelectedRow_Adex td.dxgvIndentCell
+{
+	background-color: #D3E4A6!important;
+	border-right: 1px solid #FFFFFF;
+	border-left: 1px solid #FFFFFF;
+	border-top-width: 0px;
+}
+
+.dxgvTitlePanel_Adex,
+.dxgvTable_Adex caption
+{
+	padding: 3px;
+	color: #FFFFFF;
+	text-align: center;
+	font-size: 15px;
+	border-bottom: 1px Solid #FFFFFF;
+	background-color: #AFC185;
+}
+.dxgvLoadingDiv_Adex
+{
+	background-color: Gray;
+	opacity: 0.01;
+	filter: progid:DXImageTransform.Microsoft.Alpha(Style=0, Opacity=1);
+}
+.dxgvStatusBar_Adex
+{
+	border-top: 1px Solid #D3E4A6;
+}
+.dxgvStatusBar_Adex tr.dxgv
+{
+	height: 20px;
+}
+.dxgvCommandColumn_Adex
+{
+	padding: 2px;
+}
+.dxgvCommandColumn_Adex a
+{
+	margin: 0px 3px 0px 0px;
+}
+.dxgvCommandColumnItem_Adex
+{
+}
+.dxgvEditFormTable_Adex
+{
+	padding: 2px 6px 6px 4px;
+	color: Black;
+}
+.dxgvEditFormCaption_Adex
+{
+	padding: 4px 4px 4px 10px;
+	white-space: nowrap;
+}
+
+.dxgvInlineEditCell_Adex
+{
+	padding: 1px;
+}
+
+.dxgvEditFormCell_Adex
+{
+	padding: 4px;
+	border-width: 0px;
+}
+
+.dxgvPagerTopPanel_Adex,
+.dxgvPagerBottomPanel_Adex
+{
+	padding: 1px 0;
+}
+
+.dxgvFilterBar_Adex
+{
+	border-top: 1px solid white;
+	background-color: #D3E4A6;
+}
+.dxgvFilterBar_Adex a
+{
+	color: #7A9F0E;
+	text-decoration: underline;
+}
+.dxgvFilterBar_Adex a:hover
+{
+	color: #F4921B;
+}
+.dxgvFilterBarCheckBoxCell_Adex
+{
+	padding: 0 7px 0 3px;
+}
+.dxgvFilterBarImageCell_Adex
+{
+	padding: 0 1px 0 3px;
+	cursor: pointer;
+}
+.dxgvFilterBarExpressionCell_Adex
+{
+	padding: 5px 5px 8px 0;
+	white-space: nowrap;
+}
+.dxgvFilterBarClearButtonCell_Adex
+{
+	padding: 5px 6px 8px;
+}
+.dxgvFilterBuilderMainArea_Adex
+{
+	background: white none;
+	padding: 6px 2px;
+} 
+.dxgvFilterBuilderButtonArea_Adex
+{
+	background: #9CC525 none;
+	border-top: 1px Solid White;
+	padding: 6px;
+}
+
+.dxgvDataRowHover_Adex
+{
+	background: #F4BD17 none;
+	color: Black;
+}
+.dxgvControl_Adex .dxgvHFSAC
+{
+    padding: 8px 0 0 4px;
+}
+.dxgvControl_Adex .dxgvHFSC
+{
+    padding: 8px 0 6px;
+}
+.dxgvControl_Adex .dxgvHFSC div
+{
+    height: 1px;
+    background: #9CC525;
+}
+.dxgvControl_Adex .dxgvHFSAC,
+.dxgvControl_Adex .dxgvHFSC,
+.dxgvControl_Adex .dxgvHFLC
+{
+    background: White;
+}
+
+/* Removes flicking in iOS Safari*/
+.dxgvTable_Adex
+{
+	-webkit-tap-highlight-color: rgba(0,0,0,0);
+}

@@ -1,0 +1,1510 @@
+/* TrackBar */
+.dxeTrackBar_Adex
+{
+	user-select: none;
+	-moz-user-select: -moz-none;
+	-khtml-user-select: none;
+	-webkit-user-select: none;
+	visibility:hidden;
+}
+
+.dxeDisabled_Adex .dxeTBHSys a,
+.dxeDisabled_Adex .dxeTBVSys a
+{
+    cursor: default;
+}
+
+.dxeTBBarHighlight_Adex
+{
+	font-size: 0;
+}
+
+.dxeTBScale_Adex,
+.dxeTBTrack_Adex,
+.dxeTBBarHighlight_Adex
+{
+	cursor: pointer;
+}
+
+.dxeTBScale_Adex
+{
+    font: 11px Tahoma;
+	z-index: 1;
+}
+.dxeTBSecondaryDH_Adex,
+.dxeTBMainDH_Adex
+{
+	z-index: 4;
+}
+
+.dxeTBHSys
+{
+	width: 170px;
+	height: 43px;
+}
+.dxeTBVSys
+{
+	height: 170px;
+	width: 43px;
+}
+.dxeTrackBar_Adex.dxeTBBScaleSys.dxeTBVSys
+{
+	width: 64px;
+}
+.dxeTrackBar_Adex.dxeTBBScaleSys.dxeTBHSys
+{	
+	height: 64px;
+}
+
+.dxeTBTrack_Adex
+{
+	z-index: 2;
+	position: absolute;
+}
+
+.dxeTBTrack_Adex, .dxeTBBarHighlight_Adex 
+{
+	border-style: solid;
+	border-color: #8AB216;
+}
+
+.dxeTBHSys .dxeTBTrack_Adex, .dxeTBHSys .dxeTBBarHighlight_Adex 
+{
+	border-width: 0px 1px 0px 1px;
+}
+.dxeTBVSys .dxeTBTrack_Adex, .dxeTBVSys .dxeTBBarHighlight_Adex 
+{
+	border-width: 1px 0px 1px 0px;
+}
+
+.dxeTBHSys .dxeTBTrack_Adex
+{
+	background-image:  url('edtTrackBarTrackH.gif');
+}
+.dxeTBVSys .dxeTBTrack_Adex
+{
+	background-image:  url('edtTrackBarTrackV.gif');
+}
+
+.dxeTBHSys .dxeTBTrack_Adex, 
+.dxeTBHSys .dxeTBBarHighlight_Adex
+{
+	height: 9px;
+}
+.dxeTBVSys .dxeTBTrack_Adex, 
+.dxeTBVSys .dxeTBBarHighlight_Adex
+{
+	width: 9px;
+}
+
+.dxeTBHSys .dxeTBMainDH_Adex,
+.dxeTBHSys .dxeTBSecondaryDH_Adex
+{	
+	top: -3px;
+	width: 11px;
+	height: 15px;
+}
+.dxeTBVSys .dxeTBMainDH_Adex,
+.dxeTBVSys .dxeTBSecondaryDH_Adex
+{
+	left: -3px;
+	width: 15px;
+	height: 11px;
+}
+
+.dxeTBVSys .dxeTBRBScaleSys .dxeTBTrack_Adex,
+.dxeTBVSys .dxeTBTrack_Adex
+{
+	left: 8px;
+}
+.dxeTBVSys .dxeTBLTScaleSys .dxeTBTrack_Adex
+{
+	right: 8px;
+	left: auto;
+}
+.dxeTBHSys .dxeTBLTScaleSys .dxeTBTrack_Adex
+{
+	bottom: 8px;
+	top: auto;
+}
+.dxeTBHSys .dxeTBRBScaleSys .dxeTBTrack_Adex,
+.dxeTBHSys .dxeTBTrack_Adex
+{
+	top: 8px;
+}
+
+.dxeTBBarHighlight_Adex
+{
+	left: 0px;
+	top: 0px;
+	position:absolute;
+	z-index: 3;
+}
+
+.dxeTBHSys .dxeTBBarHighlight_Adex
+{
+	background-image:  url('edtTrackBarBarHighlightH.gif');
+}
+.dxeTBVSys .dxeTBBarHighlight_Adex
+{
+	background-image:  url('edtTrackBarBarHighlightV.gif');
+}
+
+.dxeTBRBLabel_Adex,
+.dxeTBLTLabel_Adex
+{
+	text-align: center;
+	cursor: default;
+}
+.dxeTBSmallTickSys .dxeTBRBLabel_Adex,
+.dxeTBSmallTickSys .dxeTBLTLabel_Adex,
+.dxeTBLargeTickSys .dxeTBRBLabel_Adex,
+.dxeTBLargeTickSys .dxeTBLTLabel_Adex
+{	
+	position: absolute;
+}
+
+.dxeTBHSys .dxeTBRBLabel_Adex,
+.dxeTBHSys .dxeTBLTLabel_Adex
+{
+	width: 100%;
+}
+
+.dxeTBIncBtn_Adex,
+.dxeTBDecBtn_Adex
+{
+	padding: 2px;
+	width: 15px;
+	height: 11px;
+}
+
+.dxeTBVSys .dxeTBRBLabel_Adex,
+.dxeTBVSys .dxeTBLTLabel_Adex
+{
+	padding-top: 2px;
+}
+.dxeTBHSys .dxeTBBScaleSys .dxeTBRBLabel_Adex
+{
+	margin-left: -4px;
+}
+.dxeTBVSys .dxeTBRBScaleSys .dxeTBRBLabel_Adex,
+.dxeTBVSys .dxeTBBScaleSys .dxeTBLTLabel_Adex
+{
+	right: 0px;
+}
+.dxeTBVSys .dxeTBLTScaleSys .dxeTBLTLabel_Adex,
+.dxeTBVSys .dxeTBBScaleSys .dxeTBRBLabel_Adex
+{
+	left: 0px;
+}
+.dxeTBHSys .dxeTBRBScaleSys .dxeTBRBLabel_Adex,
+.dxeTBHSys .dxeTBBScaleSys .dxeTBLTLabel_Adex
+{
+	bottom: 0px;
+}
+.dxeTBHSys .dxeTBLTScaleSys .dxeTBLTLabel_Adex,
+.dxeTBHSys .dxeTBBScaleSys .dxeTBRBLabel_Adex
+{
+	top: 0px;
+}
+
+.dxeTBHSys .dxeTBItem_Adex .dxeTBRBLabel_Adex,
+.dxeTBHSys .dxeTBItem_Adex .dxeTBLTLabel_Adex
+{
+	display: inline-block;
+	margin-left: 0px!important;
+}
+.dxeTBHSys .dxeTBRBScaleSys .dxeTBItem_Adex .dxeTBRBLabel_Adex
+{
+	padding-top: 12px;
+}
+.dxeTBHSys .dxeTBLTScaleSys .dxeTBItem_Adex .dxeTBLTLabel_Adex
+{
+	margin-top: 8px;
+}
+.dxeTBVSys .dxeTBRBScaleSys .dxeTBItem_Adex .dxeTBRBLabel_Adex 
+{
+	margin-left: 5px;
+}
+
+.dxeTBSelectedItem_Adex .dxeTBRBLabel_Adex,
+.dxeTBSelectedItem_Adex .dxeTBLTLabel_Adex,
+.dxeTBSelectedTick_Adex .dxeTBRBLabel_Adex,
+.dxeTBSelectedTick_Adex .dxeTBLTLabel_Adex
+{
+	color: #FF7A1E;
+}
+.dxeDisabled_Adex .dxeTBSelectedItem_Adex .dxeTBRBLabel_Adex,
+.dxeDisabled_Adex .dxeTBSelectedItem_Adex .dxeTBLTLabel_Adex,
+.dxeDisabled_Adex .dxeTBSelectedTick_Adex .dxeTBRBLabel_Adex,
+.dxeDisabled_Adex .dxeTBSelectedTick_Adex .dxeTBLTLabel_Adex 
+{
+	color: #FFBC8E;
+}
+
+.dxeTBRBLabel_Adex,
+.dxeTBLTLabel_Adex,
+.dxeTBItem_Adex
+{
+	color: #A1C145;
+}
+
+.dxeDisabled_Adex .dxeTBRBLabel_Adex,
+.dxeDisabled_Adex .dxeTBLTLabel_Adex,
+.dxeDisabled_Adex .dxeTBItem_Adex
+{
+	color: #D0E0A2;
+}
+
+.dxeTBVSys .dxeTBLTScaleSys .dxeTBItem_Adex
+{
+	text-align: left;
+}
+
+.dxeTBVSys .dxeTBRBScaleSys .dxeTBItem_Adex
+{
+	text-align: right;
+}
+
+.dxeTBVSys .dxeTBBScaleSys .dxeTBItem_Adex
+{
+	text-align: center;
+}
+
+.dxeTBHSys .dxeTBItem_Adex
+{
+	background-image:  url('edtTrackBarLargeTickH.gif');
+}
+.dxeTBHSys .dxeTBBScaleSys .dxeTBItem_Adex
+{
+	background-image:  url('edtTrackBarDoubleSmallTickH.gif');
+}
+.dxeTBVSys .dxeTBItem_Adex 
+{
+	background-image:  url('edtTrackBarLargeTickV.gif');
+}
+.dxeTBVSys .dxeTBBScaleSys .dxeTBItem_Adex
+{
+	background-image:  url('edtTrackBarDoubleSmallTickV.gif');
+}
+
+.dxeTBHSys .dxeTBLargeTick_Adex
+{
+	background-image:  url('edtTrackBarLargeTickH.gif');
+}
+.dxeTBVSys .dxeTBLargeTick_Adex
+{
+	background-image: url('edtTrackBarLargeTickV.gif');
+}
+.dxeTBHSys .dxeTBSmallTick_Adex
+{
+	background-image: url('edtTrackBarSmallTickH.gif');
+}
+.dxeTBVSys .dxeTBSmallTick_Adex
+{
+	background-image: url('edtTrackBarSmallTickV.gif');
+}
+.dxeTBHSys .dxeTBBScaleSys .dxeTBLargeTick_Adex
+{
+	background-image: url('edtTrackBarDoubleLargeTickH.gif');
+}
+.dxeTBVSys .dxeTBBScaleSys .dxeTBLargeTick_Adex
+{
+	background-image: url('edtTrackBarDoubleLargeTickV.gif');
+}
+.dxeTBHSys .dxeTBBScaleSys .dxeTBSmallTick_Adex
+{
+	background-image: url('edtTrackBarDoubleSmallTickH.gif');
+}
+.dxeTBVSys .dxeTBBScaleSys .dxeTBSmallTick_Adex
+{
+	background-image: url('edtTrackBarDoubleSmallTickV.gif');
+}
+
+.dxeTBVSys .dxeTBIncBtn_Adex,
+.dxeTBVSys .dxeReversedDirectionSys .dxeTBDecBtn_Adex
+{
+	bottom: 0px;
+	top: auto;
+}
+.dxeTBVSys .dxeTBDecBtn_Adex,
+.dxeTBVSys .dxeReversedDirectionSys .dxeTBIncBtn_Adex
+{
+	top: 0px;
+	bottom: auto;
+}
+.dxeTBHSys .dxeTBDecBtn_Adex, 
+.dxeTBHSys .dxeReversedDirectionSys .dxeTBIncBtn_Adex
+{
+	left: 0px;
+	right: auto;
+}
+.dxeTBHSys .dxeTBIncBtn_Adex,
+.dxeTBHSys .dxeReversedDirectionSys .dxeTBDecBtn_Adex
+{
+	right: 0px;
+	left: auto;
+}
+.dxeTBVSys .dxeTBBScaleSys .dxeTBDecBtn_Adex,
+.dxeTBVSys .dxeTBBScaleSys .dxeTBIncBtn_Adex
+{
+	margin-left: -9px;
+	left: 50%;
+}
+.dxeTBHSys .dxeTBBScaleSys .dxeTBDecBtn_Adex,
+.dxeTBHSys .dxeTBBScaleSys .dxeTBIncBtn_Adex
+{
+	margin-top: -7px;
+	top: 50%;
+}
+.dxeTBVSys .dxeTBBScaleSys .dxeTBTrack_Adex
+{ 
+	margin-left: -4px;
+	left: 50%;
+}
+.dxeTBHSys .dxeTBBScaleSys .dxeTBTrack_Adex
+{ 
+	margin-top: -4px;
+	top: 50%;
+}
+
+.dxeTBVSys .dxeTBLTScaleSys .dxeTBDecBtn_Adex,
+.dxeTBVSys .dxeTBLTScaleSys .dxeTBIncBtn_Adex
+{
+	right: 3px;
+	left: auto;
+}
+.dxeTBHSys .dxeTBLTScaleSys .dxeTBDecBtn_Adex,
+.dxeTBHSys .dxeTBLTScaleSys .dxeTBIncBtn_Adex
+{
+	bottom: 5px;
+	top: auto;
+}
+.dxeTBVSys .dxeTBRBScaleSys .dxeTBDecBtn_Adex,
+.dxeTBVSys .dxeTBRBScaleSys .dxeTBIncBtn_Adex,
+.dxeTBVSys .dxeTBDecBtn_Adex,
+.dxeTBVSys .dxeTBIncBtn_Adex
+{
+	left: 3px;
+}
+.dxeTBHSys .dxeTBRBScaleSys .dxeTBDecBtn_Adex,
+.dxeTBHSys .dxeTBRBScaleSys .dxeTBIncBtn_Adex,
+.dxeTBHSys .dxeTBDecBtn_Adex,
+.dxeTBHSys .dxeTBIncBtn_Adex
+{
+	top: 5px;
+}
+
+.dxeTBValueToolTip_Adex
+{
+	padding: 3px 8px 4px 8px;
+    display: inline;
+    position:absolute;
+    z-index: 41998;  
+    border: 0px;
+    font: 12px Tahoma;
+    background: #9CC525;
+    color: White;
+}
+
+/* InternalCheckBox */
+.dxeIRBFocused_Adex
+{
+	border: 1px dotted #8c9183;
+	margin: 0px!important;
+}
+.dxeIRadioButton_Adex
+{
+	margin: 1px;
+	display: inline-block;
+	vertical-align: middle;
+}
+.dxeLoadingDiv_Adex
+{
+	background: White none;
+	opacity: 0.85;
+	filter: alpha(opacity=85);
+	cursor: wait;
+}
+.dxeLoadingDivWithContent_Adex
+{
+	background: White none;
+	opacity: 0.01;
+	filter: alpha(opacity=1);
+}
+
+.dxeLoadingPanel_Adex
+{
+	font: 12px Tahoma;
+	color: #303030;
+}
+.dxeLoadingPanelWithContent_Adex
+{
+	font: 12px Tahoma;
+	color: #303030;
+	border: 1px Solid #9CC525;
+	background-color: White;
+}
+
+.dxeLoadingPanel_Adex td.dx,
+.dxeLoadingPanelWithContent_Adex td.dx
+{
+	white-space: nowrap;
+	text-align: center;
+	padding: 12px;
+}
+
+.dxeBase_Adex
+{
+	font: 12px Tahoma;
+}
+td.dxic
+{
+	font-size: 0;
+}
+/* -- ErrorFrame -- */
+.dxeErrorCell_Adex,
+.dxeErrorCell_Adex td
+{
+	font: 12px Tahoma;
+	color: Red;
+}
+.dxeErrorCell_Adex
+{
+	padding-left: 4px;
+	padding-right: 5px;
+}
+.dxeErrorFrame_Adex
+{
+}
+.dxeErrorFrameWithoutError_Adex
+{
+	border: 1px solid Red;
+}
+.dxeErrorFrameWithoutError_Adex .dxeControlsCell_Adex
+{
+	padding: 2px;
+}
+.dxeEditArea_Adex
+{
+	margin: 1px 0px;
+	font: 12px Tahoma;
+	border: 1px solid #494342;
+}
+
+/* -- Buttons -- */
+.dxeButtonEditButton_Adex,
+.dxeCalendarButton_Adex
+{
+	vertical-align: middle;
+	border-width: 0px;
+	cursor: pointer;
+} 
+.dxeButtonEditButton_Adex,
+.dxeCalendarButton_Adex,
+.dxeButtonEditButton_Adex td.dx,
+.dxeCalendarButton_Adex td.dx
+{
+	font: 12px Tahoma;
+	text-align: center;
+} 
+.dxeButtonEditButton_Adex
+{
+	padding: 0px;
+	background: #8AB216 url('edtDropDownBack.jpg') repeat-x top;
+	color: White;
+}
+
+.dxeSpinIncButton_Adex table.dxbebt,
+.dxeSpinDecButton_Adex table.dxbebt
+{
+	width: 13px;
+}
+.dxeSpinLargeDecButton_Adex table.dxbebt
+{
+	width: 13px;
+}
+.dxeSpinLargeIncButton_Adex table.dxbebt
+{
+	width: 12px;
+}
+
+
+.dxeSpinIncButton_Adex,
+.dxeSpinDecButton_Adex
+{
+	padding: 2px 0px;
+}
+.dxeSpinLargeIncButton_Adex,
+.dxeSpinLargeDecButton_Adex
+{
+	padding: 0px;
+}
+.dxeSpinLargeIncButton_Adex
+{
+	padding-left: 1px;
+}
+
+.dxeSpinIncButton_Adex
+{
+	border-bottom: 1px Solid #FFFFFF;
+}
+.dxeSpinDecButton_Adex
+{
+	border-bottom-style: none;
+}
+.dxeSpinLargeDecButton_Adex
+{
+}
+.dxeSpinLargeIncButton_Adex
+{
+}
+
+.dxeButtonEditButton_Adex table.dxbebt
+{
+	padding-left: 2px;
+	padding-right: 2px;
+}
+
+.dxeCalendarButton_Adex
+{
+	background: #E5EECF url('edtCalendarButtonBack.gif') repeat-x top;
+	padding: 4px 14px 5px;
+	width: 30px;
+}
+.dxeCalendarButton_Adex table.dxbebt
+{
+	width: 100%;
+}
+.dxeCalendarButton_Adex td.dx
+{
+	text-align: center;
+	white-space: nowrap;
+}
+
+/* -- Pressed -- */
+.dxeCalendarButtonPressed_Adex
+{
+	background: #ccd7b1 none;
+	border-width: 0px;
+}
+.dxeButtonEditButtonPressed_Adex
+{
+	background: #F4921B none;
+	border-width: 0px;
+}
+.dxeSpinLargeIncButtonPressed_Adex
+{
+	border-left-width: 0px;
+}
+.dxeSpinLargeDecButtonPressed_Adex
+{
+	border-right-width: 0px;
+}
+.dxeSpinIncButtonPressed_Adex
+{
+	border-bottom: 1px Solid #FAFAFA;
+}
+.dxeSpinDecButtonPressed_Adex
+{
+	border-bottom-style: none;
+}
+/* -- Hover -- */
+.dxeCalendarButtonHover_Adex
+{
+	background: #f8fcf1 none;
+	border-width: 0px;
+}
+.dxeButtonEditButtonHover_Adex
+{
+	background: #F4BD17 none;
+	border-width: 0px;
+}
+.dxeSpinIncButtonHover_Adex
+{
+	border-bottom: 1px Solid #fafafa;
+}
+.dxeSpinDecButtonHover_Adex
+{
+	border-bottom-style: none;
+}
+.dxeSpinLargeIncButtonHover_Adex
+{
+}
+.dxeSpinLargeDecButtonHover_Adex
+{
+}
+
+.dxeButtonEdit_Adex
+{
+	border: 1px Solid #494342;
+	width: 170px;
+	background-color: White;
+}
+.dxeButtonEdit_Adex .dxeEditArea_Adex
+{
+	background-color: White;
+}
+.dxeButtonEdit_Adex .dxeEditArea_Adex,
+.dxeButtonEdit_Adex td.dxic
+{
+	width: 100%;
+}
+.dxeButtonEdit_Adex td.dxic
+{
+	padding: 1px 2px 1px 1px;
+}
+.dxeButtonEdit_Adex .dxeIIC img
+{
+	padding-left: 3px;
+}
+.dxeTextBox_Adex,
+.dxeMemo_Adex
+{
+	background-color: White;
+	border: 1px Solid #44c8f5;
+}
+.dxeTextBox_Adex td.dxic
+{
+	padding: 2px 3px 2px 2px;
+	width: 100%;
+}
+.dxeTextBox_Adex .dxeEditArea_Adex
+{
+	background-color: White;
+}
+
+.dxeCheckBoxList_Adex .dxe > table,
+.dxeRadioButtonList_Adex .dxe > table 
+{
+    width: 100%;
+}
+
+.dxeRadioButtonList_Adex,
+.dxeRadioButtonList_Adex table,
+.dxeCheckBoxList_Adex,
+.dxeCheckBoxList_Adex table
+{
+	font: 12px Tahoma;
+}
+.dxeRadioButtonList_Adex,
+.dxeCheckBoxList_Adex
+{
+	border: 1px Solid #AFC185;
+}
+.dxeRadioButtonList_Adex td.dxe,
+.dxeCheckBoxList_Adex td.dxe
+{
+	padding: 6px 0px 6px 6px;
+}
+.dxeRadioButtonList_Adex label,
+.dxeCheckBoxList_Adex label
+{
+	margin-right: 6px;
+}
+.dxeRadioButtonList_Adex img,
+.dxeCheckBoxList_Adex img
+{
+	margin-bottom: -4px;
+    padding-right: 5px;
+}
+/* -- Memo -- */
+.dxeMemo_Adex
+{
+	border: 1px Solid #AFC185;
+}
+.dxeMemoEditArea_Adex
+{
+	background-color: white;
+	font: 12px Tahoma;
+	outline: none;
+}
+.dxeMemo_Adex td
+{
+	padding: 1px 1px 1px 4px;
+	width: 100%;
+}
+
+/* -- Hyperlink -- */
+.dxeHyperlink_Adex
+{
+	font: normal 12px Tahoma;
+	color: #7A9F0E;
+	text-decoration: underline;
+}
+a:hover.dxeHyperlink_Adex
+{
+	color: #F4921B;
+}
+a:visited.dxeHyperlink_Adex
+{
+	color: #9AA481;
+}
+/* -- ListBox -- */
+.dxeListBox_Adex
+{
+	background-color: White;
+	border: 1px Solid #494342;
+	font: 12px Tahoma;
+	height: 103px;
+	width: 70px;
+}
+.dxeListBox_Adex div.dxlbd
+{
+	padding-top: 1px;
+	height: 102px;
+}
+.dxeListBoxItemRow_Adex
+{
+	cursor: default;
+}
+.dxeListBoxItem_Adex
+{
+	border-bottom: 1px Solid White;
+	border-right: 1px Solid White;
+	border-left: 1px Solid White;
+	color: Black;
+	font: normal 12px Tahoma;
+	padding: 2px 2px 3px 3px;
+	white-space: nowrap;
+	text-align: left;
+}
+.dxeListBoxItem_Adex em
+{
+	background: #F4BD17 none repeat 0 0;
+	color: #333333;
+	font-weight: bold;
+	font-style: normal;
+}
+.dxeListBoxItemSelected_Adex
+{
+	background-color: #ffaf4d;
+	color: #Black;
+}
+.dxeListBoxItemHover_Adex
+{
+	background-color: #F4BD17;
+	color: #Black;
+}
+.dxeListBoxItemHover_Adex em,
+.dxeListBoxItemSelected_Adex em
+{
+	background-image: none;
+}
+.dxeListBox_Adex td.dxeI,
+.dxeListBox_Adex td.dxeIM,
+.dxeListBox_Adex .dxeHIC,
+.dxeListBox_Adex td.dxeFTM,
+.dxeListBox_Adex td.dxeTM,
+.dxeListBox_Adex td.dxeC,
+.dxeListBox_Adex td.dxeCM,
+.dxeListBox_Adex td.dxeHCC,
+.dxeListBox_Adex td.dxeMI,
+.dxeListBox_Adex td.dxeMIM
+{
+	border-right-width: 0!important;
+	background-color: #C7EAFB;
+}
+.dxeListBox_Adex td.dxeIR,
+.dxeListBox_Adex td.dxeIMR,
+.dxeListBox_Adex .dxeHICR,
+.dxeListBox_Adex td.dxeFTMR,
+.dxeListBox_Adex td.dxeTMR,
+.dxeListBox_Adex td.dxeCR,
+.dxeListBox_Adex td.dxeCMR,
+.dxeListBox_Adex td.dxeHCCR,
+.dxeListBox_Adex td.dxeMIR,
+.dxeListBox_Adex td.dxeMIMR
+{
+	border-left-width: 0!important;
+}
+.dxeListBox_Adex td.dxeCM,
+.dxeListBox_Adex td.dxeHCC,
+.dxeListBox_Adex td.dxeCMR,
+.dxeListBox_Adex td.dxeHCCR
+{
+	width: 29px;
+    *width: 23px;
+    box-sizing: border-box;
+    -moz-box-sizing: border-box;
+    -webkit-box-sizing: border-box;
+}
+.dxeListBox_Adex td.dxeIM,
+.dxeListBox_Adex td.dxeIMR
+{
+	width: 0;
+}
+.dxeListBox_Adex td.dxeC
+{
+	padding-right: 3px!important;
+}
+.dxeListBox_Adex td.dxeCR
+{
+	padding-left: 3px!important;
+}
+.dxeListBox_Adex td.dxeC > span,
+.dxeListBox_Adex td.dxeCM > span
+{
+    margin: 2px 2px 2px 3px;
+}
+.dxeListBox_Adex td.dxeCR > span,
+.dxeListBox_Adex td.dxeCMR > span
+{
+    margin: 2px 3px 2px 2px;
+}
+.dxeListBox_Adex td.dxeT
+{
+	width: 100%;
+	padding-left: 0!important;
+	background-color: #C7EAFB;
+}
+.dxeListBox_Adex td.dxeTR
+{
+	width: 100%;
+	padding-right: 0!important;
+}
+.dxeListBox_Adex td.dxeT,
+.dxeListBox_Adex td.dxeMI
+{
+	border-left-width: 0!important;
+}
+.dxeListBox_Adex td.dxeTR,
+.dxeListBox_Adex td.dxeMIR
+{
+	border-right-width: 0!important;
+}
+.dxeListBox_Adex td.dxeFTM,
+.dxeListBox_Adex td.dxeTM,
+.dxeListBox_Adex td.dxeLTM,
+.dxeListBox_Adex .dxeHFC,
+.dxeListBox_Adex .dxeHC,
+.dxeListBox_Adex .dxeHLC,
+.dxeListBox_Adex td.dxeFTMR,
+.dxeListBox_Adex td.dxeTMR,
+.dxeListBox_Adex td.dxeLTMR,
+.dxeListBox_Adex .dxeHFCR,
+.dxeListBox_Adex .dxeHCR,
+.dxeListBox_Adex .dxeHLCR
+{
+	overflow: hidden;
+}
+.dxeListBox_Adex td.dxeFTM,
+.dxeListBox_Adex td.dxeTM, 
+.dxeListBox_Adex .dxeHFC,
+.dxeListBox_Adex .dxeHC
+{
+	padding-right: 6px!important;
+}
+.dxeListBox_Adex td.dxeFTMR,
+.dxeListBox_Adex td.dxeTMR, 
+.dxeListBox_Adex .dxeHFCR,
+.dxeListBox_Adex .dxeHCR
+{
+	padding-left: 6px!important;
+}
+.dxeListBox_Adex td.dxeLTM,
+.dxeListBox_Adex td.dxeTM, 
+.dxeListBox_Adex .dxeHC,
+.dxeListBox_Adex .dxeHLC
+{
+	padding-left: 6px!important;
+}
+.dxeListBox_Adex td.dxeLTMR,
+.dxeListBox_Adex td.dxeTMR, 
+.dxeListBox_Adex .dxeHCR,
+.dxeListBox_Adex .dxeHLCR
+{
+	padding-right: 6px!important;
+}
+/*Grid lines*/
+.dxeListBox_Adex td.dxeLTM,
+.dxeListBox_Adex td.dxeTM,
+.dxeListBox_Adex td.dxeMIM
+{
+	border-left: 1px solid #cfcfcf!important;
+}
+.dxeListBox_Adex td.dxeLTMR,
+.dxeListBox_Adex td.dxeTMR,
+.dxeListBox_Adex td.dxeMIMR
+{
+	border-right: 1px solid #cfcfcf!important;
+}
+.dxeListBox_Adex td.dxeIM,
+.dxeListBox_Adex td.dxeFTM,
+.dxeListBox_Adex td.dxeTM,
+.dxeListBox_Adex td.dxeLTM,
+.dxeListBox_Adex td.dxeCM,
+.dxeListBox_Adex td.dxeMIM,
+.dxeListBox_Adex td.dxeIMR,
+.dxeListBox_Adex td.dxeFTMR,
+.dxeListBox_Adex td.dxeTMR,
+.dxeListBox_Adex td.dxeLTMR,
+.dxeListBox_Adex td.dxeCMR,
+.dxeListBox_Adex td.dxeMIMR
+{
+	border-bottom: 1px solid #cfcfcf;
+}
+/*Header*/
+.dxeListBox_Adex .dxeHD
+{
+	background-color: #8AB216;
+	border-bottom: 1px solid #AFC185;
+}
+.dxeListBox_Adex .dxeHFC,
+.dxeListBox_Adex .dxeHIC,
+.dxeListBox_Adex .dxeHC,
+.dxeListBox_Adex .dxeHLC,
+.dxeListBox_Adex td.dxeHCC,
+.dxeListBox_Adex td.dxeHMIC,
+.dxeListBox_Adex .dxeHFCR,
+.dxeListBox_Adex .dxeHICR,
+.dxeListBox_Adex .dxeHCR,
+.dxeListBox_Adex .dxeHLCR,
+.dxeListBox_Adex td.dxeHCCR,
+.dxeListBox_Adex td.dxeHMICR
+{
+	padding-top: 4px;
+	padding-bottom: 3px;
+	color: White;
+	border-bottom-width: 0;
+}
+.dxeListBox_Adex .dxeHC,
+.dxeListBox_Adex .dxeHLC,
+.dxeListBox_Adex td.dxeHMIC
+{
+	border-left: 1px solid White;
+}
+.dxeListBox_Adex .dxeHCR,
+.dxeListBox_Adex .dxeHLCR,
+.dxeListBox_Adex td.dxeHMICR
+{
+	border-right: 1px solid White;
+	text-align: right;
+}
+.dxeListBox_Adex .dxeHIC,
+.dxeListBox_Adex .dxeHFC,
+.dxeListBox_Adex .dxeHCC
+{
+	border-left: 1px solid #8AB216;
+}
+.dxeListBox_Adex .dxeHICR,
+.dxeListBox_Adex .dxeHFCR,
+.dxeListBox_Adex .dxeHCCR
+{
+	border-right: 1px solid #8AB216;
+	text-align: right;
+}
+.dxeListBox_Adex .dxeHFC,
+.dxeListBox_Adex .dxeHC,
+.dxeListBox_Adex .dxeHMIC
+{
+	border-right-width: 0;
+}
+.dxeListBox_Adex .dxeHFCR,
+.dxeListBox_Adex .dxeHCR,
+.dxeListBox_Adex .dxeHMICR
+{
+	border-left-width: 0;
+	text-align: right;
+}
+.dxeListBox_Adex .dxeHLC
+{
+	border-right: 1px solid #8AB216;
+}
+.dxeListBox_Adex .dxeHLCR
+{
+	border-left: 1px solid #8AB216;
+	text-align: right;
+}
+
+/* -- Calendar -- */
+.dxeCalendar_Adex
+{
+	color: #000000;
+	background-color: #E5EECF;
+	font-weight: normal;
+	border: 1px solid #afc185;
+}
+.dxeCalendar_Adex .dxMonthGrid,
+.dxeCalendar_Adex .dxMonthGridWithWeekNumbers,
+.dxeCalendar_Adex .dxMonthGridWithWeekNumbersRtl
+{
+	cursor: default;
+	background: url('edtCalendarBack.gif') repeat-x;
+}
+.dxeCalendar_Adex .dxMonthGrid
+{
+	padding: 0 25px 6px;
+}
+.dxeCalendar_Adex .dxMonthGridWithWeekNumbers
+{
+	padding: 0 25px 6px 8px;
+}
+.dxeCalendar_Adex .dxMonthGridWithWeekNumbersRtl
+{
+	padding: 0 8px 6px 25px;
+}
+.dxeCalendarDayHeader_Adex
+{
+	font: 12px Tahoma;
+	padding: 6px 4px 10px;
+}
+.dxeCalendarWeekNumber_Adex
+{
+	font: 11px Tahoma;
+	text-align: right;
+	padding: 5px 11px 2px 1px;
+	color: #B7C19B;
+}
+.dxeCalendarDay_Adex
+{
+	font: 12px Tahoma;
+	padding: 3px 5px;
+	text-align: center;
+}
+.dxeCalendarWeekend_Adex                /* inherits dxeCalendarDay */
+{
+	color: #C00000;
+}
+.dxeCalendarOtherMonth_Adex          /* inherits dxeCalendarDay */
+{
+	color: #A1B07F;
+}
+.dxeCalendarOutOfRange_Adex         /* inherits dxeCalendarDay */
+{
+	color: #c1c1c1;
+}
+.dxeCalendarToday_Adex                  /* inherits dxeCalendarDay */
+{
+	border: 1px solid #F4BD17;
+	padding: 2px 4px;
+}
+.dxeCalendarSelected_Adex             /* inherits dxeCalendarDay */
+{
+	color: #DFEECB;
+	background-color: #F4921B;
+}
+.dxeCalendarHeader_Adex
+{
+	background-color: #44c8f5;
+	border-bottom: 1px Solid White;
+	padding: 5px 11px;
+	color: White;
+	font: 12px Tahoma;
+}
+.dxeCalendarHeader_Adex td.dxe
+{
+	text-align: center;
+	color: #FFFFFF;
+	cursor: pointer;
+}
+.dxeCalendarFooter_Adex,
+.dxeCalendarFastNavFooter_Adex
+{
+	color: #000000;
+	background: #44c8f5 none;
+	padding: 10px 0px 11px;
+	border-top: 1px Solid White;
+}
+.dxeCalendarFastNav_Adex
+{
+	border-top: 5px Solid #9CC525;
+	background-color: #FFFFFF;
+	padding: 0;
+}
+.dxeCalendarFastNavMonthArea_Adex
+{
+	border-top: 1px Solid #FFFFFF;
+	border-bottom: 1px Solid #FFFFFF;
+	background: AliceBlue none;
+	padding: 15px 12px;
+}
+.dxeCalendarFastNavYearArea_Adex
+{
+	background: PowderBlue none;
+	padding: 10px 18px;
+}
+.dxeCalendarFastNavMonth_Adex,
+.dxeCalendarFastNavYear_Adex
+{
+	font: 12px Tahoma;
+	color: #424c29;
+	padding: 3px 7px;
+	text-align: center;
+	cursor: pointer;
+}
+.dxeCalendarFastNavYear_Adex
+{
+}
+.dxeCalendarFastNavMonthSelected_Adex,
+.dxeCalendarFastNavYearSelected_Adex
+{
+	background: #f4921b none;
+	color: white;
+}
+.dxeCalendarFastNavMonthHover_Adex,
+.dxeCalendarFastNavYearHover_Adex
+{
+	background: #f4bd17 none;
+	color: #FFFFFF;
+}
+/* Disabled */
+.dxeDisabled_Adex,
+.dxeDisabled_Adex td.dxe
+{
+	color: #cbdca2;
+	cursor: default;
+}
+a.dxeDisabled_Adex, a.dxeDisabled_Adex:hover
+{
+	color: #cbdca2;
+}
+.dxeButtonDisabled_Adex,
+.dxeButtonDisabled_Adex td.dxe
+{
+	color: #B5C58F;
+	background: #e5eecf url('edtDropDownBackDis.gif');
+	cursor: default;
+}
+/* -- Button -- */
+.dxbButton_Adex
+{
+	color: #fff;
+	font: normal 12px Tahoma;
+	vertical-align: middle;
+	background-color: #494342;
+	border: 1px Solid #fff;
+	padding: 1px;
+	cursor: pointer;
+}
+.dxbButtonHover_Adex
+{
+	color: #000000;
+	background-color: #F8FCF1;
+	border: 1px Solid #AFC185;
+}
+.dxbButtonChecked_Adex
+{
+	color: #FFFFFF;
+	background: #F4921B none;
+	border: 1px Solid #F4921B;
+}
+.dxbButtonPressed_Adex
+{
+	color: #000000;
+	background-color: #CCD7B1;
+	border: 1px Solid #AFC185;
+}
+.dxbButton_Adex div.dxb
+{
+	padding: 2px 10px 3px;
+	background-color: #44c8f5;
+}
+.dxbButton_Adex div.dxbf
+{
+	padding: 1px 9px 2px;
+	border: 1px Dotted #000000;
+}
+.dxbButton_Adex div.dxb td.dxb
+{
+	background: transparent url('')!important;
+	border-width: 0px!important;
+	padding: 0px!important;
+	color: #494342;
+}
+/* Disabled */
+.dxbDisabled_Adex
+{
+	border-color: #cbd7b0;
+	background-color: #e5eecf;
+	color: #b5c58f;
+	cursor: default;
+}
+.dxbDisabled_Adex td.dxb
+{
+	color: #b5c58f;
+}
+
+/* -- FilterControl -- */
+.dxfcTable_Adex
+{
+	border-collapse: separate!important;
+}
+.dxfcTable_Adex td.dxfc
+{
+	padding: 0px 0px 0px 3px;
+	vertical-align: middle;
+	font: 12px Tahoma;
+	color: Black;
+}
+a.dxfcPropertyName_Adex
+{
+	white-space: nowrap!important;
+	color: Blue!important;
+}
+a.dxfcGroupType_Adex
+{
+	white-space: nowrap!important;
+	padding: 0px 3px!important;
+	color: Red!important;
+}
+a.dxfcOperation_Adex
+{
+	white-space: nowrap!important;
+	color: Green!important;
+}
+a.dxfcValue_Adex
+{
+	white-space: nowrap!important;
+	color: Gray!important;
+}
+.dxfcImageButton_Adex
+{
+	cursor: pointer;
+}
+
+.dxfcLoadingPanel_Adex
+{
+	border: 1px Solid #9CC525;
+	background-color: White;
+	font: 12px Tahoma;
+	color: Black;
+}
+.dxfcLoadingPanel_Adex td.dx
+{
+	white-space: nowrap;
+	text-align: center;
+	padding: 12px;
+}
+.dxfcLoadingDiv_Adex
+{
+	background: white none;
+	opacity: 0.01;
+	filter: alpha(opacity=1);
+}
+
+.dxeMaskHint_Adex
+{
+	background: #ffffe1 none;
+	border: 1px solid black;
+	padding: 2px 5px 3px;
+	color: Black;
+	font: 12px Tahoma;
+}
+/* -- ProgressBar -- */
+.dxeProgressBar_Adex,
+.dxeProgressBar_Adex td
+{
+	font: 12px Tahoma;
+	color: Black;
+}
+.dxeProgressBar_Adex .dxePBMainCell,
+.dxeProgressBar_Adex td
+{
+	padding: 0;
+}
+.dxeProgressBar_Adex
+{
+	border-style: none;
+	background-color: #D3E4A6;
+}
+.dxeProgressBarIndicator_Adex
+{
+	background-color: #F4BD17;
+}
+
+/* -- DropDownWindow -- */
+.dxeDropDownWindow_Adex
+{
+	background-color: White;
+	border: 1px Solid #494342;
+}
+
+/*----------------- ColorTable -----------------*/
+.dxeColorIndicator_Adex
+{
+	border: 1px solid #AFC185;
+	width: 15px;
+	height: 15px;
+	cursor: pointer;
+}
+.dxeColorTable_Adex
+{
+	background-color: White;
+	border: 1px solid #AFC185;
+}
+.dxeItemPicker_Adex
+{
+	background-color: #E5EECF;
+	border: 1px Solid White;
+}
+.dxeColorTable_Adex td.dx,
+.dxeItemPicker_Adex td.dx
+{
+	padding: 4px;
+}
+.dxeColorTableCell_Adex,
+.dxeItemPickerCell_Adex
+{
+	padding: 3px;
+	cursor: pointer;
+}
+.dxeColorTableCellDiv_Adex
+{
+	border: 1px solid #808080;
+	width: 12px;
+	height: 12px;
+	font-size: 0px;
+}
+.dxeColorTableCellSelected_Adex,
+.dxeItemPickerCellSelected_Adex
+{
+	padding: 2px!important;
+}
+.dxeColorTableCellSelected_Adex
+{
+	background-color: #CBCBCB;
+	border: 1px solid #888888;
+}
+.dxeItemPickerCellSelected_Adex
+{
+	background-color: #F8FCF1;
+	border: 1px Solid #C4D3A0;
+}
+.dxeColorTableCellHover_Adex,
+.dxeItemPickerCellHover_Adex
+{
+	padding: 2px!important;
+	background-color: #F2F2F2;
+	border: 1px solid #888888;
+}
+
+/* -- Invalid Style -- */
+.dxeInvalid_Adex
+{
+}
+.dxeInvalid_Adex .dxeEditArea_Adex,
+.dxeInvalid_Adex .dxeMemoEditArea_Adex
+{
+}
+
+/* -- Focused Style -- */
+.dxeFocused_Adex
+{
+	border-color: #7b8f4e;
+}
+
+.dxeFocused_Adex.dxeTrackBar_Adex
+{	
+	border: 0px;
+}
+
+/* -- Null Text Style -- */
+.dxeNullText_Adex .dxeEditArea_Adex,
+.dxeNullText_Adex .dxeMemoEditArea_Adex
+{
+	color: #ababab;
+}
+
+/* -- Captcha -- */
+.dxcaControl_Adex
+{
+}
+
+.dxcaRefreshButton_Adex
+{
+	font: 13px Tahoma;
+	text-decoration: none;
+	color: #ffffff;
+}
+
+.dxcaDisabledRefreshButton_Adex
+{
+	color: #cbdca2;
+}
+
+.dxcaRefreshButtonCell_Adex
+{
+	border-top: 1px solid #ffffff;
+	border-bottom: 1px solid #ffffff;
+	background-color: #8ab216;
+	padding-left: 4px;
+	padding-right: 4px;
+}
+
+.dxcaRefreshButtonText_Adex
+{
+}
+
+.dxcaDisabledRefreshButtonText_Adex
+{
+	text-decoration: none;
+}
+
+.dxcaTextBoxCell_Adex
+{
+	font: 12px Tahoma;
+}
+
+.dxcaTextBoxCell_Adex,
+.dxcaTextBoxCellNoIndent_Adex
+{
+	font: 12px Tahoma;
+}
+
+.dxcaTextBoxCellNoIndent_Adex .dxeErrorCell_Adex
+{
+	padding-left: 0px;
+	padding-top: 4px;
+	color: Red;
+}
+
+.dxcaTextBoxLabel_Adex
+{
+	padding-bottom: 4px;
+	display: block;
+}
+
+.dxcaLoadingPanel_Adex
+{
+	font: 12px Tahoma;
+	color: #303030;
+}
+
+.dxcaLoadingPanel_Adex td.dx
+{
+	white-space: nowrap;
+	text-align: center;
+	padding: 12px;
+}
+
+.dxpcControl_Adex .dxHFBPS,
+.dxpcLite_Adex .dxHFBPS
+{
+    width: 7px;
+}
+
+.dxeTextBox_Adex,
+.dxeButtonEdit_Adex,
+.dxeIRadioButton_Adex,
+.dxeRadioButtonList_Adex,
+.dxeCheckBoxList_Adex
+{
+    cursor: default;
+}
+
+/* Removes flicking in iOS Safari*/
+.dxeTrackBar_Adex, 
+.dxeIRadioButton_Adex, 
+.dxeButtonEdit_Adex, 
+.dxeTextBox_Adex, 
+.dxeRadioButtonList_Adex, 
+.dxeCheckBoxList_Adex, 
+.dxeMemo_Adex, 
+.dxeListBox_Adex, 
+.dxeCalendar_Adex, 
+.dxeColorTable_Adex
+{
+	-webkit-tap-highlight-color: rgba(0,0,0,0);
+}
+

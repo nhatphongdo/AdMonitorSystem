@@ -1,0 +1,518 @@
+.dxpgControl_Adex, .dxpgCustForm_Adex
+{
+	color: Black;
+	font: 12px Tahoma;
+	border: 0;
+	background-color: white;
+}
+.dxpgContainerCell_Adex
+{
+	vertical-align: top;
+}
+.dxpgMainTable_Adex
+{
+	color: Black;
+	font: 12px Tahoma;
+	border: 0;
+	border-collapse: separate;
+	width: 100%;
+	text-align: left;
+}
+.dxpgMainTable_Adex caption
+{
+    background: #AFC185;
+    color: white;
+    border-bottom: solid 1px white;
+	padding: 3px;	
+	text-align: center;	
+	font-size: 15px;
+}    
+.dxpgHeader_Adex
+{
+	color: Black;
+	background-color: #D2E3A5;
+	cursor: pointer;
+	white-space: nowrap;
+	text-align: left;
+	border: Solid 0px #C3D29F;
+}
+.dxpgHeaderTable_Adex
+{
+	border-width: 1px;
+	width: 100%;
+}
+.dxpgHeaderGroupButton_Adex
+{
+	padding-left: 4px;
+	vertical-align: middle;
+	background-color: #6DCFF6;
+}
+.dxpgHeaderText_Adex
+{
+	padding: 3px 6px 4px;
+	background-color: #6DCFF6;}
+.dxpgHeaderSort_Adex
+{
+	padding-left: 0px;
+	padding-right: 4px;
+	padding-top: 0px;
+	vertical-align: middle;
+	background-color: #6DCFF6;
+}
+.dxpgHeaderFilter_Adex
+{
+	padding: 2px 2px 2px 0px;
+	vertical-align: middle;
+	background-color: #6DCFF6;
+}
+.dxpgHeaderHover_Adex
+{
+	background-color: #F7FBF0;
+	border-color: #C3D29F;
+}
+.dxpgArea_Adex, .dxpgArea_Adex table
+{
+	color: Black;
+	font: 12px Tahoma;
+	font-weight: normal;
+}
+.dxpgArea_Adex
+{
+	background-color: #E4EDCE;
+	border: 0px;
+}
+.dxpgColumnArea_Adex
+{
+	background-color: #C7EAFB;
+}
+.dxpgRowArea_Adex
+{
+	background-color: #C7EAFB;
+}
+.dxpgDataArea_Adex
+{
+	border-right: 1px solid #aaa;
+	border-bottom:1px solid #aaa;
+
+	background-color: #C7EAFB;
+}
+.dxpgFilterArea_Adex
+{
+	background-color: #44c8f5;
+	font-weight: normal;
+	border-bottom: Solid 1px #FFFFFF;
+}
+.dxpgEmptyArea_Adex
+{
+	cursor: default;
+	padding-top: 6px;
+	padding-left: 6px;
+	padding-bottom: 7px;
+	padding-right: 6px;
+}
+.dxpgColumnFieldValue_Adex
+{
+	background-color: #C7EAFB;
+	border-left:1px solid #aaa;
+	border-bottom:  1px solid #aaa;
+	border-right: none;
+	border-top: solid 1px #aaa;
+	padding: 4px 6px;
+    font-weight: normal;
+    text-align: left;    
+}
+.dxpgColumnTotalFieldValue_Adex
+{
+	background-color: #6DCFF6;
+}
+.dxpgColumnGrandTotalFieldValue_Adex
+{
+	color: #494342;
+	background-color: #6DCFF6;
+}
+.dxpgRowFieldValue_Adex
+{
+	border: solid 1px #aaa;
+	border-left: none;
+	border-bottom: none;
+	background-color: #C7EAFB;
+	padding: 4px 6px 4px 6px;
+    font-weight: normal;
+    text-align: left;    
+}
+.dxpgRowTotalFieldValue_Adex
+{
+	background-color: #6DCFF6;
+}
+.dxpgRowTreeFieldValue_Adex
+{
+	padding: 0px;
+	font: 0px;
+}
+.dxpgRowGrandTotalFieldValue_Adex
+{
+	color: #494342;
+	background-color: #6DCFF6;
+	padding: 6px 6px 6px 6px;
+}
+.dxpgCollapsedButton_Adex
+{
+	vertical-align: -1px;
+	border: 0px;
+	margin-right: 5px;
+}
+.dxpgSortByColumnImage_Adex
+{
+	vertical-align: 0px;
+	border: 0px;
+	margin-left: 5px;
+}
+.dxpgCell_Adex
+{
+	background-color: #fff;
+	border-color: #aaa;
+	border-width: 1px;
+	border-top-style: solid;
+	border-left-style: solid;
+	border-bottom-style: none;
+	border-right-style: none;
+	text-align: right;
+	padding: 4px;
+	white-space: nowrap;
+}
+.dxpgKPICell_Adex
+{
+	text-align: center;
+	vertical-align: middle;
+}
+.dxpgTotalCell_Adex
+{
+	background-color: #C7EAFB;
+}
+.dxpgGrandTotalCell_Adex
+{
+	background-color: #C7EAFB;
+}
+.dxpgFilterItem_Adex
+{
+	font: 12px Tahoma;
+    white-space: nowrap;
+}
+.dxpgFilterButton_Adex
+{
+	font: 12px Tahoma;
+	padding: 2px 6px;
+}
+.dxpgLoadingDiv_Adex
+{
+	background-color: Gray;
+	opacity: 0.01;
+	filter: progid:DXImageTransform.Microsoft.Alpha(Style=0, Opacity=1);
+}
+.dxpgTopPager_Adex
+{
+	border-top: none;
+	border-right: none;
+	border-left: none;
+	border-bottom: solid 1px #9BC424;
+}
+.dxpgBottomPager_Adex
+{
+	border-top: none;
+	border-bottom: none;
+	border-right: none;
+	border-left: none;
+}
+.dxpgCustomizationFieldsHeader_Adex
+{
+	color: Black;
+	font: 12px Tahoma;
+}
+.dxpgCustomizationFieldsContent_Adex
+{
+	padding: 0px !important; 
+	border: 0px !important;
+	background-color: #F3F6EB !important;
+	color: Black !important;
+}
+.dxpgLoadingPanel_Adex
+{
+	font: 12px Tahoma;
+	color: #303030;
+	background-color: White;
+	border: Solid 1px #9BC424;
+	text-align: center;
+	cursor: wait;
+}
+.dxpgLoadingPanel_Adex td
+{
+	padding: 12px 12px 12px 12px;
+}
+.dxpgMenuItem_Adex
+{
+	font: 12px Tahoma;
+}
+.dxpgDataHeadersImage_Adex
+{
+	margin-right: 5px;
+	vertical-align: -2px;
+}
+
+.dxpgPrefilterPanelContainer_Adex
+{
+	border-bottom-style: none;
+	border-left-style: none;
+	border-right-style: none;
+}
+.dxpgPrefilterPanel_Adex
+{
+	border: none;
+	background-color: #C7EAFB;
+}
+.dxpgPrefilterPanelLink_Adex
+{
+	color: #494342;
+	text-decoration: underline;	
+}
+a:hover.dxpgPrefilterPanelLink_Adex
+{
+	color: #F4921B;	
+}
+.dxpgPrefilterPanelCheckBoxCell_Adex
+{
+	padding: 0 3px;
+	padding-right: 7px;
+}
+.dxpgPrefilterPanelImageCell_Adex
+{
+	padding: 0 3px;
+	padding-right: 1px;
+	cursor: pointer;
+}
+.dxpgPrefilterPanelExpressionCell_Adex
+{
+	font-size: 12px;
+	padding: 5px 5px 8px 0;	
+	white-space: nowrap;
+}
+.dxpgPrefilterPanelClearButtonCell_Adex
+{
+	font-size: 12px;
+	padding: 5px 6px 8px;
+}
+.dxpgFilterBuilderMainArea_Adex
+{
+	background: white;
+	padding: 6px 2px;
+} 
+.dxpgFilterBuilderButtonArea_Adex
+{
+	background: #9CC525;
+	border-top: Solid 1px White;
+	padding: 6px;
+}
+.dxpgGroupSeparator_Adex
+{
+	vertical-align: middle;
+}
+.dxpgCustFieldsFilterAreaHeaders_Adex,
+.dxpgCustFieldsRowAreaHeaders_Adex,
+.dxpgCustFieldsColumnAreaHeaders_Adex,
+.dxpgCustFieldsDataAreaHeaders_Adex,
+.BottomPanelOnly1by4 .dxpgFLFRDiv_Adex,
+.BottomPanelOnly1by4 .dxpgFLCDDiv_Adex
+{
+width:100%;
+height:50%;
+}
+.StackedDefault .dxpgCustFieldsFieldList_Adex
+{
+height:34%;
+}
+.StackedDefault .dxpgFLFRDiv_Adex
+{
+width:50%;
+height:66%;
+float:left;
+}
+.StackedDefault .dxpgFLCDDiv_Adex
+{
+width:50%;
+height:66%;
+float:right;
+}
+.StackedDefault .dxpgCustFieldsFilterAreaHeaders_Adex .dxpgFLTextDiv_Adex,
+.StackedDefault .dxpgCustFieldsColumnAreaHeaders_Adex .dxpgFLTextDiv_Adex
+{
+height:47px;
+}
+.TopPanelOnly .dxpgCustFieldsFieldList_Adex
+{
+width:100%;
+height:100%;
+}
+.TopPanelOnly .dxpgFLDefereDiv_Adex .dxeBase_Adex,
+.TopPanelOnly .dxpgFLDefereDiv_Adex .dxpgFLDefereDB_Adex,
+.BottomPanelOnly1by4 .dxpgCustFieldsFieldList_Adex,
+.TopPanelOnly .dxpgFLFRDiv_Adex,
+.TopPanelOnly .dxpgFLCDDiv_Adex,
+.BottomPanelOnly2by2 .dxpgCustFieldsFieldList_Adex,
+.TopPanelOnly .dxpgFLTextDiv_Adex div
+{
+display:none;
+}
+.TopPanelOnly .dxpgFLTextDiv_Adex
+{
+ height:19px;   
+}
+.TopPanelOnly .dxpgFLDefereDiv_Adex
+{
+ height:16px;   
+}
+.BottomPanelOnly2by2 .dxpgFLFRDiv_Adex,
+.StackedSideBySide .dxpgCustFieldsFieldList_Adex
+{
+width:50%;
+height:100%;
+float:left;
+}
+.BottomPanelOnly2by2 .dxpgFLCDDiv_Adex
+{
+width:50%;
+height:100%;
+float:right;
+}
+.StackedSideBySide .dxpgFLFRDiv_Adex,
+.StackedSideBySide .dxpgFLCDDiv_Adex
+{
+width:50%;
+height:50%;
+float:right;
+}
+.dxpgCustFields_Adex
+{
+    display:block;
+    position:relative;
+}
+.dxpgFLListDiv_Adex > div
+{
+    border:1px solid #C3D29F;
+    position:relative;
+    display:block;
+    height:100%;
+    padding:1px;
+    background:#FFFFFF;
+    overflow:hidden;
+}
+.dxpgFLListDiv_Adex > div > div
+{
+    position:relative;
+    display:block;
+    height:100%;
+    padding:0px;
+    background:#FFFFFF;
+    overflow-x:hidden;
+    overflow-y:auto;
+}
+.DragOver .dxpgFLListDiv_Adex > div
+{
+    background:#FFD324;
+}
+.dxpgFLListDiv_Adex
+{
+    padding:0px 3px 0px 3px;
+}
+.dxpgFLButtonDiv_Adex .dxbButton_Adex div.dxb
+{
+    padding:2px 8px 1px;
+}
+.dxpgFLButtonDiv_Adex .dxbButton_Adex div.dxbf
+{
+	border: dotted 1px black;	
+	padding:1px 7px 0px;
+}
+.dxpgFLTextDiv_Adex
+{
+ height:28px;
+}
+.dxpgFLTextDiv_Adex div
+{
+   display:block;
+   float:left;
+   margin:-17px 0px 3px 0px;
+   left:6px;
+   top:100%;
+   position:relative;
+}
+div.dxpgFLTextImgDiv_Adex
+{
+    display:block;
+    height:16px;
+    width:16px;
+    margin:-18px 0px 3px 0px;
+    left:3px;
+}
+.dxpgFLButtonDiv_Adex
+{
+    float:right;
+    height:28px;
+    position:relative;
+    z-index:1;
+}
+.dxpgFLDefereDiv_Adex
+{
+    height:50px;
+}
+.dxpgCustFieldsDiv_Adex
+{
+ clear:both;
+ padding:0px 9px;
+}
+.dxpgFLButton_Adex
+{
+ margin:12px 12px 0px 0px;
+ width:40px;
+ height:23px;
+}
+.dxpgCustForm_Adex .dxpgFLButton_Adex
+{
+ margin:12px 12px 0px 0px;
+}
+.dxpgFLDefereDiv_Adex .dxeBase_Adex
+{
+ float:left;
+ display:block;
+ border-collapse:separate;
+ padding:17px 0px 0px 0px; 
+ margin-left:8px;  
+}
+.dxpgFLDefereDB_Adex
+{
+float:right;
+display:block;
+padding:0px 12px 0px 0px;
+margin-top:16px;
+}
+.dxpgFLDefereDiv_Adex .dxbButton_Adex div.dxb
+{
+    padding:2px 14px 2px 14px;
+}
+.dxpgFLDefereDiv_Adex .dxbButton_Adex div.dxbf
+{
+    padding:1px 13px 1px 13px;
+    border: dotted 1px black;	
+}
+.dxpgFLListDiv_Adex  table 
+{
+ width:100%;
+ table-layout:fixed;  
+ overflow:visible;
+}
+.dxpgFLListDiv_Adex  table table td
+{
+ overflow:hidden; 
+}
+.dxpgArea_Adex .dxpcContent_Adex 
+{
+    padding:0px;
+}

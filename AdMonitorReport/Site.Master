@@ -1,0 +1,34 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="Site.Master.cs" Inherits="AdMonitorReport.SiteMaster" %>
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en">
+<head id="Head1" runat="server">
+    <title><%: Page.Title %></title>
+    <link rel="stylesheet" type="text/css" href="~/Styles/Site.css" />
+    <script type="text/javascript" src="/Scripts/jquery-1.8.0.min.js"></script>
+    <script type="text/javascript" src="/Scripts/jquery.easing-1.3.pack.js"></script>
+    <script type="text/javascript" src="/Scripts/jquery-ui-1.8.23.min.js"></script>
+    <script type="text/javascript" src="/Scripts/site.js"></script>
+    <asp:ContentPlaceHolder ID="HeadContent" runat="server">
+    </asp:ContentPlaceHolder>
+</head>
+<body>
+    <form runat="server">
+        <asp:ScriptManager ID="ScriptManager1" runat="server"></asp:ScriptManager>
+        <dx:ASPxPopupControl runat="server" ID="TooltipController" ClientInstanceName="TooltipController" HeaderText="" ShowCloseButton="False" ShowHeader="False"
+            EnableViewState="false" Width="340" CssClass="tooltipPopup" AppearAfter="400" DisappearAfter="200">
+            <ContentCollection>
+                <dx:PopupControlContentControl runat="server" SupportsDisabledAttribute="True">
+                </dx:PopupControlContentControl>
+            </ContentCollection>
+        </dx:ASPxPopupControl>
+        <dx:ASPxLoadingPanel ID="ContentLoadingPanel" runat="server" Modal="true" ClientInstanceName="ContentLoadingPanel"
+            ContainerElementID="body">
+        </dx:ASPxLoadingPanel>
+        <div id="body">
+            <asp:ContentPlaceHolder ID="MainContent" runat="server">
+            </asp:ContentPlaceHolder>
+        </div>
+    </form>
+</body>
+</html>

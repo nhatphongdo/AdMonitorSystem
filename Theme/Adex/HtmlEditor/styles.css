@@ -1,0 +1,219 @@
+/* ----------------- Main ----------------- */
+/* Loading panel */
+.dxheLoadingDiv_Adex
+{
+    background: white;
+    opacity: 0.85;
+    filter: alpha(opacity=85);
+    cursor: wait;
+}
+.dxheLoadingPanel_Adex
+{
+    font: 12px Tahoma;
+    color: #303030;
+}
+.dxheLoadingPanel_Adex td.dx
+{
+    white-space: nowrap;
+    text-align: center;
+    padding: 12px 12px 12px 12px;
+}
+
+.dxheControl_Adex
+{
+	border: Solid 1px white
+}
+
+/* Area */
+.dxheErrorFrame_Adex
+{
+    font-size: 12px;
+    font-family: Tahoma;
+    color: #D00707;
+    background-color: #FBC7C7;
+    border-bottom: solid 1px #DEC0C0;
+}
+.dxheErrorFrame_Adex .dxhe {
+    padding: 5px;
+}
+.dxheErrorFrame_Adex .dxhe td {
+    padding: 0px;
+}
+.dxheErrorFrame_Adex .dxheErrorFrameCloseButton_Adex {
+    cursor: pointer;
+}
+.dxheContentArea_Adex
+{
+    padding-top: 1px;
+	padding-bottom: 6px;
+    background-color: white;
+}
+.dxheViewArea_Adex
+{
+    border: Solid 1px #D3E4A6;    
+}
+.dxheHtmlViewEdit_Adex,
+.dxheDesignViewArea_Adex,
+.dxhePreviewArea_Adex 
+{
+    margin: 0px;
+    background-color: #FFFFFF;
+    background-image: none;
+    font-size: smaller;
+    font: normal 12px Arial;
+}
+td.dxheHtmlViewEdit_Adex, body.dxheDesignViewArea_Adex, body.dxhePreviewArea_Adex
+{
+    padding: 0 0 0 4px;
+}
+.dxheControl_Adex.dxhe-rtl td.dxheHtmlViewEdit_Adex, 
+.dxheControl_Adex.dxhe-rtl .dxeMemo_Adex td,
+body.dxheDesignViewArea_Adex.dxhe-rtl, 
+body.dxhePreviewArea_Adex.dxhe-rtl
+{
+    padding: 0 4px 0 0;
+}
+@media screen and (-webkit-min-device-pixel-ratio:0)
+{
+    .dxheControl_Adex.dxhe-rtl td.dxheHtmlViewEdit_Adex, 
+    .dxheControl_Adex.dxhe-rtl .dxeMemo_Adex td
+    {
+        padding: 0 0 0 4px;
+    }    
+}
+.dxheControl_Adex .dxeMemo_Adex textarea 
+{
+	resize:none;
+}
+/* Element appearance in DesignView */
+body.dxheDesignViewArea_Adex table.dxEmptyBorderTable,
+body.dxheDesignViewArea_Adex table.dxEmptyBorderTable td  {
+    border:1px dotted gray;
+}
+@media print 
+{
+	body.dxheDesignViewArea_Adex table.dxEmptyBorderTable,
+	body.dxheDesignViewArea_Adex table.dxEmptyBorderTable td  {
+		border:0px;
+	}
+}
+
+/* Status Bar */
+.dxheStatusBar_Adex 
+{
+}
+.dxheStatusBarTab_Adex 
+{    
+}
+.dxheStatusBarActiveTab_Adex 
+{
+}
+.dxHtmlEditor_heSizeGrip_Adex 
+{
+    cursor: se-resize;
+}
+.dxHtmlEditor_heSizeGripRtl_Adex 
+{
+    cursor: ne-resize;
+}
+.dxheSizeGripContainer_Adex 
+{
+    float: left;
+    height: 0;
+    width: 100%;
+    text-align: right;
+    font-size: 0;
+    margin-top: -22px;
+    margin-left: 2px;
+}
+.dxheControl_Adex.dxhe-rtl .dxheSizeGripContainer_Adex 
+{
+	text-align: left;
+	margin-left: 0px;
+	margin-right: 2px;
+	float: right;
+}
+
+/* ----------------- Dialog Forms ----------------- */
+#dxInsertTableForm .buttonsCell,
+#dxInsertLinkForm .buttonsCell,
+#dxInsertImageForm .buttonsCell,
+#dxPasteFromWordForm .buttonsCell,
+#dxTableColumnPropertiesForm .buttonsCell,
+.dxheCustomDialog_Adex .dxhecd-Buttons
+{
+	background-color: #9CC525;
+	border-top: solid 1px white;
+    padding: 11px;
+}
+#dxInsertImageForm .imagePreviewCell
+{
+    color: #878787;
+    border: dashed 1px white;
+}
+#dxPasteFromWordForm .pasteContainerCell td
+{
+	border: Solid 1px #AFC185;
+}
+/*----------------- Toolbars -----------------*/
+.dxtbSpacing_Adex
+{
+	height: 1px;
+}
+.dxtbControl_Adex 
+{
+	font: 12px Tahoma;
+	color: black;
+	background-color: white;
+}
+.dxtbControl_Adex td.dxmtb.dxmMenu_Adex
+{
+	border: 0px;
+}
+.dxtbComboBoxMenuItem_Adex
+{
+    padding-top: 1px;
+	padding-bottom: 1px;
+}
+
+/* Toolbars Lightweight Mode */
+.dxtbControl_Adex .dxmLite_Adex .dxm-main.dxmtb {
+    border-width: 0px;
+}
+.dxtbControl_Adex .dxmLite_Adex .dxmtb .dxtb-comboBoxMenuItem {
+	border-width: 0px;
+	padding-top: 1px;
+	padding-bottom: 1px;
+}
+.dxtbControl_Adex .dxmLite_Adex .dxm-horizontal.dxmtb .dxm-image-l .dxm-dropDownMode.dxtb-cb .dxm-content, 
+.dxtbControl_Adex .dxmLite_Adex .dxm-horizontal.dxmtb .dxm-image-r .dxm-dropDownMode.dxtb-cb .dxm-content
+{
+	padding-top: 4px;
+	padding-bottom: 4px;
+}
+.dxtbControl_Adex .dxmLite_Adex .dxm-horizontal.dxmtb .dxm-image-l .dxm-item.dxtb-cddi .dxm-content, 
+.dxtbControl_Adex .dxmLite_Adex .dxm-horizontal.dxmtb .dxm-image-r .dxm-item.dxtb-cddi .dxm-content
+{
+	padding-top: 5px;
+	padding-bottom: 4px;
+}
+.dxmLite_Adex .dxhetipControl_Adex img
+{
+	vertical-align: top;
+}
+
+/* ToolbarColorButton */
+.dxtcbControl_Adex { }
+.dxtcbColorDiv_Adex
+{
+	width: 16px;
+	height: 4px;
+	font-size:0px;
+	background-color: Red;
+}
+
+/*----------------- RoundPanel -----------------*/
+.dxheRP.dxrpControl_Adex .dxrpcontent
+{
+    padding: 9px 8px;
+}

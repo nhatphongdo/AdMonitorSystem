@@ -1,0 +1,133 @@
+.dxXtraReports_BtnFirstPage_Adex,
+.dxXtraReports_BtnFirstPageDisabled_Adex,
+.dxXtraReports_BtnLastPage_Adex,
+.dxXtraReports_BtnLastPageDisabled_Adex,
+.dxXtraReports_BtnNextPage_Adex,
+.dxXtraReports_BtnNextPageDisabled_Adex,
+.dxXtraReports_BtnPrevPage_Adex,
+.dxXtraReports_BtnPrevPageDisabled_Adex,
+.dxXtraReports_BtnPrint_Adex,
+.dxXtraReports_BtnPrintDisabled_Adex,
+.dxXtraReports_BtnPrintPage_Adex,
+.dxXtraReports_BtnPrintPageDisabled_Adex,
+.dxXtraReports_BtnSave_Adex,
+.dxXtraReports_BtnSaveDisabled_Adex,
+.dxXtraReports_BtnSaveWindow_Adex,
+.dxXtraReports_BtnSaveWindowDisabled_Adex,
+.dxXtraReports_BtnSearch_Adex,
+.dxXtraReports_BtnSearchDisabled_Adex {
+    background-image: url('sprite.png');
+    -background-image: url('sprite.gif'); /* for IE6 */
+    background-repeat: no-repeat;
+    background-color: transparent;
+}
+
+.dxXtraReports_BtnFirstPage_Adex {
+    background-position: -16px 0px;
+    width: 16px;
+    height: 16px;
+}
+
+.dxXtraReports_BtnFirstPageDisabled_Adex {
+    background-position: -16px -16px;
+    width: 16px;
+    height: 16px;
+}
+
+.dxXtraReports_BtnLastPage_Adex {
+    background-position: -32px 0px;
+    width: 16px;
+    height: 16px;
+}
+
+.dxXtraReports_BtnLastPageDisabled_Adex {
+    background-position: -32px -16px;
+    width: 16px;
+    height: 16px;
+}
+
+.dxXtraReports_BtnNextPage_Adex {
+    background-position: -64px 0px;
+    width: 16px;
+    height: 16px;
+}
+
+.dxXtraReports_BtnNextPageDisabled_Adex {
+    background-position: -64px -16px;
+    width: 16px;
+    height: 16px;
+}
+
+.dxXtraReports_BtnPrevPage_Adex {
+    background-position: -48px 0px;
+    width: 16px;
+    height: 16px;
+}
+
+.dxXtraReports_BtnPrevPageDisabled_Adex {
+    background-position: -48px -16px;
+    width: 16px;
+    height: 16px;
+}
+
+.dxXtraReports_BtnPrint_Adex {
+    background-position: -80px 0px;
+    width: 16px;
+    height: 16px;
+}
+
+.dxXtraReports_BtnPrintDisabled_Adex {
+    background-position: -80px -16px;
+    width: 16px;
+    height: 16px;
+}
+
+.dxXtraReports_BtnPrintPage_Adex {
+    background-position: -96px 0px;
+    width: 16px;
+    height: 16px;
+}
+
+.dxXtraReports_BtnPrintPageDisabled_Adex {
+    background-position: -96px -16px;
+    width: 16px;
+    height: 16px;
+}
+
+.dxXtraReports_BtnSave_Adex {
+    background-position: -112px 0px;
+    width: 16px;
+    height: 16px;
+}
+
+.dxXtraReports_BtnSaveDisabled_Adex {
+    background-position: -112px -16px;
+    width: 16px;
+    height: 16px;
+}
+
+.dxXtraReports_BtnSaveWindow_Adex {
+    background-position: -128px 0px;
+    width: 16px;
+    height: 16px;
+}
+
+.dxXtraReports_BtnSaveWindowDisabled_Adex {
+    background-position: -128px -16px;
+    width: 16px;
+    height: 16px;
+}
+
+.dxXtraReports_BtnSearch_Adex {
+    background-position: 0px 0px;
+    width: 16px;
+    height: 16px;
+}
+
+.dxXtraReports_BtnSearchDisabled_Adex {
+    background-position: 0px -16px;
+    width: 16px;
+    height: 16px;
+}
+
+

@@ -1,0 +1,623 @@
+.dxWeb_rpHeaderTopLeftCorner_Adex,
+.dxWeb_rpHeaderTopRightCorner_Adex,
+.dxWeb_rpBottomLeftCorner_Adex,
+.dxWeb_rpBottomRightCorner_Adex,
+.dxWeb_rpTopLeftCorner_Adex,
+.dxWeb_rpTopRightCorner_Adex,
+.dxWeb_rpGroupBoxBottomLeftCorner_Adex,
+.dxWeb_rpGroupBoxBottomRightCorner_Adex,
+.dxWeb_rpGroupBoxTopLeftCorner_Adex,
+.dxWeb_rpGroupBoxTopRightCorner_Adex,
+.dxWeb_mHorizontalPopOut_Adex,
+.dxWeb_mVerticalPopOut_Adex,
+.dxWeb_mVerticalPopOutRtl_Adex,
+.dxWeb_mSubMenuItem_Adex,
+.dxWeb_mSubMenuItemChecked_Adex,
+.dxWeb_mScrollUp_Adex,
+.dxWeb_mScrollDown_Adex,
+.dxWeb_tcScrollLeft_Adex,
+.dxWeb_tcScrollRight_Adex,
+.dxWeb_tcScrollLeftHover_Adex,
+.dxWeb_tcScrollRightHover_Adex,
+.dxWeb_tcScrollLeftPressed_Adex,
+.dxWeb_tcScrollRightPressed_Adex,
+.dxWeb_tcScrollLeftDisabled_Adex,
+.dxWeb_tcScrollRightDisabled_Adex,
+.dxWeb_nbCollapse_Adex,
+.dxWeb_nbExpand_Adex,
+.dxWeb_nbItemBullet_Adex,
+.dxWeb_splVSeparator_Adex,
+.dxWeb_splVSeparatorHover_Adex,
+.dxWeb_splHSeparator_Adex,
+.dxWeb_splHSeparatorHover_Adex,
+.dxWeb_splVCollapseBackwardButton_Adex,
+.dxWeb_splVCollapseBackwardButtonHover_Adex,
+.dxWeb_splHCollapseBackwardButton_Adex,
+.dxWeb_splHCollapseBackwardButtonHover_Adex,
+.dxWeb_splVCollapseForwardButton_Adex,
+.dxWeb_splVCollapseForwardButtonHover_Adex,
+.dxWeb_splHCollapseForwardButton_Adex,
+.dxWeb_splHCollapseForwardButtonHover_Adex,
+.dxWeb_pcCloseButton_Adex,
+.dxWeb_pcSizeGrip_Adex,
+.dxWeb_pcSizeGripRtl_Adex,
+.dxWeb_pPopOut_Adex,
+.dxWeb_pPopOutDisabled_Adex,
+.dxWeb_pAll_Adex,
+.dxWeb_pAllDisabled_Adex,
+.dxWeb_pPrev_Adex,
+.dxWeb_pPrevDisabled_Adex,
+.dxWeb_pNext_Adex,
+.dxWeb_pNextDisabled_Adex,
+.dxWeb_pLast_Adex,
+.dxWeb_pLastDisabled_Adex,
+.dxWeb_pFirst_Adex,
+.dxWeb_pFirstDisabled_Adex,
+.dxWeb_hlTail_Adex,
+.dxWeb_smSecondLevelBullet_Adex,
+.dxWeb_smThirdLevelBullet_Adex,
+.dxWeb_tvColBtn_Adex,
+.dxWeb_tvColBtnRtl_Adex,
+.dxWeb_tvExpBtn_Adex,
+.dxWeb_tvExpBtnRtl_Adex,
+.dxWeb_fmFolder_Adex,
+.dxWeb_fmFolderLocked_Adex,
+.dxWeb_fmCreateButton_Adex,
+.dxWeb_fmMoveButton_Adex,
+.dxWeb_fmRenameButton_Adex,
+.dxWeb_fmDeleteButton_Adex,
+.dxWeb_fmRefreshButton_Adex,
+.dxWeb_fmDwnlButton_Adex,
+.dxWeb_fmCreateButtonDisabled_Adex,
+.dxWeb_fmMoveButtonDisabled_Adex,
+.dxWeb_fmRenameButtonDisabled_Adex,
+.dxWeb_fmDeleteButtonDisabled_Adex,
+.dxWeb_fmRefreshButtonDisabled_Adex,
+.dxWeb_fmDwnlButtonDisabled_Adex,
+.dxWeb_ucClearButton_Adex,
+.dxWeb_ucClearButtonDisabled_Adex
+{
+	background: transparent url('sprite_new.png') no-repeat;
+	display: block;
+}
+.dxWeb_mScrollUp_Adex, .dxWeb_mScrollDown_Adex
+{
+	margin: auto;
+}
+
+.dxWeb_hlTail_Adex,
+.dxWeb_pPopOut_Adex,
+.dxWeb_pPopOutDisabled_Adex,
+.dxWeb_pAll_Adex,
+.dxWeb_pAllDisabled_Adex,
+.dxWeb_pPrev_Adex,
+.dxWeb_pPrevDisabled_Adex,
+.dxWeb_pNext_Adex,
+.dxWeb_pNextDisabled_Adex,
+.dxWeb_pLast_Adex,
+.dxWeb_pLastDisabled_Adex,
+.dxWeb_pFirst_Adex,
+.dxWeb_pFirstDisabled_Adex,
+.dxWeb_smBullet_Adex,
+.dxWeb_smSecondLevelBullet_Adex,
+.dxWeb_smThirdLevelBullet_Adex
+{
+	display:inline;
+}
+
+.dxWeb_edtCheckBoxChecked_Adex,
+.dxWeb_edtCheckBoxUnchecked_Adex,
+.dxWeb_edtCheckBoxGrayed_Adex,
+.dxWeb_edtCheckBoxCheckedDisabled_Adex,
+.dxWeb_edtCheckBoxUncheckedDisabled_Adex,
+.dxWeb_edtCheckBoxGrayedDisabled_Adex {
+	background-image: url('sprite_new.png');
+    -background-image: url('sprite.gif'); /* for IE6 */
+    background-repeat: no-repeat;
+    background-color: transparent;
+	width: 15px;
+    height: 15px;
+}
+
+.dxWeb_edtCheckBoxUnchecked_Adex {
+	background-position: -137px -115px;
+}
+.dxWeb_edtCheckBoxChecked_Adex {
+	background-position: -137px -130px; 
+}
+.dxWeb_edtCheckBoxGrayed_Adex {
+	background-position: -153px -115px;
+}
+.dxWeb_edtCheckBoxUncheckedDisabled_Adex {
+	background-position: -153px -130px;
+}
+.dxWeb_edtCheckBoxCheckedDisabled_Adex {
+	background-position: -169px -115px;
+}
+.dxWeb_edtCheckBoxGrayedDisabled_Adex {
+	background-position: -169px -130px;
+}
+
+.dxWeb_rpHeaderTopLeftCorner_Adex {
+    background-position: -104px -88px;
+    width: 8px;
+    height: 8px;
+}
+
+.dxWeb_rpHeaderTopRightCorner_Adex {
+    background-position: -117px -88px;
+    width: 8px;
+    height: 8px;
+}
+
+.dxWeb_rpBottomLeftCorner_Adex {
+    background-position: -78px -88px;
+    width: 8px;
+    height: 8px;
+}
+
+.dxWeb_rpBottomRightCorner_Adex {
+    background-position: -91px -88px;
+    width: 8px;
+    height: 8px;
+}
+
+.dxWeb_rpTopLeftCorner_Adex {
+    background-position: -52px -88px;
+    width: 8px;
+    height: 8px;
+}
+
+.dxWeb_rpTopRightCorner_Adex
+{
+	background-position: -65px -88px;
+	width: 8px;
+	height: 8px;
+	background-color: #C7EAFB;
+}
+
+.dxWeb_rpGroupBoxBottomLeftCorner_Adex {
+    background-position: -26px -88px;
+    width: 8px;
+    height: 8px;
+}
+
+.dxWeb_rpGroupBoxBottomRightCorner_Adex {
+    background-position: -39px -88px;
+    width: 8px;
+    height: 8px;
+}
+
+.dxWeb_rpGroupBoxTopLeftCorner_Adex {
+    background-position: 0px -88px;
+    width: 8px;
+    height: 8px;
+}
+
+.dxWeb_rpGroupBoxTopRightCorner_Adex {
+    background-position: -13px -88px;
+    width: 8px;
+    height: 8px;
+}
+
+.dxWeb_mHorizontalPopOut_Adex {
+    background-position: -92px -50px;
+    width: 10px;
+    height: 7px;
+}
+
+.dxWeb_mVerticalPopOut_Adex {
+    background-position: -105px -50px;
+    width: 5px;
+    height: 7px;
+}
+
+.dxWeb_mVerticalPopOutRtl_Adex {
+    background-position: -107px -62px;
+    width: 5px;
+    height: 7px;
+}
+
+.dxWeb_mSubMenuItem_Adex {
+    background-position: -48px -50px;
+    width: 14px;
+    height: 14px;
+}
+
+.dxWeb_mSubMenuItemChecked_Adex {
+    background-position: -70px -50px;
+    width: 14px;
+    height: 14px;
+}
+
+.dxWeb_mScrollUp_Adex {
+    background-position: -126px -66px;
+    width: 7px;
+    height: 5px;
+}
+
+.dxWeb_mScrollDown_Adex {
+    background-position: -126px -74px;
+    width: 7px;
+    height: 5px;
+}
+
+.dxmScrollButtonHover_Adex .dxWeb_mScrollUp_Adex,
+.dxmScrollButtonPressed_Adex .dxWeb_mScrollUp_Adex,
+.dxmLite_Adex .dxm-scrollBtnHovered .dxWeb_mScrollUp_Adex,
+.dxmLite_Adex .dxm-scrollBtnPressed .dxWeb_mScrollUp_Adex
+{
+    background-position: -134px -66px;
+    width: 7px;
+    height: 5px;
+}
+
+.dxmScrollButtonHover_Adex .dxWeb_mScrollDown_Adex,
+.dxmScrollButtonPressed_Adex .dxWeb_mScrollDown_Adex,
+.dxmLite_Adex .dxm-scrollBtnHovered .dxWeb_mScrollDown_Adex,
+.dxmLite_Adex .dxm-scrollBtnPressed .dxWeb_mScrollDown_Adex
+{
+    background-position: -134px -74px;
+    width: 7px;
+    height: 5px;
+}
+
+.dxWeb_tcScrollLeft_Adex 
+{
+	background-position: -142px 0;
+	width: 20px;
+	height: 17px;
+}
+
+.dxWeb_tcScrollRight_Adex
+{
+	background-position: -163px 0;
+	width: 20px;
+	height: 17px;
+}
+
+.dxWeb_tcScrollLeftHover_Adex
+{
+	background-position: -142px -18px;
+	width: 20px;
+	height: 17px;
+}
+
+.dxWeb_tcScrollRightHover_Adex
+{
+	background-position: -163px -18px;
+	width: 20px;
+	height: 17px;
+}
+
+.dxWeb_tcScrollLeftPressed_Adex
+{
+	background-position: -142px -36px;
+	width: 20px;
+	height: 17px;
+}
+
+.dxWeb_tcScrollRightPressed_Adex
+{
+	background-position: -163px -36px;
+	width: 20px;
+	height: 17px;
+}
+
+.dxWeb_tcScrollLeftDisabled_Adex
+{
+	background-position: -142px -54px;
+	width: 20px;
+	height: 17px;
+}
+
+.dxWeb_tcScrollRightDisabled_Adex
+{
+	background-position: -163px -54px;
+	width: 20px;
+	height: 17px;
+}
+
+.dxWeb_nbCollapse_Adex {
+    background-position: -129px 3px;
+    width: 9px;
+    height: 14px;
+}
+
+.dxWeb_nbExpand_Adex {
+    background-position: -129px -20px;
+    width: 9px;
+    height: 14px;
+}
+
+.dxWeb_nbItemBullet_Adex {
+    background-position: -113px -45px;
+    width: 5px;
+    height: 14px;
+}
+
+.dxWeb_splVSeparator_Adex {
+    background-position: -92px -62px;
+    width: 6px;
+    height: 18px;
+}
+
+.dxWeb_splVSeparatorHover_Adex {
+    background-position: -99px -62px;
+    width: 6px;
+    height: 18px;
+}
+
+.dxWeb_splHSeparator_Adex {
+    background-position: -58px -74px;
+    width: 18px;
+    height: 6px;
+}
+
+.dxWeb_splHSeparatorHover_Adex {
+    background-position: -58px -81px;
+    width: 18px;
+    height: 6px;
+}
+
+.dxWeb_splVCollapseBackwardButton_Adex {
+    background-position: -30px -74px;
+    width: 6px;
+    height: 7px;
+}
+
+.dxWeb_splVCollapseBackwardButtonHover_Adex {
+    background-position: -37px -74px;
+    width: 6px;
+    height: 7px;
+}
+
+.dxWeb_splHCollapseBackwardButton_Adex {
+    background-position: 0px -74px;
+    width: 7px;
+    height: 6px;
+}
+
+.dxWeb_splHCollapseBackwardButtonHover_Adex {
+    background-position: 0px -81px;
+    width: 7px;
+    height: 6px;
+}
+
+.dxWeb_splVCollapseForwardButton_Adex {
+    background-position: -44px -74px;
+    width: 6px;
+    height: 7px;
+}
+
+.dxWeb_splVCollapseForwardButtonHover_Adex {
+    background-position: -51px -74px;
+    width: 6px;
+    height: 7px;
+}
+
+.dxWeb_splHCollapseForwardButton_Adex {
+    background-position: -15px -74px;
+    width: 7px;
+    height: 6px;
+}
+
+.dxWeb_splHCollapseForwardButtonHover_Adex {
+    background-position: -15px -81px;
+    width: 7px;
+    height: 6px;
+}
+
+.dxWeb_pcCloseButton_Adex {
+    background-position: 0px -50px;
+    width: 13px;
+    height: 13px;
+}
+
+.dxWeb_pcSizeGrip_Adex {
+    background-position: -24px -50px;
+    width: 16px;
+    height: 16px;
+}
+
+.dxWeb_pcSizeGripRtl_Adex {
+    background-position: -142px -91px;
+    width: 16px;
+    height: 16px;
+}
+
+.dxWeb_pPopOut_Adex {
+    background-position: -161px -91px;
+    width: 9px;
+    height: 7px;
+}
+
+.dxWeb_pPopOutDisabled_Adex {
+    background-position: -161px -100px;
+    width: 9px;
+    height: 7px;
+}
+
+.dxWeb_pAll_Adex {
+    background-position: 0px 0px;
+    width: 21px;
+    height: 15px;
+}
+
+.dxWeb_pAllDisabled_Adex {
+    background-position: 0px -25px;
+    width: 21px;
+    height: 15px;
+}
+
+.dxWeb_pPrev_Adex {
+    background-position: -105px 0px;
+    width: 16px;
+    height: 15px;
+}
+
+.dxWeb_pPrevDisabled_Adex {
+    background-position: -105px -25px;
+    width: 16px;
+    height: 15px;
+}
+
+.dxWeb_pNext_Adex {
+    background-position: -81px 0px;
+    width: 16px;
+    height: 15px;
+}
+
+.dxWeb_pNextDisabled_Adex {
+    background-position: -81px -25px;
+    width: 16px;
+    height: 15px;
+}
+
+.dxWeb_pLast_Adex {
+    background-position: -55px 0px;
+    width: 21px;
+    height: 15px;
+}
+
+.dxWeb_pLastDisabled_Adex {
+    background-position: -55px -25px;
+    width: 21px;
+    height: 15px;
+}
+
+.dxWeb_pFirst_Adex {
+    background-position: -29px 0px;
+    width: 21px;
+    height: 15px;
+}
+
+.dxWeb_pFirstDisabled_Adex {
+    background-position: -29px -25px;
+    width: 21px;
+    height: 15px;
+}
+
+.dxWeb_hlTail_Adex {
+    background-position: -120px -50px;
+    width: 16px;
+    height: 11px;
+}
+
+.dxWeb_smSecondLevelBullet_Adex {
+    background-position: -114px -66px;
+    width: 5px;
+    height: 7px;
+}
+
+.dxWeb_smThirdLevelBullet_Adex {
+    background-position: -121px -66px;
+    width: 3px;
+    height: 5px;
+}
+
+.dxWeb_tvColBtn_Adex,
+.dxWeb_tvColBtnRtl_Adex {
+	background-position: -161px -72px;
+    width: 17px;
+    height: 17px;
+}
+
+.dxWeb_tvExpBtn_Adex,
+.dxWeb_tvExpBtnRtl_Adex {
+	background-position: -142px -72px;
+    width: 17px;
+    height: 17px;
+}
+
+.dxWeb_fmFolder_Adex {
+	background-position: 0px -108px;
+    width: 16px;
+    height: 16px;
+}
+
+.dxWeb_fmFolderLocked_Adex {
+	background-position: -20px -108px;
+    width: 16px;
+    height: 16px;
+}
+
+.dxWeb_fmCreateButton_Adex {
+	background-position: -40px -108px;
+    width: 16px;
+    height: 16px;
+}
+
+.dxWeb_fmRenameButton_Adex {
+	background-position: -60px -108px;
+    width: 16px;
+    height: 16px;
+}
+
+.dxWeb_fmMoveButton_Adex {
+	background-position: -80px -108px;
+    width: 16px;
+    height: 16px;
+}
+
+.dxWeb_fmDeleteButton_Adex {
+	background-position: -100px -108px;
+    width: 16px;
+    height: 16px;
+}
+
+.dxWeb_fmRefreshButton_Adex {
+	background-position: -120px -108px;
+    width: 16px;
+    height: 16px;
+}
+.dxWeb_fmDwnlButton_Adex {
+	background-position: 0px -132px;
+    width: 16px;
+    height: 16px;
+}
+.dxWeb_fmDwnlButtonDisabled_Adex {
+	background-position: -20px -132px;
+    width: 16px;
+    height: 16px;
+}
+.dxWeb_fmCreateButtonDisabled_Adex {
+	background-position: -40px -132px;
+    width: 16px;
+    height: 16px;
+}
+
+.dxWeb_fmRenameButtonDisabled_Adex {
+	background-position: -60px -132px;
+    width: 16px;
+    height: 16px;
+}
+
+.dxWeb_fmMoveButtonDisabled_Adex {
+	background-position: -80px -132px;
+    width: 16px;
+    height: 16px;
+}
+
+.dxWeb_fmDeleteButtonDisabled_Adex {
+	background-position: -100px -132px;
+    width: 16px;
+    height: 16px;
+}
+
+.dxWeb_fmRefreshButtonDisabled_Adex {
+	background-position: -120px -132px;
+    width: 16px;
+    height: 16px;
+}
+
+.dxWeb_ucClearButton_Adex {
+    background-position: -100px -108px;
+    width: 16px;
+    height: 16px;
+}
+.dxWeb_ucClearButtonDisabled_Adex {
+    background-position: -100px -132px;
+    width: 16px;
+    height: 16px;
+}

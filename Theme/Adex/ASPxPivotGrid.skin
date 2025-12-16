@@ -1,0 +1,18 @@
+<%@ Register TagPrefix="dx" Namespace="DevExpress.Data" Assembly="DevExpress.Data.v12.1, Version=12.1.5.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" %>
+<%@ Register Assembly="DevExpress.Web.ASPxPivotGrid.v12.1, Version=12.1.5.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" Namespace="DevExpress.Web.ASPxPivotGrid" TagPrefix="dxwpg" %>
+<%@ Register Assembly="DevExpress.PivotGrid.v12.1.Core, Version=12.1.5.0, Culture=neutral, PublicKeyToken=b88d1754d700e49a" Namespace="DevExpress.XtraPivotGrid" TagPrefix="temp" %>
+<dxwpg:ASPxPivotGrid runat="server" >
+	<Images SpriteCssFilePath="{0}/sprite.css">
+	    <CustomizationFieldsBackground Url="PivotGrid/pcHeaderBack.gif" />
+        <LoadingPanel Url="PivotGrid/Loading.gif" />
+        <TreeViewNodeLoadingPanel Url="PivotGrid/tvNodeLoading.gif" />
+	</Images>
+	<Styles CssFilePath="{0}/styles.css" CssPostfix="Adex">
+        <MenuStyle GutterWidth="0px" />   
+        <CustomizationFieldsStyle>
+            <Border BorderColor="#758D5E" BorderStyle="Solid" BorderWidth="1px" />
+            <Paddings Padding="0px" />
+        </CustomizationFieldsStyle>
+    </Styles>
+    <OptionsLoadingPanel Text="" />
+</dxwpg:ASPxPivotGrid>
